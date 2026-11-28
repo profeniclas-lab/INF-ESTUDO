@@ -1,0 +1,38 @@
+{
+  "baseRequerida": "Fase D — Lote 5",
+  "modulos": [
+    "INF-26",
+    "INF-27"
+  ],
+  "subtopicosNovos": 10,
+  "aulasNovas": 10,
+  "diagnosticosNovos": 10,
+  "questoesNovas": 40,
+  "questoesMedias": 20,
+  "questoesDificeis": 20,
+  "porFormato": {
+    "ce": 10,
+    "lacunas": 4,
+    "exceto": 7,
+    "afirmacoes": 4,
+    "vf": 4,
+    "classica": 8,
+    "associacao": 3
+  },
+  "porGabaritoNaoCE": {
+    "2": 7,
+    "3": 4,
+    "0": 8,
+    "1": 11
+  },
+  "modulosAtivosAposInstalacao": 27,
+  "modulosPendentes": 0,
+  "totalAulas": 163,
+  "totalDiagnosticos": 163,
+  "totalQuestoes": 652,
+  "avisos": [
+    "A branch foi atualizada durante a produção; em nova conferência, o Lote 5 estava instalado no commit 851a5cd56126702026a8dcde91a7e9d4132c4886.",
+    "Testes de revisão usam simulações locais de dependências.",
+    "A verificação editorial não é revisão externa independente."
+  ]
+}

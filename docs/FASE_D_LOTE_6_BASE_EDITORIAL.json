@@ -1,0 +1,562 @@
+{
+  "INF-26-001": {
+    "terms": [
+      [
+        "Dados",
+        "registros ou símbolos que podem ser armazenados e tratados, mesmo sem interpretação isolada."
+      ],
+      [
+        "Informação",
+        "conteúdo obtido da organização e interpretação de dados em um contexto e com finalidade."
+      ],
+      [
+        "Sistema de informação",
+        "conjunto coordenado de pessoas, processos, dados e recursos tecnológicos para produzir e usar informação."
+      ]
+    ],
+    "facts": [
+      [
+        "Um sistema de informação envolve pessoas e procedimentos, além de equipamentos e programas.",
+        "O funcionamento depende de entradas, processamento, regras de trabalho, usuários e resultados."
+      ],
+      [
+        "Dados de atendimentos podem ser organizados em indicadores de tempo de espera.",
+        "A análise contextual de registros permite extrair informação para a gestão."
+      ],
+      [
+        "Um relatório só é útil se os dados forem adequados e a interpretação corresponder ao objetivo.",
+        "Erros de registro ou análise podem tornar uma conclusão inadequada."
+      ]
+    ],
+    "myth": [
+      "Um sistema de informação é somente o computador que armazena planilhas.",
+      "O equipamento é um recurso técnico, mas pessoas, processos, dados e regras também integram o sistema."
+    ],
+    "case": "Uma secretaria registra horários, solicitações e respostas em uma plataforma; a gestão deseja avaliar atrasos sem confundir os dados brutos com os indicadores consolidados.",
+    "decision": [
+      "Identificar entradas, regras de processamento, pessoas responsáveis e relatórios gerados.",
+      "Isso mostra como os registros passam a informação útil por meio do sistema de informação."
+    ],
+    "wrongs": [
+      [
+        "Substituir o procedimento inteiro por uma impressora nova.",
+        "Uma impressora não define critérios de coleta, interpretação ou fluxo de trabalho."
+      ],
+      [
+        "Tratar um horário isolado como uma conclusão sobre atrasos.",
+        "Um registro bruto não demonstra o padrão de atrasos da unidade."
+      ],
+      [
+        "Publicar todo o cadastro nominal como indicador gerencial.",
+        "A finalidade estatística não exige exposição desnecessária de dados pessoais."
+      ]
+    ],
+    "nuance": "Os conceitos de dado e informação dependem do contexto: o mesmo registro pode ser dado bruto para um processo e informação para outro.",
+    "procedure": "Listar entradas, transformações e saídas e validar com o setor se a informação atende à decisão prevista.",
+    "risk": "Conclusões produzidas de dados incompletos ou mal interpretados podem orientar medidas administrativas inadequadas."
+  },
+  "INF-26-002": {
+    "terms": [
+      [
+        "Campo",
+        "atributo ou coluna que registra uma característica de cada item em uma tabela relacional simples."
+      ],
+      [
+        "Registro",
+        "linha ou conjunto de valores que descreve uma ocorrência de entidade em uma tabela."
+      ],
+      [
+        "Chave primária",
+        "atributo ou conjunto de atributos usado para identificar unicamente cada registro de uma tabela."
+      ]
+    ],
+    "facts": [
+      [
+        "Uma tabela de cadastro pode ter um campo para matrícula e um registro por servidor.",
+        "Colunas descrevem atributos; linhas representam ocorrências."
+      ],
+      [
+        "Uma chave primária deve identificar registros sem duplicidade dentro da tabela.",
+        "Sua função é distinguir cada linha, inclusive quando nomes são iguais."
+      ],
+      [
+        "Duas pessoas podem ter o mesmo nome e precisar de identificadores distintos.",
+        "O nome próprio não garante unicidade num cadastro."
+      ]
+    ],
+    "myth": [
+      "Se duas linhas contêm o mesmo nome de pessoa, é obrigatório excluir uma delas como duplicata.",
+      "A coincidência de nomes não comprova repetição de registro; um identificador confiável é necessário."
+    ],
+    "case": "Uma planilha importada para um cadastro apresenta dois servidores chamados Maria, mas matrículas diferentes, e a equipe precisa evitar exclusão incorreta.",
+    "decision": [
+      "Conferir campos e registros e utilizar um identificador único definido no cadastro antes de decidir por deduplicação.",
+      "A matrícula permite distinguir ocorrências quando sua unicidade for assegurada pela regra do sistema."
+    ],
+    "wrongs": [
+      [
+        "Excluir uma das Marias apenas por coincidência do nome.",
+        "Homônimos podem representar pessoas diferentes."
+      ],
+      [
+        "Declarar a coluna setor como identificador único sem verificar o conteúdo.",
+        "Várias pessoas podem pertencer ao mesmo setor."
+      ],
+      [
+        "Misturar nomes de colunas e valores em uma única linha sem estrutura.",
+        "Isso dificulta interpretar os atributos de cada registro e conferir integridade."
+      ]
+    ],
+    "nuance": "Uma tabela relacional pode possuir chave primária composta; um CSV isolado não aplica automaticamente as restrições de um banco de dados.",
+    "procedure": "Inspecionar colunas, contagem de registros e possíveis duplicações da chave escolhida antes de aplicar regras de atualização.",
+    "risk": "Deduplicar por campo inadequado pode apagar registros distintos e distorcer indicadores."
+  },
+  "INF-26-003": {
+    "terms": [
+      [
+        "CSV",
+        "formato de texto com registros e campos delimitados, com convenções de citação de valores."
+      ],
+      [
+        "Delimitador",
+        "caractere que separa os campos de uma linha, como vírgula na convenção descrita no RFC 4180."
+      ],
+      [
+        "Qualificador de texto",
+        "aspas usadas para envolver campos que contêm caracteres especiais, como delimitadores ou quebras de linha."
+      ]
+    ],
+    "facts": [
+      [
+        "Em CSV conforme RFC 4180, um campo contendo vírgula pode ser colocado entre aspas duplas.",
+        "As aspas preservam a vírgula como parte do valor, não como separador de campos."
+      ],
+      [
+        "Arquivos CSV são texto e não preservam fórmulas, estilos ou múltiplas abas de uma planilha.",
+        "Esses elementos dependem de formatos de planilha mais ricos."
+      ],
+      [
+        "A importação requer verificar codificação, delimitador e número de campos.",
+        "Configurações diferentes podem quebrar colunas ou caracteres acentuados."
+      ]
+    ],
+    "myth": [
+      "Salvar em CSV mantém automaticamente gráficos, formatação de células e todas as abas do arquivo original.",
+      "CSV representa dados tabulares em texto; não é contêiner completo de recursos de planilha."
+    ],
+    "case": "Uma unidade exporta a relação de protocolos com o campo “Natal, RN” e observa que a importação criou uma coluna extra quando a vírgula foi interpretada como separador.",
+    "decision": [
+      "Verificar o dialeto do CSV e delimitar corretamente campos com vírgula usando aspas quando necessário.",
+      "Isso mantém o conteúdo textual dentro de um campo e evita deslocamento das demais colunas."
+    ],
+    "wrongs": [
+      [
+        "Remover todas as vírgulas do endereço e substituir os dados sem conferir.",
+        "Alterar dados não é o mesmo que configurar a interpretação do arquivo."
+      ],
+      [
+        "Pressupor que um CSV inclui todas as abas e fórmulas originais.",
+        "O formato de texto não preserva esses recursos de planilha."
+      ],
+      [
+        "Trocar a extensão do arquivo por XLSX sem converter seu conteúdo.",
+        "Renomear não transforma a estrutura textual em formato de pasta de trabalho."
+      ]
+    ],
+    "nuance": "No Brasil, alguns programas exportam CSV com ponto e vírgula como variante; o separador precisa ser confirmado. O RFC 4180 descreve vírgulas e o escape com aspas duplas.",
+    "procedure": "Abrir o arquivo como texto, conferir aspas e separadores, importar uma amostra e comparar colunas e acentuação.",
+    "risk": "Importação com separador incorreto pode deslocar dados para colunas erradas e causar erros em cadastros."
+  },
+  "INF-26-004": {
+    "terms": [
+      [
+        "Interoperabilidade",
+        "capacidade de sistemas ou organizações trocarem e utilizarem informações de modo compreensível."
+      ],
+      [
+        "Formato aberto",
+        "formato cuja especificação é publicamente acessível e utilizável conforme suas condições técnicas."
+      ],
+      [
+        "API",
+        "interface documentada que permite programas solicitar operações ou dados de outro sistema segundo regras definidas."
+      ]
+    ],
+    "facts": [
+      [
+        "Trocar arquivos num padrão conhecido ajuda a interoperabilidade, mas não resolve sozinho diferenças de significado.",
+        "Dois sistemas precisam interpretar os campos da mesma maneira."
+      ],
+      [
+        "Uma API pode exigir autenticação e autorização para determinados recursos.",
+        "Uma interface técnica não significa acesso irrestrito."
+      ],
+      [
+        "Um formato aberto pode facilitar integração e reduzir dependência de um único fornecedor.",
+        "A existência de documentação pública permite implementar leitores e escritores compatíveis."
+      ]
+    ],
+    "myth": [
+      "Usar CSV garante automaticamente que todos os sistemas interpretarão campos e códigos da mesma forma.",
+      "É preciso combinar estrutura, codificação, unidades e significados; arquivos tecnicamente legíveis podem ser semanticamente incompatíveis."
+    ],
+    "case": "Duas repartições precisam integrar cadastros: uma utiliza “data_evento” no formato dia/mês/ano e outra espera ano-mês-dia no mesmo campo.",
+    "decision": [
+      "Documentar um esquema compartilhado com nomes, unidades, formatos e regras de validação antes da troca.",
+      "A interoperabilidade exige compatibilidade sintática e semântica, não somente arquivo legível."
+    ],
+    "wrongs": [
+      [
+        "Compartilhar arquivos sem informar a ordem e o significado das colunas.",
+        "A interpretação de valores fica ambígua entre sistemas."
+      ],
+      [
+        "Considerar que uma API pública dispensa controles de acesso.",
+        "APIs podem expor recursos sujeitos a autenticação, autorização e limites."
+      ],
+      [
+        "Renomear campos arbitrariamente e presumir que a integração fará a conversão.",
+        "Diferenças de formato e significado precisam ser mapeadas e testadas."
+      ]
+    ],
+    "nuance": "Formatos abertos e APIs podem coexistir; interoperabilidade envolve requisitos de estrutura, significado, processo e segurança.",
+    "procedure": "Comparar exemplos de registros entre origem e destino, testar importação autorizada e validar datas e campos com responsáveis.",
+    "risk": "Falhas de mapeamento podem atribuir datas, setores ou valores incorretos a documentos administrativos."
+  },
+  "INF-26-005": {
+    "terms": [
+      [
+        "Completude",
+        "grau em que os dados necessários para determinado uso estão presentes."
+      ],
+      [
+        "Consistência",
+        "ausência de contradições entre valores, regras ou registros que deveriam concordar."
+      ],
+      [
+        "Acurácia",
+        "proximidade entre um dado e a realidade que ele pretende representar."
+      ]
+    ],
+    "facts": [
+      [
+        "Um registro pode estar completo e ainda conter um valor errado.",
+        "Completude mede presença; acurácia mede correspondência ao fato."
+      ],
+      [
+        "Incompatibilidade entre duas tabelas que deveriam concordar pode indicar falta de consistência.",
+        "Regras de integridade e referências ajudam a localizar divergências."
+      ],
+      [
+        "Validação deve ocorrer na entrada e ao longo do uso dos dados.",
+        "Correções, atualizações e integrações podem introduzir novos problemas."
+      ]
+    ],
+    "myth": [
+      "Se todos os campos do formulário estão preenchidos, os dados são necessariamente corretos e consistentes.",
+      "Preenchimento integral não garante acurácia ou ausência de contradições."
+    ],
+    "case": "Um relatório de matrículas tem todos os campos preenchidos, mas uma data impossível e dois códigos de setor contraditórios em registros relacionados.",
+    "decision": [
+      "Separar verificações de preenchimento, coerência entre tabelas e conferência com a fonte de referência.",
+      "Cada dimensão de qualidade requer evidência própria; um único teste não verifica todas."
+    ],
+    "wrongs": [
+      [
+        "Concluir que o cadastro é preciso porque não existem células vazias.",
+        "A presença de valores nada demonstra sobre sua veracidade."
+      ],
+      [
+        "Apagar automaticamente registros contraditórios sem análise.",
+        "Contradições exigem investigação da fonte; exclusão pode causar perda de informações válidas."
+      ],
+      [
+        "Ignorar a origem e a data da informação por ser um relatório recente.",
+        "Atualidade do relatório não garante acurácia das entradas ou coerência com fontes."
+      ]
+    ],
+    "nuance": "Dimensões de qualidade variam conforme finalidade; atualidade, unicidade e validade podem ser importantes além das três aqui trabalhadas.",
+    "procedure": "Definir regras por coluna, registrar exceções, comparar amostras com fontes e acompanhar correções documentadas.",
+    "risk": "Dados completos porém incorretos podem produzir estatísticas enganosas e decisões injustas."
+  },
+  "INF-27-001": {
+    "terms": [
+      [
+        "Inteligência artificial",
+        "campo que desenvolve sistemas capazes de executar tarefas que exigem capacidades como percepção, previsão ou geração de conteúdo."
+      ],
+      [
+        "Aprendizado de máquina",
+        "abordagem em que modelos identificam padrões a partir de dados durante o treinamento."
+      ],
+      [
+        "IA generativa",
+        "classe de sistemas que produz conteúdo, como texto ou imagens, a partir de padrões aprendidos e instruções recebidas."
+      ]
+    ],
+    "facts": [
+      [
+        "Uma ferramenta de IA generativa pode produzir textos novos com base em instruções.",
+        "Ela gera sequências ou representações a partir de padrões aprendidos, não apenas recupera documentos prontos."
+      ],
+      [
+        "Nem todo sistema de inteligência artificial é generativo.",
+        "Classificadores e previsores podem usar IA sem gerar um texto ou imagem novos."
+      ],
+      [
+        "A saída de um modelo generativo não comprova que os fatos apresentados sejam verdadeiros.",
+        "Fluência linguística e veracidade são propriedades diferentes."
+      ]
+    ],
+    "myth": [
+      "Toda inteligência artificial funciona como um chatbot que escreve textos e imagens.",
+      "IA inclui diversos métodos e aplicações, inclusive classificação e previsão sem geração de conteúdo."
+    ],
+    "case": "Uma secretaria pretende classificar solicitações por assunto e também elaborar rascunhos de respostas, mas confunde essas tarefas como se exigissem sempre o mesmo tipo de IA.",
+    "decision": [
+      "Distinguir classificação de documentos e geração de texto, escolhendo ferramentas autorizadas para cada finalidade.",
+      "Uma tarefa categoriza entradas; a outra produz conteúdo que deverá ser conferido."
+    ],
+    "wrongs": [
+      [
+        "Tratar um classificador estatístico como redator confiável de ofícios sem verificar a função.",
+        "A capacidade de classificar não equivale à capacidade de produzir texto apropriado."
+      ],
+      [
+        "Usar o rascunho gerado como versão final sem leitura.",
+        "A geração pode inserir informações falsas ou inadequadas ao contexto institucional."
+      ],
+      [
+        "Concluir que todo sistema automático é necessariamente IA generativa.",
+        "Automação baseada em regras pode funcionar sem modelos geradores."
+      ]
+    ],
+    "nuance": "Termos e capacidades variam por produto; um mesmo serviço pode combinar regras, busca, classificação e geração.",
+    "procedure": "Descrever a tarefa, identificar entradas e saídas esperadas e comparar resultado de teste com a necessidade administrativa.",
+    "risk": "Confundir classes de sistemas cria expectativas irreais e pode encaminhar dados a ferramentas inadequadas."
+  },
+  "INF-27-002": {
+    "terms": [
+      [
+        "Alucinação de IA",
+        "produção de uma resposta aparentemente plausível que contém informação inventada, não sustentada ou incorreta."
+      ],
+      [
+        "Verificação de fontes",
+        "conferência de afirmações contra registros primários e referências efetivamente acessíveis."
+      ],
+      [
+        "Supervisão humana",
+        "avaliação e responsabilidade de pessoa autorizada antes de aceitar ou usar o resultado gerado."
+      ]
+    ],
+    "facts": [
+      [
+        "Uma resposta fluente pode incluir citação inexistente ou atribuição incorreta.",
+        "A apresentação confiante não substitui evidência documental."
+      ],
+      [
+        "Conferir datas e números na origem reduz o risco de propagar erros de IA.",
+        "A verificação externa identifica inconsistências factuais não visíveis no texto."
+      ],
+      [
+        "A revisão deve considerar o impacto do uso e quem responde pelo documento.",
+        "Tarefas sensíveis exigem controle e responsabilidade humana adequados."
+      ]
+    ],
+    "myth": [
+      "Uma resposta de IA com tom seguro e referências formatadas corretamente dispensa conferência.",
+      "Referências e dados podem ser fabricados; aparência formal não comprova autenticidade."
+    ],
+    "case": "Um rascunho gerado cita um decreto com número convincente e atribui prazo de atendimento de dez dias, mas a equipe não encontrou a norma na fonte oficial.",
+    "decision": [
+      "Suspender a publicação da afirmação e verificar a existência e o conteúdo da norma em fonte oficial.",
+      "Dados normativos não podem ser adotados apenas por plausibilidade textual."
+    ],
+    "wrongs": [
+      [
+        "Publicar o texto porque a citação parece técnica e completa.",
+        "Formatação não comprova existência nem vigência da norma."
+      ],
+      [
+        "Pedir à mesma ferramenta apenas que reafirme sua resposta e encerrar a revisão.",
+        "Repetir a geração não é validação independente por fonte primária."
+      ],
+      [
+        "Eliminar referências e manter o prazo sem qualquer conferência.",
+        "Remover a fonte não torna a alegação mais confiável."
+      ]
+    ],
+    "nuance": "Uma busca com recuperação de documentos pode reduzir certos erros, mas não garante exatidão; fontes encontradas também exigem leitura contextual.",
+    "procedure": "Abrir a fonte oficial, localizar o dispositivo, conferir versão e data e registrar a decisão de revisão humana.",
+    "risk": "Propagar uma referência inexistente em comunicação oficial pode induzir cidadãos a erros de prazo ou procedimento."
+  },
+  "INF-27-003": {
+    "terms": [
+      [
+        "Dado pessoal",
+        "informação relacionada a pessoa natural identificada ou identificável, nos termos aplicáveis da LGPD."
+      ],
+      [
+        "Minimização de dados",
+        "uso apenas dos dados necessários e pertinentes para uma finalidade definida."
+      ],
+      [
+        "Ferramenta autorizada",
+        "serviço aprovado para a atividade pela instituição, com regras de acesso, retenção e tratamento conhecidas."
+      ]
+    ],
+    "facts": [
+      [
+        "Antes de utilizar IA com documentos institucionais, é necessário verificar a autorização e os dados envolvidos.",
+        "Termos de uso e políticas de segurança podem limitar entradas permitidas."
+      ],
+      [
+        "Remover nomes nem sempre torna um conjunto anônimo.",
+        "Combinações de identificadores indiretos podem permitir reidentificação."
+      ],
+      [
+        "A finalidade do tratamento e o mínimo necessário devem orientar o envio de dados.",
+        "Mesmo serviços legítimos não devem receber informações excedentes por conveniência."
+      ]
+    ],
+    "myth": [
+      "Basta apagar o nome de uma planilha para que qualquer dado restante possa ser enviado a uma IA pública sem restrições.",
+      "Identificadores indiretos e contextuais podem permitir reidentificação, e a política institucional continua aplicável."
+    ],
+    "case": "Um servidor deseja pedir a uma ferramenta de IA que resuma uma tabela de atendimentos contendo nomes, datas, números de documentos e circunstâncias particulares.",
+    "decision": [
+      "Consultar a política do órgão e utilizar somente dados necessários em ferramenta autorizada, preferindo dados agregados quando apropriado.",
+      "A finalidade não exige necessariamente expor identificadores pessoais no serviço de IA."
+    ],
+    "wrongs": [
+      [
+        "Colar a tabela integral em conta pessoal não homologada.",
+        "O órgão pode perder controle sobre compartilhamento e retenção dos dados."
+      ],
+      [
+        "Excluir apenas a coluna nome e presumir anonimização irreversível.",
+        "Outros campos combinados podem identificar pessoas."
+      ],
+      [
+        "Publicar o resumo sem conferir se revela casos individuais.",
+        "Resultados agregados podem ainda expor informações sensíveis em grupos pequenos."
+      ]
+    ],
+    "nuance": "O conceito de dado anonimizado exige avaliar meios razoáveis de reidentificação, e não somente remover um campo.",
+    "procedure": "Revisar finalidade, autorização, categorias de dados, possíveis identificadores e as saídas antes de compartilhar.",
+    "risk": "Divulgação indevida pode afetar a privacidade de titulares e violar obrigações institucionais."
+  },
+  "INF-27-004": {
+    "terms": [
+      [
+        "Automação baseada em regras",
+        "execução de etapas definidas explicitamente por condições e procedimentos conhecidos."
+      ],
+      [
+        "Assistência por IA",
+        "uso de um modelo para sugerir, classificar ou redigir saídas que exigem avaliação do contexto."
+      ],
+      [
+        "Validação humana",
+        "conferência autorizada da qualidade e adequação do resultado antes de qualquer ação relevante."
+      ]
+    ],
+    "facts": [
+      [
+        "Uma regra de renomeação de arquivos pode ser automatizada sem inteligência artificial.",
+        "Uma condição explícita pode determinar a ação em um script simples."
+      ],
+      [
+        "IA pode auxiliar a redigir rascunhos, mas o conteúdo exige conferência antes de envio oficial.",
+        "A saída pode apresentar omissões, imprecisões ou tom inadequado."
+      ],
+      [
+        "A automação deve ter pontos de controle proporcionais ao risco de erro.",
+        "Rotinas com efeitos em registros ou direitos exigem validação apropriada."
+      ]
+    ],
+    "myth": [
+      "Toda tarefa automática é inteligência artificial e não necessita supervisão depois de configurada.",
+      "Automação baseada em regras não é necessariamente IA; falhas ou exceções podem exigir revisão."
+    ],
+    "case": "Uma equipe precisa padronizar nomes de arquivos e elaborar minutas de respostas, mas deseja automatizar ambos os processos sem conferir resultados.",
+    "decision": [
+      "Usar regras testadas para nomes e assistência supervisionada para minutas, com amostra, revisão e autorização.",
+      "Cada atividade possui riscos e condições de verificação diferentes."
+    ],
+    "wrongs": [
+      [
+        "Permitir que uma IA publique respostas oficiais sem revisão por responsável.",
+        "Uma minuta pode conter erro, dado indevido ou informação não fundamentada."
+      ],
+      [
+        "Apagar documentos originais após rodar um script sem teste prévio.",
+        "A automação pode executar um padrão incorreto em vários arquivos."
+      ],
+      [
+        "Presumir que o fluxo não falha porque funcionou uma vez.",
+        "Mudanças de entrada e situações excepcionais podem exigir tratamento adicional."
+      ]
+    ],
+    "nuance": "Automatizar não significa decidir sem governança; tarefas com consequências administrativas precisam de controles e rastreabilidade.",
+    "procedure": "Testar em cópias, conferir amostras, documentar exceções e exigir aprovação humana nas saídas de maior impacto.",
+    "risk": "Uma regra executada em lote pode multiplicar rapidamente um erro de classificação, alteração ou publicação."
+  },
+  "INF-27-005": {
+    "terms": [
+      [
+        "Evidência verificável",
+        "registro, documento ou referência que pode ser consultado para sustentar uma afirmação."
+      ],
+      [
+        "Autoria e procedência",
+        "identificação de quem produziu, publicou ou modificou um conteúdo e de onde veio."
+      ],
+      [
+        "Avaliação crítica",
+        "análise de consistência, contexto, atualização e confiabilidade antes de utilizar informação."
+      ]
+    ],
+    "facts": [
+      [
+        "A presença de um cadeado HTTPS não comprova que o conteúdo da página é verdadeiro.",
+        "HTTPS protege a comunicação, não certifica a exatidão editorial do site."
+      ],
+      [
+        "Uma imagem ou texto gerado digitalmente pode exigir verificação de procedência.",
+        "Aspecto realista não é prova de origem ou autenticidade."
+      ],
+      [
+        "Duas fontes que copiam a mesma afirmação não representam necessariamente confirmação independente.",
+        "É preciso rastrear a origem e buscar evidências primárias quando possível."
+      ]
+    ],
+    "myth": [
+      "Uma notícia com aparência profissional, URL com HTTPS e muitos compartilhamentos é automaticamente confiável.",
+      "Apresentação visual, conexão criptografada e popularidade não demonstram veracidade ou autoria legítima."
+    ],
+    "case": "Uma mensagem viral mostra uma imagem aparentemente oficial sobre mudança de horário de um serviço e cita portais que apenas repetem a mesma publicação inicial.",
+    "decision": [
+      "Conferir o comunicado nos canais oficiais da instituição e comparar data, contexto e autoria antes de divulgar.",
+      "A autenticidade da informação depende de evidências identificáveis, não de popularidade."
+    ],
+    "wrongs": [
+      [
+        "Encaminhar a imagem sem identificar órgão, data ou documento original.",
+        "Uma imagem plausível pode estar descontextualizada ou modificada."
+      ],
+      [
+        "Considerar três postagens copiadas como três confirmações independentes.",
+        "Reprodução da mesma fonte não constitui verificação cruzada."
+      ],
+      [
+        "Confiar unicamente no cadeado do navegador.",
+        "O cadeado se refere à conexão, não ao conteúdo ou à legitimidade editorial."
+      ]
+    ],
+    "nuance": "Metadados e marcas de procedência podem ajudar, mas podem estar ausentes ou ser manipulados; a ausência de marca não prova que uma obra foi gerada por IA.",
+    "procedure": "Encontrar a publicação original, verificar autoria e data, procurar confirmação institucional e registrar eventuais correções.",
+    "risk": "Publicar informação não verificada pode criar desinformação e comprometer o atendimento ao público."
+  }
+}

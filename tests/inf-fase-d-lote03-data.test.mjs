@@ -17,7 +17,7 @@ const editorial=JSON.parse(readFileSync(new URL('../docs/FASE_D_LOTE_3_BASE_EDIT
 test('Matriz original: 27 módulos e 163 subtópicos, 20 publicados, 7 pendentes',()=>{
  assert.equal(ALL_PLANNED_MODULES.length,27);
  assert.equal(ALL_PLANNED_MODULES.reduce((n,m)=>n+m.subtopics.length,0),163);
- assert.equal(MODULES.length,25);assert.equal(PENDING_MODULES.length,2);
+ assert.equal(MODULES.length,27);assert.equal(PENDING_MODULES.length,0);
  assert.deepEqual(MODULES.slice(10,15).map(m=>m.id),ids);
  assert.deepEqual(validateCatalog(),[]);
 });
@@ -27,7 +27,7 @@ test('29 subtópicos e nenhuma substituição de ID anterior',()=>{
  for(const mid of ids)assert.equal(MODULES.find(m=>m.id===mid).subtopics.length,expected[mid]);
 });
 test('123 aulas no catálogo: uma por subtópico publicado; todas as 29 novas completas',()=>{
- assert.equal(Object.keys(LESSONS).length,153);
+ assert.equal(Object.keys(LESSONS).length,163);
  for(const t of topics){const l=getLesson(t.id);assert.ok(l,t.id);assert.equal(l.id,t.id);
   for(const k of required.filter(x=>x!=='id'))assert.ok(typeof l[k]==='string'&&l[k].length>55,`${t.id} ${k}`);
   assert.ok(l.explanation.length>1100,t.id);
@@ -36,14 +36,14 @@ test('123 aulas no catálogo: uma por subtópico publicado; todas as 29 novas co
  }
 });
 test('123 diagnósticos globais: frente e verso coerentes, uma pergunta por subtópico novo',()=>{
- assert.equal(Object.keys(DIAGNOSTICS).length,25);
+ assert.equal(Object.keys(DIAGNOSTICS).length,27);
  for(const mid of ids){const m=MODULES.find(x=>x.id===mid),cards=getDiagnosticCards(m);
   assert.equal(cards?.length,expected[mid]);assert.equal(new Set(cards.map(c=>c.subtopicId)).size,expected[mid]);
   for(const c of cards){assert.ok(c.question.length>100);assert.ok(c.answer.length>250);assert.ok(topicIds.has(c.subtopicId));}
  }
 });
 test('492 questões cumulativas, 116 novas e IDs globalmente únicos',()=>{
- assert.equal(QUESTIONS.length,612);assert.equal(bank.length,116);
+ assert.equal(QUESTIONS.length,652);assert.equal(bank.length,116);
  assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,QUESTIONS.length);
  for(const mid of ids)assert.equal(questionsForModule(mid).length,expected[mid]*4);
 });

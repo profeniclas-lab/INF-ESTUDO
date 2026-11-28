@@ -24,6 +24,8 @@ import { INF_22_QUESTIONS } from "./informatica/inf-22-questions.js";
 import { INF_23_QUESTIONS } from "./informatica/inf-23-questions.js";
 import { INF_24_QUESTIONS } from "./informatica/inf-24-questions.js";
 import { INF_25_QUESTIONS } from "./informatica/inf-25-questions.js";
+import { INF_26_QUESTIONS } from "./informatica/inf-26-questions.js";
+import { INF_27_QUESTIONS } from "./informatica/inf-27-questions.js";
 export const QUESTIONS = Object.freeze([
   ...INF_01_QUESTIONS,
   ...INF_02_QUESTIONS,
@@ -49,6 +51,8 @@ export const QUESTIONS = Object.freeze([
   ...INF_22_QUESTIONS,
   ...INF_23_QUESTIONS,
   ...INF_24_QUESTIONS,
-  ...INF_25_QUESTIONS
+  ...INF_25_QUESTIONS,
+  ...INF_26_QUESTIONS,
+  ...INF_27_QUESTIONS
 ]);
 export const questionsForModule = id => QUESTIONS.filter(q => q.moduleId === id);

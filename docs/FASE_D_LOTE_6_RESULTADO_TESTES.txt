@@ -1,0 +1,32 @@
+INF-ESTUDO — Fase D, Lote 6 | REGISTRO REAL DE TESTES
+
+Montagem local a partir dos arquivos de Lotes anteriores + novo conteúdo Lote 6; não é clone integral da branch GitHub.
+A montagem inclui substitutos de dependências de revisão e um estado inicial para fins de teste SOMENTE; esses substitutos NÃO são distribuídos no ZIP.
+
+EXECUTADOS: 157 verificações aprovadas, 0 falhas, 0 ignoradas.
+- 137 verificações de currículo e regressão de lotes anteriores.
+- 20 verificações novas do Lote 6 (8 dados, 4 gabaritos, 8 integrações).
+- Conferência de 40 respostas derivadas da base editorial, comparadas ao texto selecionado no gabarito.
+- Sessões dos dois módulos, 16 questões sem repetição por módulo, autoavaliação, filtro de não respondidas, comentários e indexação.
+
+NÃO EXECUTADOS nesta montagem:
+- `tests/inf-fase-d-lote01r-integration.test.mjs`
+- `tests/inf-fase-d-lote02-integration.test.mjs`
+Razão: os dois testes importam `module-detail.js`, que exige `module-achievement.js` e outras dependências não presentes nos ZIPs de conteúdo usados nesta montagem; sua execução exploratória falhou com ERR_MODULE_NOT_FOUND e não com falha do currículo.
+Reexecutar com o repositório completo instalado.
+
+PENDENTES: homologação visual no GitHub Pages, integração real com Google Drive e armazenamento, revisão externa e independente da precisão semântica das questões.
+
+RESUMO DA EXECUÇÃO:
+  ...
+1..157
+# tests 157
+# suites 0
+# pass 157
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1031.677426
+
+ATUALIZAÇÃO DE BASE: após a montagem, a branch `nova-arquitetura` passou a conter os arquivos pedagógicos INF-21 a INF-25 no commit 851a5cd56126702026a8dcde91a7e9d4132c4886. O conteúdo do Lote 6 continua incremental sobre o Lote 5.

@@ -24,6 +24,8 @@ import { INF_22_DIAGNOSTICS } from "./informatica/inf-22-diagnostics.js";
 import { INF_23_DIAGNOSTICS } from "./informatica/inf-23-diagnostics.js";
 import { INF_24_DIAGNOSTICS } from "./informatica/inf-24-diagnostics.js";
 import { INF_25_DIAGNOSTICS } from "./informatica/inf-25-diagnostics.js";
+import { INF_26_DIAGNOSTICS } from "./informatica/inf-26-diagnostics.js";
+import { INF_27_DIAGNOSTICS } from "./informatica/inf-27-diagnostics.js";
 export const DIAGNOSTICS = Object.freeze({
   ...INF_01_DIAGNOSTICS,
   ...INF_02_DIAGNOSTICS,
@@ -49,7 +51,9 @@ export const DIAGNOSTICS = Object.freeze({
   ...INF_22_DIAGNOSTICS,
   ...INF_23_DIAGNOSTICS,
   ...INF_24_DIAGNOSTICS,
-  ...INF_25_DIAGNOSTICS
+  ...INF_25_DIAGNOSTICS,
+  ...INF_26_DIAGNOSTICS,
+  ...INF_27_DIAGNOSTICS
 });
 export function getDiagnosticCards(module) {
   const entries = module && DIAGNOSTICS[module.id];

@@ -1136,7 +1136,7 @@ export const ALL_PLANNED_MODULES = Object.freeze([
         "priority": "complementar"
       }
     ],
-    "status": "em_preparacao"
+    "status": "disponivel"
   },
   {
     "id": "INF-27",
@@ -1175,7 +1175,7 @@ export const ALL_PLANNED_MODULES = Object.freeze([
         "priority": "complementar"
       }
     ],
-    "status": "em_preparacao"
+    "status": "disponivel"
   }
 ]);
 export const MODULES = Object.freeze(ALL_PLANNED_MODULES.filter(m => m.status === 'disponivel'));

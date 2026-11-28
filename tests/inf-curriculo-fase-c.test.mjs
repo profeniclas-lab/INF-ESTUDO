@@ -34,8 +34,8 @@ test('IDs estáveis e únicos; plano curricular original preservado',()=>{
  assert.equal(unique.size,163);
 });
 test('Publicação gradual: primeiros 20 disponíveis; demais 7 pendentes',()=>{
- assert.deepEqual(MODULES.map(m=>m.id),Array.from({length:25},(_,i)=>`INF-${String(i+1).padStart(2,'0')}`));
- assert.equal(PENDING_MODULES.length,2);
+ assert.deepEqual(MODULES.map(m=>m.id),Array.from({length:27},(_,i)=>`INF-${String(i+1).padStart(2,'0')}`));
+ assert.equal(PENDING_MODULES.length,0);
  assert.ok(PENDING_MODULES.every(m=>m.status==='em_preparacao'));
  assert.ok(getModuleById('INF-05'));
  assert.ok(getModuleById('INF-06'));assert.ok(getModuleById('INF-11'));
@@ -57,15 +57,16 @@ test('27 módulos e pré-requisitos sem ciclos',()=>{
 });
 test('Contratos disponibilizam materiais somente dos módulos publicados',()=>{
  assert.deepEqual(Object.keys(DIAGNOSTICS).sort(),MODULES.map(m=>m.id).sort());
- assert.equal(Object.keys(LESSONS).length,153);
- assert.equal(QUESTIONS.length,612);
+ assert.equal(Object.keys(LESSONS).length,163);
+ assert.equal(QUESTIONS.length,652);
  for(const module of MODULES){
   assert.equal(getDiagnosticCards(module)?.length,module.subtopics.length);
   for(const topic of module.subtopics)assert.ok(getLesson(topic.id));
   assert.equal(questionsForModule(module.id).length,module.subtopics.length*4);
  }
- assert.equal(getDiagnosticCards(PENDING_MODULES[0]),null);
- assert.equal(questionsForModule('INF-26').length,0);
+ assert.equal(PENDING_MODULES.length,0);
+ assert.equal(questionsForModule('INF-26').length,20);
+ assert.equal(questionsForModule('INF-27').length,20);
 });
 test('Interface lista disponibilidade de modo dinâmico',()=>{
  const src=read('js/features/modules.js');
