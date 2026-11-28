@@ -325,7 +325,7 @@ export const INF_03_QUESTIONS = [
     "topic": "Arquivos, pastas, caminhos e extensões",
     "type": "lacunas",
     "difficulty": "dificil",
-    "stem": "Complete a lacuna para orientar a equipe: “Uma pessoa salvou relatorio.pdf em duas pastas diferentes e precisa localizar a versão de novembro. Nessa situação, deve-se ____.”",
+    "stem": "Situação: “Uma pessoa salvou relatorio.pdf em duas pastas diferentes e precisa localizar a versão de novembro.” Na ficha de atendimento, complete a lacuna do campo “Conclusão técnica ou providência: ____”. Escolha a alternativa que descreve corretamente o fato ou a ação indicada.",
     "options": [
       "Comparar somente os nomes, pois o sistema nunca aceita arquivos homônimos.",
       "Decidir exclusivamente pela extensão .pdf, ignorando a pasta de origem.",

@@ -209,7 +209,7 @@ export const INF_01_QUESTIONS = [
     "topic": "Hardware, software e firmware: diferenças e exemplos",
     "type": "lacunas",
     "difficulty": "dificil",
-    "stem": "Complete a lacuna para orientar a equipe: “Ao atualizar o código interno de uma impressora, o técnico não substituiu suas peças. Nessa situação, deve-se ____.”",
+    "stem": "Situação: “Ao atualizar o código interno de uma impressora, o técnico não substituiu suas peças.” Na ficha de atendimento, complete a lacuna do campo “Conclusão técnica ou providência: ____”. Escolha a alternativa que descreve corretamente o fato ou a ação indicada.",
     "options": [
       "Foi atualizado o firmware do equipamento.",
       "Atualizou apenas o driver de impressão instalado no computador.",
@@ -557,7 +557,7 @@ export const INF_01_QUESTIONS = [
     "topic": "Interface gráfica, janelas, ícones e menus",
     "type": "lacunas",
     "difficulty": "dificil",
-    "stem": "Complete a lacuna para orientar a equipe: “Após retirar um atalho da área de trabalho, o editor de texto continua instalado. Nessa situação, deve-se ____.”",
+    "stem": "Situação: “Após retirar um atalho da área de trabalho, o editor de texto continua instalado.” Na ficha de atendimento, complete a lacuna do campo “Conclusão técnica ou providência: ____”. Escolha a alternativa que descreve corretamente o fato ou a ação indicada.",
     "options": [
       "Foi removido somente o executável do programa, sem os dados.",
       "O atalho foi convertido em um novo aplicativo instalado.",

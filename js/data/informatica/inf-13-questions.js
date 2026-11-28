@@ -102,10 +102,10 @@ export const INF_13_QUESTIONS = [
     ],
     "answer": 2,
     "optionComments": [
-      "Combinação incorreta: I deveria integrar a resposta. Ambos criam apresentações editáveis.",
-      "Combinação incorreta: I deveria integrar a resposta. Ambos criam apresentações editáveis.",
+      "A combinação “Apenas II” é incorreta: inclui como verdadeira(s) II, embora não seja(m) correta(s) no contexto; deixa de incluir I, III, que é(são) verdadeira(s). Fundamento técnico: I correta: Ambos criam apresentações editáveis. II incorreta: Implementações, traduções e versões podem divergir. III correta: Ambos oferecem páginas, estilos e formatação de documentos.",
+      "A combinação “Apenas III” é incorreta: deixa de incluir I, que é(são) verdadeira(s). Fundamento técnico: I correta: Ambos criam apresentações editáveis. II incorreta: Implementações, traduções e versões podem divergir. III correta: Ambos oferecem páginas, estilos e formatação de documentos.",
       "Combinação correta: I é válida: Ambos criam apresentações editáveis. II é falsa: Implementações, traduções e versões podem divergir. III é válida: Ambos oferecem páginas, estilos e formatação de documentos.",
-      "Combinação incorreta: III deveria integrar a resposta. Ambos oferecem páginas, estilos e formatação de documentos."
+      "A combinação “Apenas I” é incorreta: deixa de incluir III, que é(são) verdadeira(s). Fundamento técnico: I correta: Ambos criam apresentações editáveis. II incorreta: Implementações, traduções e versões podem divergir. III correta: Ambos oferecem páginas, estilos e formatação de documentos."
     ],
     "explanation": "I correta: Ambos criam apresentações editáveis. II incorreta: Implementações, traduções e versões podem divergir. III correta: Ambos oferecem páginas, estilos e formatação de documentos.",
     "concept": "Word, Excel e PowerPoint correspondem principalmente a Writer, Calc e Impress, mas ferramentas parecidas não garantem comportamento idêntico.",
@@ -158,9 +158,9 @@ export const INF_13_QUESTIONS = [
     ],
     "answer": 3,
     "optionComments": [
-      "Combinação incorreta: III deveria integrar a resposta. O arquivo comporta células, fórmulas e folhas.",
-      "Combinação incorreta: I deveria integrar a resposta. É usado para slides editáveis no Impress.",
-      "Combinação incorreta: I deveria integrar a resposta. É usado para slides editáveis no Impress.",
+      "A combinação “Apenas I” é incorreta: deixa de incluir III, que é(são) verdadeira(s). Fundamento técnico: I correta: É usado para slides editáveis no Impress. II incorreta: Conversão exige gravação apropriada por software compatível. III correta: O arquivo comporta células, fórmulas e folhas.",
+      "A combinação “Apenas II” é incorreta: inclui como verdadeira(s) II, embora não seja(m) correta(s) no contexto; deixa de incluir I, III, que é(são) verdadeira(s). Fundamento técnico: I correta: É usado para slides editáveis no Impress. II incorreta: Conversão exige gravação apropriada por software compatível. III correta: O arquivo comporta células, fórmulas e folhas.",
+      "A combinação “Apenas III” é incorreta: deixa de incluir I, que é(são) verdadeira(s). Fundamento técnico: I correta: É usado para slides editáveis no Impress. II incorreta: Conversão exige gravação apropriada por software compatível. III correta: O arquivo comporta células, fórmulas e folhas.",
       "Combinação correta: I é válida: É usado para slides editáveis no Impress. II é falsa: Conversão exige gravação apropriada por software compatível. III é válida: O arquivo comporta células, fórmulas e folhas."
     ],
     "explanation": "I correta: É usado para slides editáveis no Impress. II incorreta: Conversão exige gravação apropriada por software compatível. III correta: O arquivo comporta células, fórmulas e folhas.",
@@ -218,10 +218,10 @@ export const INF_13_QUESTIONS = [
     ],
     "answer": 1,
     "optionComments": [
-      "Associação incorreta para 'ODS': Planilha OpenDocument. O item da coluna II indicado nessa proposta descreve outro conceito.",
+      "Correspondência incorreta: o item 2 (ODS) foi associado a C (Apresentação OpenDocument), mas corresponde a A (Planilha OpenDocument); o item 3 (ODP) foi associado a A (Planilha OpenDocument), mas corresponde a C (Apresentação OpenDocument). A sequência proposta não respeita as definições de todas as colunas.",
       "Associação correta: ODT corresponde a Documento de texto OpenDocument.; ODS corresponde a Planilha OpenDocument.; ODP corresponde a Apresentação OpenDocument.",
-      "Associação incorreta para 'ODT': Documento de texto OpenDocument. O item da coluna II indicado nessa proposta descreve outro conceito.",
-      "Associação incorreta para 'ODT': Documento de texto OpenDocument. O item da coluna II indicado nessa proposta descreve outro conceito."
+      "Correspondência incorreta: o item 1 (ODT) foi associado a A (Planilha OpenDocument), mas corresponde a B (Documento de texto OpenDocument); o item 2 (ODS) foi associado a B (Documento de texto OpenDocument), mas corresponde a A (Planilha OpenDocument). A sequência proposta não respeita as definições de todas as colunas.",
+      "Correspondência incorreta: o item 1 (ODT) foi associado a A (Planilha OpenDocument), mas corresponde a B (Documento de texto OpenDocument); o item 2 (ODS) foi associado a C (Apresentação OpenDocument), mas corresponde a A (Planilha OpenDocument); o item 3 (ODP) foi associado a B (Documento de texto OpenDocument), mas corresponde a C (Apresentação OpenDocument). A sequência proposta não respeita as definições de todas as colunas."
     ],
     "explanation": "ODT: Documento de texto OpenDocument.; ODS: Planilha OpenDocument.; ODP: Apresentação OpenDocument.",
     "concept": "DOCX, XLSX e PPTX são formatos Office Open XML; ODT, ODS e ODP pertencem à família OpenDocument para texto, planilha e apresentação.",
@@ -274,10 +274,10 @@ export const INF_13_QUESTIONS = [
     ],
     "answer": 2,
     "optionComments": [
-      "Associação incorreta para 'Salvar': Persistir alterações do documento. O item da coluna II indicado nessa proposta descreve outro conceito.",
-      "Associação incorreta para 'Salvar': Persistir alterações do documento. O item da coluna II indicado nessa proposta descreve outro conceito.",
+      "Correspondência incorreta: o item 1 (Salvar) foi associado a B (Produzir saída em formato de intercâmbio ou distribuição), mas corresponde a A (Persistir alterações do documento); o item 2 (Salvar como) foi associado a A (Persistir alterações do documento), mas corresponde a C (Gravar com outra identidade, local ou formato); o item 3 (Exportar) foi associado a C (Gravar com outra identidade, local ou formato), mas corresponde a B (Produzir saída em formato de intercâmbio ou distribuição). A sequência proposta não respeita as definições de todas as colunas.",
+      "Correspondência incorreta: o item 1 (Salvar) foi associado a B (Produzir saída em formato de intercâmbio ou distribuição), mas corresponde a A (Persistir alterações do documento); o item 3 (Exportar) foi associado a A (Persistir alterações do documento), mas corresponde a B (Produzir saída em formato de intercâmbio ou distribuição). A sequência proposta não respeita as definições de todas as colunas.",
       "Associação correta: Salvar corresponde a Persistir alterações do documento.; Salvar como corresponde a Gravar com outra identidade, local ou formato.; Exportar corresponde a Produzir saída em formato de intercâmbio ou distribuição.",
-      "Associação incorreta para 'Salvar como': Gravar com outra identidade, local ou formato. O item da coluna II indicado nessa proposta descreve outro conceito."
+      "Correspondência incorreta: o item 2 (Salvar como) foi associado a B (Produzir saída em formato de intercâmbio ou distribuição), mas corresponde a C (Gravar com outra identidade, local ou formato); o item 3 (Exportar) foi associado a C (Gravar com outra identidade, local ou formato), mas corresponde a B (Produzir saída em formato de intercâmbio ou distribuição). A sequência proposta não respeita as definições de todas as colunas."
     ],
     "explanation": "Salvar: Persistir alterações do documento.; Salvar como: Gravar com outra identidade, local ou formato.; Exportar: Produzir saída em formato de intercâmbio ou distribuição.",
     "concept": "Salvar grava o trabalho no formato escolhido; Salvar como permite definir outro nome, local ou formato; Exportar costuma produzir uma representação destinada a outro uso.",

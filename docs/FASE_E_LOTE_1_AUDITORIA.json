@@ -1,0 +1,1806 @@
+{
+  "schema": "inf-estudo/audit-phase-e/1",
+  "readOnly": true,
+  "summary": {
+    "modules": 27,
+    "subtopics": 163,
+    "lessons": 163,
+    "diagnostics": 163,
+    "questions": 652,
+    "medium": 326,
+    "hard": 326,
+    "errors": 0,
+    "observations": 295
+  },
+  "checked": [
+    "Catálogo de módulos e pré-requisitos",
+    "Disponibilidade de aulas e cartões",
+    "Tipos e quantidades de questões",
+    "Campos e vínculos de IDs",
+    "Índices de gabarito e alternativas",
+    "Comentários duplicados",
+    "Gramática dos enunciados de lacunas sinalizados",
+    "Dados textuais sem referências anteriores",
+    "Seleção teoricamente disponível de questões por módulo"
+  ],
+  "notVerified": [
+    "Segunda resolução independente de todos os 652 gabaritos",
+    "Correção técnica humana de cada distrator",
+    "Testes ponta a ponta do navegador com motor integral",
+    "Login OAuth e operação real do Google Drive",
+    "Persistência entre dispositivos",
+    "Compatibilidade de cada edição de software e norma até a data atual"
+  ],
+  "issues": [
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-01-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-01-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-01-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-01-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-01-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-01-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-02-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-02-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-02-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-02-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-02-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-02-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-03-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-03-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-03-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-03-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-03-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-03-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-04-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-04-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-04-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-04-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-04-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-04-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-04-007",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-05-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-05-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-05-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-05-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-05-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-05-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-06-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-06-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-06-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-06-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-06-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-06-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-06-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-06-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-06-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-06-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-07-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-07-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-07-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-07-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-07-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-07-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-07-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-07-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-07-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-07-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-07-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-07-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-08-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-08-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-08-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-08-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-08-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-08-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-08-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-08-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-08-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-08-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-08-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-08-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-08-007",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-08-007",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-09-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-09-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-09-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-09-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-09-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-09-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-09-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-09-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-09-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-09-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-09-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-09-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-09-007",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-09-007",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-10-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-10-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-10-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-10-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-10-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-10-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-10-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-10-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-10-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-10-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-10-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-10-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-10-007",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-10-007",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-10-008",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-10-008",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-11-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-11-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-11-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-11-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-11-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-11-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-11-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-11-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-11-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-11-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-11-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-11-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-12-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-12-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-12-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-12-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-12-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-12-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-12-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-12-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-12-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-12-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-12-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-12-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-13-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-13-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-13-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-13-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-13-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-13-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-13-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-13-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-13-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-13-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-14-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-14-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-14-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-14-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-14-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-14-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-14-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-14-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-14-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-14-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-14-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-14-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-15-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-15-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-15-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-15-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-15-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-15-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-15-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-15-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-15-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-15-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-15-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-15-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-16-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-16-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-16-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-16-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-16-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-16-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-16-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-16-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-16-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-16-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-16-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-16-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-17-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-17-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-17-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-17-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-17-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-17-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-17-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-17-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-17-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-17-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-17-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-17-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-18-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-18-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-18-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-18-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-18-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-18-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-18-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-18-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-18-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-18-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-18-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-18-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-19-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-19-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-19-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-19-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-19-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-19-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-19-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-19-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-19-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-19-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-19-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-19-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-20-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-20-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-20-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-20-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-20-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-20-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-20-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-20-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-20-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-20-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-20-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-20-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-21-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-21-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-21-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-21-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-21-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-21-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-21-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-21-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-21-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-21-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-21-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-21-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-22-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-22-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-22-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-22-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-22-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-22-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-22-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-22-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-22-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-22-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-22-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-22-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-23-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-23-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-23-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-23-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-23-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-23-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-23-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-23-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-23-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-23-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-23-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-23-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-24-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-24-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-24-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-24-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-24-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-24-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-24-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-24-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-24-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-24-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-24-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-24-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-25-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-25-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-25-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-25-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-25-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-25-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-25-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-25-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-25-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-25-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-25-006",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-25-006",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-26-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-26-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-26-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-26-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-26-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-26-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-26-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-26-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-26-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-26-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-27-001",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-27-001",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-27-002",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-27-002",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-27-003",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-27-003",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-27-004",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-27-004",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    },
+    {
+      "severity": "observacao",
+      "code": "PEGADINHA_REPETIDA",
+      "ref": "INF-27-005",
+      "detail": "As quatro questões reutilizam exatamente o mesmo campo trap"
+    },
+    {
+      "severity": "observacao",
+      "code": "DICA_REPETIDA",
+      "ref": "INF-27-005",
+      "detail": "As quatro questões reutilizam exatamente a mesma orientação para concursos"
+    }
+  ]
+}

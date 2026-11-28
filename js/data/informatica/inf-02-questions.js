@@ -441,7 +441,7 @@ export const INF_02_QUESTIONS = [
     "topic": "Impressoras, scanners, multifuncionais e resolução",
     "type": "lacunas",
     "difficulty": "dificil",
-    "stem": "Complete a lacuna para orientar a equipe: “O setor recebeu um PDF composto apenas de imagens escaneadas e precisa pesquisar pelo nome do interessado. Nessa situação, deve-se ____.”",
+    "stem": "Situação: “O setor recebeu um PDF composto apenas de imagens escaneadas e precisa pesquisar pelo nome do interessado.” Na ficha de atendimento, complete a lacuna do campo “Conclusão técnica ou providência: ____”. Escolha a alternativa que descreve corretamente o fato ou a ação indicada.",
     "options": [
       "Usar apenas a opção de ampliar a imagem, sem reconhecimento de caracteres.",
       "Aplicar OCR adequado e conferir o texto reconhecido.",

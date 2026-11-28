@@ -103,9 +103,9 @@ export const INF_15_QUESTIONS = [
     "answer": 0,
     "optionComments": [
       "Associação correta: Guia corresponde a Página de navegação dentro de uma janela.; Janela corresponde a Contêiner independente de uma ou mais guias.; Barra de endereços corresponde a Campo para URL e consultas.",
-      "Associação incorreta para 'Guia': Página de navegação dentro de uma janela. O item da coluna II indicado nessa proposta descreve outro conceito.",
-      "Associação incorreta para 'Guia': Página de navegação dentro de uma janela. O item da coluna II indicado nessa proposta descreve outro conceito.",
-      "Associação incorreta para 'Guia': Página de navegação dentro de uma janela. O item da coluna II indicado nessa proposta descreve outro conceito."
+      "Correspondência incorreta: o item 1 (Guia) foi associado a A (Campo para URL e consultas), mas corresponde a C (Página de navegação dentro de uma janela); o item 3 (Barra de endereços) foi associado a C (Página de navegação dentro de uma janela), mas corresponde a A (Campo para URL e consultas). A sequência proposta não respeita as definições de todas as colunas.",
+      "Correspondência incorreta: o item 1 (Guia) foi associado a A (Campo para URL e consultas), mas corresponde a C (Página de navegação dentro de uma janela); o item 2 (Janela) foi associado a C (Página de navegação dentro de uma janela), mas corresponde a B (Contêiner independente de uma ou mais guias); o item 3 (Barra de endereços) foi associado a B (Contêiner independente de uma ou mais guias), mas corresponde a A (Campo para URL e consultas). A sequência proposta não respeita as definições de todas as colunas.",
+      "Correspondência incorreta: o item 1 (Guia) foi associado a B (Contêiner independente de uma ou mais guias), mas corresponde a C (Página de navegação dentro de uma janela); o item 2 (Janela) foi associado a A (Campo para URL e consultas), mas corresponde a B (Contêiner independente de uma ou mais guias); o item 3 (Barra de endereços) foi associado a C (Página de navegação dentro de uma janela), mas corresponde a A (Campo para URL e consultas). A sequência proposta não respeita as definições de todas as colunas."
     ],
     "explanation": "Guia: Página de navegação dentro de uma janela.; Janela: Contêiner independente de uma ou mais guias.; Barra de endereços: Campo para URL e consultas.",
     "concept": "Guias organizam páginas numa mesma janela; janelas são unidades independentes, e atalhos comuns facilitam navegação sem alterar necessariamente o conteúdo.",
@@ -275,9 +275,9 @@ export const INF_15_QUESTIONS = [
     "answer": 0,
     "optionComments": [
       "Combinação correta: I é válida: Visitas e transferências são informações relacionadas, mas distintas. II é falsa: O cache é armazenamento local de recursos, não a conta remota. III é válida: A reutilização evita baixar certos elementos repetidamente.",
-      "Combinação incorreta: III deveria integrar a resposta. A reutilização evita baixar certos elementos repetidamente.",
-      "Combinação incorreta: I deveria integrar a resposta. Visitas e transferências são informações relacionadas, mas distintas.",
-      "Combinação incorreta: I deveria integrar a resposta. Visitas e transferências são informações relacionadas, mas distintas."
+      "A combinação “Apenas I” é incorreta: deixa de incluir III, que é(são) verdadeira(s). Fundamento técnico: I correta: Visitas e transferências são informações relacionadas, mas distintas. II incorreta: O cache é armazenamento local de recursos, não a conta remota. III correta: A reutilização evita baixar certos elementos repetidamente.",
+      "A combinação “Apenas II” é incorreta: inclui como verdadeira(s) II, embora não seja(m) correta(s) no contexto; deixa de incluir I, III, que é(são) verdadeira(s). Fundamento técnico: I correta: Visitas e transferências são informações relacionadas, mas distintas. II incorreta: O cache é armazenamento local de recursos, não a conta remota. III correta: A reutilização evita baixar certos elementos repetidamente.",
+      "A combinação “Apenas III” é incorreta: deixa de incluir I, que é(são) verdadeira(s). Fundamento técnico: I correta: Visitas e transferências são informações relacionadas, mas distintas. II incorreta: O cache é armazenamento local de recursos, não a conta remota. III correta: A reutilização evita baixar certos elementos repetidamente."
     ],
     "explanation": "I correta: Visitas e transferências são informações relacionadas, mas distintas. II incorreta: O cache é armazenamento local de recursos, não a conta remota. III correta: A reutilização evita baixar certos elementos repetidamente.",
     "concept": "Cookie é dado associado a site ou sessão; cache guarda recursos para reutilização; histórico registra páginas visitadas em determinadas condições.",
@@ -390,9 +390,9 @@ export const INF_15_QUESTIONS = [
     ],
     "answer": 3,
     "optionComments": [
-      "Associação incorreta para 'Zoom': Ajustar ampliação da visualização. O item da coluna II indicado nessa proposta descreve outro conceito.",
-      "Associação incorreta para 'Localizar na página': Buscar ocorrências no documento atual. O item da coluna II indicado nessa proposta descreve outro conceito.",
-      "Associação incorreta para 'Localizar na página': Buscar ocorrências no documento atual. O item da coluna II indicado nessa proposta descreve outro conceito.",
+      "Correspondência incorreta: o item 2 (Zoom) foi associado a C (Preparar saída paginada em papel ou PDF), mas corresponde a B (Ajustar ampliação da visualização); o item 3 (Imprimir) foi associado a B (Ajustar ampliação da visualização), mas corresponde a C (Preparar saída paginada em papel ou PDF). A sequência proposta não respeita as definições de todas as colunas.",
+      "Correspondência incorreta: o item 1 (Localizar na página) foi associado a B (Ajustar ampliação da visualização), mas corresponde a A (Buscar ocorrências no documento atual); o item 2 (Zoom) foi associado a A (Buscar ocorrências no documento atual), mas corresponde a B (Ajustar ampliação da visualização). A sequência proposta não respeita as definições de todas as colunas.",
+      "Correspondência incorreta: o item 1 (Localizar na página) foi associado a B (Ajustar ampliação da visualização), mas corresponde a A (Buscar ocorrências no documento atual); o item 2 (Zoom) foi associado a C (Preparar saída paginada em papel ou PDF), mas corresponde a B (Ajustar ampliação da visualização); o item 3 (Imprimir) foi associado a A (Buscar ocorrências no documento atual), mas corresponde a C (Preparar saída paginada em papel ou PDF). A sequência proposta não respeita as definições de todas as colunas.",
       "Associação correta: Localizar na página corresponde a Buscar ocorrências no documento atual.; Zoom corresponde a Ajustar ampliação da visualização.; Imprimir corresponde a Preparar saída paginada em papel ou PDF."
     ],
     "explanation": "Localizar na página: Buscar ocorrências no documento atual.; Zoom: Ajustar ampliação da visualização.; Imprimir: Preparar saída paginada em papel ou PDF.",
@@ -567,9 +567,9 @@ export const INF_15_QUESTIONS = [
     "answer": 0,
     "optionComments": [
       "Combinação correta: I é válida: O acesso concedido pode alcançar conteúdo ou dados de navegação. II é falsa: Sincronização propaga dados e alterações, podendo incluir exclusões. III é válida: Sites e redes podem continuar observando acessos.",
-      "Combinação incorreta: III deveria integrar a resposta. Sites e redes podem continuar observando acessos.",
-      "Combinação incorreta: I deveria integrar a resposta. O acesso concedido pode alcançar conteúdo ou dados de navegação.",
-      "Combinação incorreta: I deveria integrar a resposta. O acesso concedido pode alcançar conteúdo ou dados de navegação."
+      "A combinação “Apenas I” é incorreta: deixa de incluir III, que é(são) verdadeira(s). Fundamento técnico: I correta: O acesso concedido pode alcançar conteúdo ou dados de navegação. II incorreta: Sincronização propaga dados e alterações, podendo incluir exclusões. III correta: Sites e redes podem continuar observando acessos.",
+      "A combinação “Apenas II” é incorreta: inclui como verdadeira(s) II, embora não seja(m) correta(s) no contexto; deixa de incluir I, III, que é(são) verdadeira(s). Fundamento técnico: I correta: O acesso concedido pode alcançar conteúdo ou dados de navegação. II incorreta: Sincronização propaga dados e alterações, podendo incluir exclusões. III correta: Sites e redes podem continuar observando acessos.",
+      "A combinação “Apenas III” é incorreta: deixa de incluir I, que é(são) verdadeira(s). Fundamento técnico: I correta: O acesso concedido pode alcançar conteúdo ou dados de navegação. II incorreta: Sincronização propaga dados e alterações, podendo incluir exclusões. III correta: Sites e redes podem continuar observando acessos."
     ],
     "explanation": "I correta: O acesso concedido pode alcançar conteúdo ou dados de navegação. II incorreta: Sincronização propaga dados e alterações, podendo incluir exclusões. III correta: Sites e redes podem continuar observando acessos.",
     "concept": "Navegação privativa reduz certos registros locais após a sessão, mas não garante anonimato na rede; perfis, extensões e sincronização têm propósitos diferentes.",
@@ -682,9 +682,9 @@ export const INF_15_QUESTIONS = [
     ],
     "answer": 3,
     "optionComments": [
-      "Associação incorreta para 'Permissão do site': Autorização para acessar recurso como câmera ou notificações. O item da coluna II indicado nessa proposta descreve outro conceito.",
-      "Associação incorreta para 'Permissão do site': Autorização para acessar recurso como câmera ou notificações. O item da coluna II indicado nessa proposta descreve outro conceito.",
-      "Associação incorreta para 'Certificado TLS': Credencial usada na autenticação do servidor durante a conexão segura. O item da coluna II indicado nessa proposta descreve outro conceito.",
+      "Correspondência incorreta: o item 1 (Permissão do site) foi associado a A (Alerta de problema de confiança, permissão ou transporte), mas corresponde a B (Autorização para acessar recurso como câmera ou notificações); o item 2 (Certificado TLS) foi associado a B (Autorização para acessar recurso como câmera ou notificações), mas corresponde a C (Credencial usada na autenticação do servidor durante a conexão segura); o item 3 (Aviso de segurança) foi associado a C (Credencial usada na autenticação do servidor durante a conexão segura), mas corresponde a A (Alerta de problema de confiança, permissão ou transporte). A sequência proposta não respeita as definições de todas as colunas.",
+      "Correspondência incorreta: o item 1 (Permissão do site) foi associado a A (Alerta de problema de confiança, permissão ou transporte), mas corresponde a B (Autorização para acessar recurso como câmera ou notificações); o item 3 (Aviso de segurança) foi associado a B (Autorização para acessar recurso como câmera ou notificações), mas corresponde a A (Alerta de problema de confiança, permissão ou transporte). A sequência proposta não respeita as definições de todas as colunas.",
+      "Correspondência incorreta: o item 2 (Certificado TLS) foi associado a A (Alerta de problema de confiança, permissão ou transporte), mas corresponde a C (Credencial usada na autenticação do servidor durante a conexão segura); o item 3 (Aviso de segurança) foi associado a C (Credencial usada na autenticação do servidor durante a conexão segura), mas corresponde a A (Alerta de problema de confiança, permissão ou transporte). A sequência proposta não respeita as definições de todas as colunas.",
       "Associação correta: Permissão do site corresponde a Autorização para acessar recurso como câmera ou notificações.; Certificado TLS corresponde a Credencial usada na autenticação do servidor durante a conexão segura.; Aviso de segurança corresponde a Alerta de problema de confiança, permissão ou transporte."
     ],
     "explanation": "Permissão do site: Autorização para acessar recurso como câmera ou notificações.; Certificado TLS: Credencial usada na autenticação do servidor durante a conexão segura.; Aviso de segurança: Alerta de problema de confiança, permissão ou transporte.",

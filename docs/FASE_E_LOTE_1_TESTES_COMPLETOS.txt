@@ -1,0 +1,918 @@
+TAP version 13
+# Subtest: Identidade curricular: Informática, 27 módulos e 163 subtópicos
+ok 1 - Identidade curricular: Informática, 27 módulos e 163 subtópicos
+  ---
+  duration_ms: 2.021474
+  type: 'test'
+  ...
+# Subtest: IDs estáveis e únicos; plano curricular original preservado
+ok 2 - IDs estáveis e únicos; plano curricular original preservado
+  ---
+  duration_ms: 0.718748
+  type: 'test'
+  ...
+# Subtest: Publicação gradual: primeiros 20 disponíveis; demais 7 pendentes
+ok 3 - Publicação gradual: primeiros 20 disponíveis; demais 7 pendentes
+  ---
+  duration_ms: 0.30486
+  type: 'test'
+  ...
+# Subtest: Importações pedagógicas não acessam conteúdo PT ou ADM
+ok 4 - Importações pedagógicas não acessam conteúdo PT ou ADM
+  ---
+  duration_ms: 0.734679
+  type: 'test'
+  ...
+# Subtest: 27 módulos e pré-requisitos sem ciclos
+ok 5 - 27 módulos e pré-requisitos sem ciclos
+  ---
+  duration_ms: 0.43778
+  type: 'test'
+  ...
+# Subtest: Contratos disponibilizam materiais somente dos módulos publicados
+ok 6 - Contratos disponibilizam materiais somente dos módulos publicados
+  ---
+  duration_ms: 1.63587
+  type: 'test'
+  ...
+# Subtest: Interface lista disponibilidade de modo dinâmico
+ok 7 - Interface lista disponibilidade de modo dinâmico
+  ---
+  duration_ms: 0.327055
+  type: 'test'
+  ...
+# node:internal/modules/esm/resolve:275
+#     throw new ERR_MODULE_NOT_FOUND(
+#           ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/progress-conflict-guard.js' imported from /mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/storage.js
+#     at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+#     at moduleResolve (node:internal/modules/esm/resolve:860:10)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND',
+#   url: 'file:///mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/progress-conflict-guard.js'
+# }
+# Node.js v22.16.0
+# Subtest: tests/inf-fase-b-lote02.test.mjs
+not ok 2 - tests/inf-fase-b-lote02.test.mjs
+  ---
+  duration_ms: 84.835398
+  type: 'test'
+  location: '/mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/tests/inf-fase-b-lote02.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Conferência cruzada de ce: gabarito corresponde à resolução textual
+ok 9 - Conferência cruzada de ce: gabarito corresponde à resolução textual
+  ---
+  duration_ms: 1.567281
+  type: 'test'
+  ...
+# Subtest: Conferência cruzada de vf: gabarito corresponde à resolução textual
+ok 10 - Conferência cruzada de vf: gabarito corresponde à resolução textual
+  ---
+  duration_ms: 1.612093
+  type: 'test'
+  ...
+# Subtest: Conferência cruzada de afirmacoes: gabarito corresponde à resolução textual
+ok 11 - Conferência cruzada de afirmacoes: gabarito corresponde à resolução textual
+  ---
+  duration_ms: 0.792787
+  type: 'test'
+  ...
+# Subtest: Conferência cruzada de associacao: gabarito corresponde à resolução textual
+ok 12 - Conferência cruzada de associacao: gabarito corresponde à resolução textual
+  ---
+  duration_ms: 0.292728
+  type: 'test'
+  ...
+# Subtest: Conferência cruzada de lacunas: gabarito corresponde à resolução textual
+ok 13 - Conferência cruzada de lacunas: gabarito corresponde à resolução textual
+  ---
+  duration_ms: 0.458376
+  type: 'test'
+  ...
+# Subtest: Conferência cruzada de classica: gabarito corresponde à resolução textual
+ok 14 - Conferência cruzada de classica: gabarito corresponde à resolução textual
+  ---
+  duration_ms: 0.312243
+  type: 'test'
+  ...
+# Subtest: Conferência cruzada de exceto: gabarito corresponde à resolução textual
+ok 15 - Conferência cruzada de exceto: gabarito corresponde à resolução textual
+  ---
+  duration_ms: 0.60056
+  type: 'test'
+  ...
+# Subtest: catálogo: cinco módulos iniciais: conjunto global de 20 publicados, sem contratos quebrados
+ok 16 - catálogo: cinco módulos iniciais: conjunto global de 20 publicados, sem contratos quebrados
+  ---
+  duration_ms: 2.80679
+  type: 'test'
+  ...
+# Subtest: 31 aulas paginadas: introdução, desenvolvimento, diferenças e erros
+ok 17 - 31 aulas paginadas: introdução, desenvolvimento, diferenças e erros
+  ---
+  duration_ms: 0.790778
+  type: 'test'
+  ...
+# Subtest: 31 diagnósticos: um flashcard por subtópico, frente e verso explicativos
+ok 18 - 31 diagnósticos: um flashcard por subtópico, frente e verso explicativos
+  ---
+  duration_ms: 0.50945
+  type: 'test'
+  ...
+# Subtest: 124 questões: 2 médias (1 C/E e 1 variada), 2 difíceis por subtópico
+ok 19 - 124 questões: 2 médias (1 C/E e 1 variada), 2 difíceis por subtópico
+  ---
+  duration_ms: 7.13248
+  type: 'test'
+  ...
+# Subtest: todos os 7 formatos presentes, sem tipo caso não suportado
+ok 20 - todos os 7 formatos presentes, sem tipo caso não suportado
+  ---
+  duration_ms: 0.286676
+  type: 'test'
+  ...
+# Subtest: 124 exemplos e desafios próprios, sem repetir as perguntas da aula
+ok 21 - 124 exemplos e desafios próprios, sem repetir as perguntas da aula
+  ---
+  duration_ms: 0.481141
+  type: 'test'
+  ...
+# Subtest: relatório de conferência: 124 registros vinculados aos gabaritos gravados
+ok 22 - relatório de conferência: 124 registros vinculados aos gabaritos gravados
+  ---
+  duration_ms: 0.38659
+  type: 'test'
+  ...
+# Subtest: validação de índices e permutações: gabarito/comentário preservados
+ok 23 - validação de índices e permutações: gabarito/comentário preservados
+  ---
+  duration_ms: 0.442439
+  type: 'test'
+  ...
+# node:internal/modules/esm/resolve:275
+#     throw new ERR_MODULE_NOT_FOUND(
+#           ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/adaptive-review.js' imported from /mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/features/exercises.js
+#     at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+#     at moduleResolve (node:internal/modules/esm/resolve:860:10)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND',
+#   url: 'file:///mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/adaptive-review.js'
+# }
+# Node.js v22.16.0
+# Subtest: tests/inf-fase-d-lote01r-integration.test.mjs
+not ok 5 - tests/inf-fase-d-lote01r-integration.test.mjs
+  ---
+  duration_ms: 72.425639
+  type: 'test'
+  location: '/mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/tests/inf-fase-d-lote01r-integration.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: INF-09-001: extensão B2:D6 contém 15 células
+ok 25 - INF-09-001: extensão B2:D6 contém 15 células
+  ---
+  duration_ms: 1.781568
+  type: 'test'
+  ...
+# Subtest: INF-09-005: precedência diferencia custos e operações incorretas
+ok 26 - INF-09-005: precedência diferencia custos e operações incorretas
+  ---
+  duration_ms: 0.30369
+  type: 'test'
+  ...
+# Subtest: INF-10-001: soma, média, mínimo e máximo com três números
+ok 27 - INF-10-001: soma, média, mínimo e máximo com três números
+  ---
+  duration_ms: 1.116462
+  type: 'test'
+  ...
+# Subtest: INF-10-002: distinção entre números, textos e células vazias
+ok 28 - INF-10-002: distinção entre números, textos e células vazias
+  ---
+  duration_ms: 0.309989
+  type: 'test'
+  ...
+# Subtest: INF-10-004: SOMASE/MÉDIASE filtram somente RH
+ok 29 - INF-10-004: SOMASE/MÉDIASE filtram somente RH
+  ---
+  duration_ms: 0.341341
+  type: 'test'
+  ...
+# Subtest: INF-10-006: extração de texto e arredondamento
+ok 30 - INF-10-006: extração de texto e arredondamento
+  ---
+  duration_ms: 0.207932
+  type: 'test'
+  ...
+# Subtest: INF-09-004 e INF-10-003: percentuais e lógica E/OU
+ok 31 - INF-09-004 e INF-10-003: percentuais e lógica E/OU
+  ---
+  duration_ms: 0.309935
+  type: 'test'
+  ...
+# Subtest: Conferência textual de ce: dedução da explicação coincide com a alternativa marcada
+ok 32 - Conferência textual de ce: dedução da explicação coincide com a alternativa marcada
+  ---
+  duration_ms: 2.087582
+  type: 'test'
+  ...
+# Subtest: Conferência textual de vf: dedução da explicação coincide com a alternativa marcada
+ok 33 - Conferência textual de vf: dedução da explicação coincide com a alternativa marcada
+  ---
+  duration_ms: 0.906601
+  type: 'test'
+  ...
+# Subtest: Conferência textual de afirmacoes: dedução da explicação coincide com a alternativa marcada
+ok 34 - Conferência textual de afirmacoes: dedução da explicação coincide com a alternativa marcada
+  ---
+  duration_ms: 1.016097
+  type: 'test'
+  ...
+# Subtest: Conferência textual de associacao: dedução da explicação coincide com a alternativa marcada
+ok 35 - Conferência textual de associacao: dedução da explicação coincide com a alternativa marcada
+  ---
+  duration_ms: 0.278952
+  type: 'test'
+  ...
+# Subtest: Conferência textual de lacunas: dedução da explicação coincide com a alternativa marcada
+ok 36 - Conferência textual de lacunas: dedução da explicação coincide com a alternativa marcada
+  ---
+  duration_ms: 0.904571
+  type: 'test'
+  ...
+# Subtest: Conferência textual de classica: dedução da explicação coincide com a alternativa marcada
+ok 37 - Conferência textual de classica: dedução da explicação coincide com a alternativa marcada
+  ---
+  duration_ms: 0.231288
+  type: 'test'
+  ...
+# Subtest: Conferência textual de exceto: dedução da explicação coincide com a alternativa marcada
+ok 38 - Conferência textual de exceto: dedução da explicação coincide com a alternativa marcada
+  ---
+  duration_ms: 0.366108
+  type: 'test'
+  ...
+# Subtest: matriz: 27 módulos previstos, 20 disponíveis, 7 pendentes; pré-requisitos preservados
+ok 39 - matriz: 27 módulos previstos, 20 disponíveis, 7 pendentes; pré-requisitos preservados
+  ---
+  duration_ms: 3.598921
+  type: 'test'
+  ...
+# Subtest: 33 subtópicos e exatamente uma aula por subtópico publicado no Lote 2
+ok 40 - 33 subtópicos e exatamente uma aula por subtópico publicado no Lote 2
+  ---
+  duration_ms: 3.622417
+  type: 'test'
+  ...
+# Subtest: 33 diagnósticos com frente e verso vinculados e sem pergunta de mera sigla
+ok 41 - 33 diagnósticos com frente e verso vinculados e sem pergunta de mera sigla
+  ---
+  duration_ms: 1.543052
+  type: 'test'
+  ...
+# Subtest: 132 questões: duas médias (uma C/E), duas difíceis, por subtópico
+ok 42 - 132 questões: duas médias (uma C/E), duas difíceis, por subtópico
+  ---
+  duration_ms: 0.754194
+  type: 'test'
+  ...
+# Subtest: questões sem duplicação de IDs; campos, opções e comentários válidos
+ok 43 - questões sem duplicação de IDs; campos, opções e comentários válidos
+  ---
+  duration_ms: 2.59235
+  type: 'test'
+  ...
+# Subtest: sete formatos efetivamente presentes e associados a questões válidas
+ok 44 - sete formatos efetivamente presentes e associados a questões válidas
+  ---
+  duration_ms: 0.315299
+  type: 'test'
+  ...
+# Subtest: 132 exemplos e desafios exclusivos; distintos dos exercícios de recuperação das aulas
+ok 45 - 132 exemplos e desafios exclusivos; distintos dos exercícios de recuperação das aulas
+  ---
+  duration_ms: 0.636608
+  type: 'test'
+  ...
+# Subtest: invariância da permutação: índice original e comentário acompanham a alternativa
+ok 46 - invariância da permutação: índice original e comentário acompanham a alternativa
+  ---
+  duration_ms: 1.883998
+  type: 'test'
+  ...
+# Subtest: registro individual para cada questão e origem autoral identificada
+ok 47 - registro individual para cada questão e origem autoral identificada
+  ---
+  duration_ms: 1.793015
+  type: 'test'
+  ...
+# Subtest: preserva as 124 questões e as 31 aulas existentes da Fase D 1-R
+ok 48 - preserva as 124 questões e as 31 aulas existentes da Fase D 1-R
+  ---
+  duration_ms: 1.158232
+  type: 'test'
+  ...
+# node:internal/modules/esm/resolve:275
+#     throw new ERR_MODULE_NOT_FOUND(
+#           ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/adaptive-review.js' imported from /mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/features/exercises.js
+#     at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+#     at moduleResolve (node:internal/modules/esm/resolve:860:10)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND',
+#   url: 'file:///mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/adaptive-review.js'
+# }
+# Node.js v22.16.0
+# Subtest: tests/inf-fase-d-lote02-integration.test.mjs
+not ok 9 - tests/inf-fase-d-lote02-integration.test.mjs
+  ---
+  duration_ms: 50.40693
+  type: 'test'
+  location: '/mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/tests/inf-fase-d-lote02-integration.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Matriz original: 27 módulos e 163 subtópicos, 20 publicados, 7 pendentes
+ok 50 - Matriz original: 27 módulos e 163 subtópicos, 20 publicados, 7 pendentes
+  ---
+  duration_ms: 1.996478
+  type: 'test'
+  ...
+# Subtest: 29 subtópicos e nenhuma substituição de ID anterior
+ok 51 - 29 subtópicos e nenhuma substituição de ID anterior
+  ---
+  duration_ms: 0.231188
+  type: 'test'
+  ...
+# Subtest: 123 aulas no catálogo: uma por subtópico publicado; todas as 29 novas completas
+ok 52 - 123 aulas no catálogo: uma por subtópico publicado; todas as 29 novas completas
+  ---
+  duration_ms: 2.140141
+  type: 'test'
+  ...
+# Subtest: 123 diagnósticos globais: frente e verso coerentes, uma pergunta por subtópico novo
+ok 53 - 123 diagnósticos globais: frente e verso coerentes, uma pergunta por subtópico novo
+  ---
+  duration_ms: 0.46666
+  type: 'test'
+  ...
+# Subtest: 492 questões cumulativas, 116 novas e IDs globalmente únicos
+ok 54 - 492 questões cumulativas, 116 novas e IDs globalmente únicos
+  ---
+  duration_ms: 0.500696
+  type: 'test'
+  ...
+# Subtest: Cada subtópico recebe duas médias, duas difíceis e média C/E fixa
+ok 55 - Cada subtópico recebe duas médias, duas difíceis e média C/E fixa
+  ---
+  duration_ms: 0.421411
+  type: 'test'
+  ...
+# Subtest: Todos os sete formatos reconhecidos sem tipo paralelo caso
+ok 56 - Todos os sete formatos reconhecidos sem tipo paralelo caso
+  ---
+  duration_ms: 0.20291
+  type: 'test'
+  ...
+# Subtest: Campos, gabaritos, alternativas e comentários individualizados
+ok 57 - Campos, gabaritos, alternativas e comentários individualizados
+  ---
+  duration_ms: 0.719213
+  type: 'test'
+  ...
+# Subtest: 116 exemplos e desafios distintos entre si e das recuperações ativas
+ok 58 - 116 exemplos e desafios distintos entre si e das recuperações ativas
+  ---
+  duration_ms: 0.480997
+  type: 'test'
+  ...
+# Subtest: Ledger presente para as 116 questões sem inventar origem REAL
+ok 59 - Ledger presente para as 116 questões sem inventar origem REAL
+  ---
+  duration_ms: 1.662071
+  type: 'test'
+  ...
+# Subtest: Bancos antigos não mudam de contagem nem de campos obrigatórios
+ok 60 - Bancos antigos não mudam de contagem nem de campos obrigatórios
+  ---
+  duration_ms: 0.534663
+  type: 'test'
+  ...
+# Subtest: 116 resoluções editoriais apontam a alternativa específica, independentemente da posição
+ok 61 - 116 resoluções editoriais apontam a alternativa específica, independentemente da posição
+  ---
+  duration_ms: 1.477536
+  type: 'test'
+  ...
+# Subtest: Comentário correto e comentário incorreto são acompanhados pelo índice original após permutações
+ok 62 - Comentário correto e comentário incorreto são acompanhados pelo índice original após permutações
+  ---
+  duration_ms: 0.74339
+  type: 'test'
+  ...
+# Subtest: Exceção EXCETO é única: uma proposição falsa e três verdadeiras segundo referências editoriais
+ok 63 - Exceção EXCETO é única: uma proposição falsa e três verdadeiras segundo referências editoriais
+  ---
+  duration_ms: 1.058088
+  type: 'test'
+  ...
+# Subtest: Sequências de V/F: quatro alternativas únicas, resposta analisada por proposições
+ok 64 - Sequências de V/F: quatro alternativas únicas, resposta analisada por proposições
+  ---
+  duration_ms: 0.35599
+  type: 'test'
+  ...
+# Subtest: Estudos de caso: solução retida, três erros diferentes com fundamentos próprios
+ok 65 - Estudos de caso: solução retida, três erros diferentes com fundamentos próprios
+  ---
+  duration_ms: 0.602601
+  type: 'test'
+  ...
+# node:internal/modules/esm/resolve:275
+#     throw new ERR_MODULE_NOT_FOUND(
+#           ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/adaptive-review.js' imported from /mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/features/exercises.js
+#     at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+#     at moduleResolve (node:internal/modules/esm/resolve:860:10)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND',
+#   url: 'file:///mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/adaptive-review.js'
+# }
+# Node.js v22.16.0
+# Subtest: tests/inf-fase-d-lote03-integracao.test.mjs
+not ok 12 - tests/inf-fase-d-lote03-integracao.test.mjs
+  ---
+  duration_ms: 75.849771
+  type: 'test'
+  location: '/mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/tests/inf-fase-d-lote03-integracao.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: 27 módulos, 163 subtópicos; 20 disponíveis e 7 pendentes, pré-requisitos estáveis
+ok 67 - 27 módulos, 163 subtópicos; 20 disponíveis e 7 pendentes, pré-requisitos estáveis
+  ---
+  duration_ms: 2.503215
+  type: 'test'
+  ...
+# Subtest: 123 aulas no aplicativo; 30 novas, completas com 10 seções e recuperação ativa
+ok 68 - 123 aulas no aplicativo; 30 novas, completas com 10 seções e recuperação ativa
+  ---
+  duration_ms: 2.770446
+  type: 'test'
+  ...
+# Subtest: 30 diagnósticos: um por subtópico, frente compreensiva e verso explicativo
+ok 69 - 30 diagnósticos: um por subtópico, frente compreensiva e verso explicativo
+  ---
+  duration_ms: 0.514339
+  type: 'test'
+  ...
+# Subtest: 492 questões acumuladas e 120 novas; IDs únicos e vinculados aos subtópicos corretos
+ok 70 - 492 questões acumuladas e 120 novas; IDs únicos e vinculados aos subtópicos corretos
+  ---
+  duration_ms: 1.198305
+  type: 'test'
+  ...
+# Subtest: Sete tipos, classificação AUTORAL, comentários por alternativa e índices válidos
+ok 71 - Sete tipos, classificação AUTORAL, comentários por alternativa e índices válidos
+  ---
+  duration_ms: 1.109434
+  type: 'test'
+  ...
+# Subtest: 120 exemplos e desafios distintos, sem repetições entre os próprios itens
+ok 72 - 120 exemplos e desafios distintos, sem repetições entre os próprios itens
+  ---
+  duration_ms: 0.418072
+  type: 'test'
+  ...
+# Subtest: Relatório de 120 gabaritos preserva texto resolvido e ressalvas
+ok 73 - Relatório de 120 gabaritos preserva texto resolvido e ressalvas
+  ---
+  duration_ms: 0.459078
+  type: 'test'
+  ...
+# Subtest: Conteúdos INF-01 a INF-15 mantidos e não republicados como REAL
+ok 74 - Conteúdos INF-01 a INF-15 mantidos e não republicados como REAL
+  ---
+  duration_ms: 0.320688
+  type: 'test'
+  ...
+# Subtest: 120 resoluções reconstruídas sem consultar q.answer coincidem com o texto correto salvo
+ok 75 - 120 resoluções reconstruídas sem consultar q.answer coincidem com o texto correto salvo
+  ---
+  duration_ms: 1.834096
+  type: 'test'
+  ...
+# Subtest: C/E e EXCETO: a afirmação verdadeira/falsa determina o gabarito
+ok 76 - C/E e EXCETO: a afirmação verdadeira/falsa determina o gabarito
+  ---
+  duration_ms: 1.495743
+  type: 'test'
+  ...
+# Subtest: Questões de caso: uma solução fundamentada e três alternativas rejeitadas por motivos específicos
+ok 77 - Questões de caso: uma solução fundamentada e três alternativas rejeitadas por motivos específicos
+  ---
+  duration_ms: 0.524361
+  type: 'test'
+  ...
+# Subtest: Embaralhamento simulado preserva gabarito e comentário original para todos os itens
+ok 78 - Embaralhamento simulado preserva gabarito e comentário original para todos os itens
+  ---
+  duration_ms: 1.882548
+  type: 'test'
+  ...
+# node:internal/modules/esm/resolve:275
+#     throw new ERR_MODULE_NOT_FOUND(
+#           ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/adaptive-review.js' imported from /mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/features/exercises.js
+#     at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+#     at moduleResolve (node:internal/modules/esm/resolve:860:10)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND',
+#   url: 'file:///mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/adaptive-review.js'
+# }
+# Node.js v22.16.0
+# Subtest: tests/inf-fase-d-lote04-integracao.test.mjs
+not ok 15 - tests/inf-fase-d-lote04-integracao.test.mjs
+  ---
+  duration_ms: 62.773132
+  type: 'test'
+  location: '/mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/tests/inf-fase-d-lote04-integracao.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: 27 módulos, 163 subtópicos; 20 disponíveis e 7 pendentes, pré-requisitos estáveis
+ok 80 - 27 módulos, 163 subtópicos; 20 disponíveis e 7 pendentes, pré-requisitos estáveis
+  ---
+  duration_ms: 3.893999
+  type: 'test'
+  ...
+# Subtest: 123 aulas no aplicativo; 30 novas, completas com 10 seções e recuperação ativa
+ok 81 - 123 aulas no aplicativo; 30 novas, completas com 10 seções e recuperação ativa
+  ---
+  duration_ms: 8.735146
+  type: 'test'
+  ...
+# Subtest: 30 diagnósticos: um por subtópico, frente compreensiva e verso explicativo
+ok 82 - 30 diagnósticos: um por subtópico, frente compreensiva e verso explicativo
+  ---
+  duration_ms: 1.161415
+  type: 'test'
+  ...
+# Subtest: 492 questões acumuladas e 120 novas; IDs únicos e vinculados aos subtópicos corretos
+ok 83 - 492 questões acumuladas e 120 novas; IDs únicos e vinculados aos subtópicos corretos
+  ---
+  duration_ms: 1.479991
+  type: 'test'
+  ...
+# Subtest: Sete tipos, classificação AUTORAL, comentários por alternativa e índices válidos
+ok 84 - Sete tipos, classificação AUTORAL, comentários por alternativa e índices válidos
+  ---
+  duration_ms: 1.994307
+  type: 'test'
+  ...
+# Subtest: 120 exemplos e desafios distintos, sem repetições entre os próprios itens
+ok 85 - 120 exemplos e desafios distintos, sem repetições entre os próprios itens
+  ---
+  duration_ms: 0.635168
+  type: 'test'
+  ...
+# Subtest: Relatório de 120 gabaritos preserva texto resolvido e ressalvas
+ok 86 - Relatório de 120 gabaritos preserva texto resolvido e ressalvas
+  ---
+  duration_ms: 0.900166
+  type: 'test'
+  ...
+# Subtest: Conteúdos INF-01 a INF-15 mantidos e não republicados como REAL
+ok 87 - Conteúdos INF-01 a INF-15 mantidos e não republicados como REAL
+  ---
+  duration_ms: 0.631188
+  type: 'test'
+  ...
+# Subtest: 120 resoluções reconstruídas sem consultar q.answer coincidem com o texto correto salvo
+ok 88 - 120 resoluções reconstruídas sem consultar q.answer coincidem com o texto correto salvo
+  ---
+  duration_ms: 3.266973
+  type: 'test'
+  ...
+# Subtest: C/E e EXCETO: a afirmação verdadeira/falsa determina o gabarito
+ok 89 - C/E e EXCETO: a afirmação verdadeira/falsa determina o gabarito
+  ---
+  duration_ms: 1.851186
+  type: 'test'
+  ...
+# Subtest: Questões de caso: uma solução fundamentada e três alternativas rejeitadas por motivos específicos
+ok 90 - Questões de caso: uma solução fundamentada e três alternativas rejeitadas por motivos específicos
+  ---
+  duration_ms: 0.522805
+  type: 'test'
+  ...
+# Subtest: Embaralhamento simulado preserva gabarito e comentário original para todos os itens
+ok 91 - Embaralhamento simulado preserva gabarito e comentário original para todos os itens
+  ---
+  duration_ms: 2.014449
+  type: 'test'
+  ...
+# node:internal/modules/esm/resolve:275
+#     throw new ERR_MODULE_NOT_FOUND(
+#           ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/adaptive-review.js' imported from /mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/features/exercises.js
+#     at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+#     at moduleResolve (node:internal/modules/esm/resolve:860:10)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND',
+#   url: 'file:///mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/adaptive-review.js'
+# }
+# Node.js v22.16.0
+# Subtest: tests/inf-fase-d-lote05-integracao.test.mjs
+not ok 18 - tests/inf-fase-d-lote05-integracao.test.mjs
+  ---
+  duration_ms: 73.747259
+  type: 'test'
+  location: '/mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/tests/inf-fase-d-lote05-integracao.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Catálogo final: 27 módulos e 163 subtópicos, todos disponíveis, sem ciclos
+ok 93 - Catálogo final: 27 módulos e 163 subtópicos, todos disponíveis, sem ciclos
+  ---
+  duration_ms: 3.134654
+  type: 'test'
+  ...
+# Subtest: 163 aulas: dez novas com seções teóricas completas
+ok 94 - 163 aulas: dez novas com seções teóricas completas
+  ---
+  duration_ms: 5.070263
+  type: 'test'
+  ...
+# Subtest: 163 cartões: um diagnóstico explicativo para cada subtópico publicado
+ok 95 - 163 cartões: um diagnóstico explicativo para cada subtópico publicado
+  ---
+  duration_ms: 1.374279
+  type: 'test'
+  ...
+# Subtest: 652 questões no catálogo e 40 novas; quatro por subtópico, distribuição 2+2
+ok 96 - 652 questões no catálogo e 40 novas; quatro por subtópico, distribuição 2+2
+  ---
+  duration_ms: 1.742459
+  type: 'test'
+  ...
+# Subtest: Sete tipos suportados, origem AUTORAL, comentários alinhados, índices válidos
+ok 97 - Sete tipos suportados, origem AUTORAL, comentários alinhados, índices válidos
+  ---
+  duration_ms: 6.14002
+  type: 'test'
+  ...
+# Subtest: Quarenta exemplos distintos e desafios não copiados da recuperação das aulas
+ok 98 - Quarenta exemplos distintos e desafios não copiados da recuperação das aulas
+  ---
+  duration_ms: 0.374879
+  type: 'test'
+  ...
+# Subtest: 40 fichas de gabarito com fundamento, resposta textual e ressalva de auditoria
+ok 99 - 40 fichas de gabarito com fundamento, resposta textual e ressalva de auditoria
+  ---
+  duration_ms: 0.590054
+  type: 'test'
+  ...
+# Subtest: Adaptadores somente de Informática: nenhum import de Português ou Administração
+ok 100 - Adaptadores somente de Informática: nenhum import de Português ou Administração
+  ---
+  duration_ms: 0.979364
+  type: 'test'
+  ...
+# Subtest: 40 resoluções reconstruídas sem consultar q.answer coincidem com o texto correto salvo
+ok 101 - 40 resoluções reconstruídas sem consultar q.answer coincidem com o texto correto salvo
+  ---
+  duration_ms: 2.517864
+  type: 'test'
+  ...
+# Subtest: C/E e EXCETO: a afirmação verdadeira/falsa determina o gabarito
+ok 102 - C/E e EXCETO: a afirmação verdadeira/falsa determina o gabarito
+  ---
+  duration_ms: 1.149382
+  type: 'test'
+  ...
+# Subtest: Questões de caso: uma solução fundamentada e três alternativas rejeitadas por motivos específicos
+ok 103 - Questões de caso: uma solução fundamentada e três alternativas rejeitadas por motivos específicos
+  ---
+  duration_ms: 1.13627
+  type: 'test'
+  ...
+# Subtest: Embaralhamento simulado preserva gabarito e comentário original para todos os itens
+ok 104 - Embaralhamento simulado preserva gabarito e comentário original para todos os itens
+  ---
+  duration_ms: 0.676483
+  type: 'test'
+  ...
+# node:internal/modules/esm/resolve:275
+#     throw new ERR_MODULE_NOT_FOUND(
+#           ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/adaptive-review.js' imported from /mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/features/exercises.js
+#     at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+#     at moduleResolve (node:internal/modules/esm/resolve:860:10)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND',
+#   url: 'file:///mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/adaptive-review.js'
+# }
+# Node.js v22.16.0
+# Subtest: tests/inf-fase-d-lote06-integracao.test.mjs
+not ok 21 - tests/inf-fase-d-lote06-integracao.test.mjs
+  ---
+  duration_ms: 55.086182
+  type: 'test'
+  location: '/mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/tests/inf-fase-d-lote06-integracao.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Manifesto identifica exatamente 17 arquivos substituídos e 48 questões alteradas
+ok 106 - Manifesto identifica exatamente 17 arquivos substituídos e 48 questões alteradas
+  ---
+  duration_ms: 0.810689
+  type: 'test'
+  ...
+# Subtest: Todos os 48 itens mantiveram ID, módulo, alternativas e índice do gabarito
+ok 107 - Todos os 48 itens mantiveram ID, módulo, alternativas e índice do gabarito
+  ---
+  duration_ms: 1.832949
+  type: 'test'
+  ...
+# Subtest: Enunciados corrigidos continuam como lacunas e não pedem formas gramaticais incompatíveis
+ok 108 - Enunciados corrigidos continuam como lacunas e não pedem formas gramaticais incompatíveis
+  ---
+  duration_ms: 0.350319
+  type: 'test'
+  ...
+# Subtest: Comentários corrigidos variam por alternativa e a opção correta continua sendo a original
+ok 109 - Comentários corrigidos variam por alternativa e a opção correta continua sendo a original
+  ---
+  duration_ms: 0.316269
+  type: 'test'
+  ...
+# Subtest: Cada arquivo alterado coincide com o SHA-256 registrado no manifesto
+ok 110 - Cada arquivo alterado coincide com o SHA-256 registrado no manifesto
+  ---
+  duration_ms: 6.35579
+  type: 'test'
+  ...
+# Subtest: Catálogo completo e sem erros estruturais
+ok 111 - Catálogo completo e sem erros estruturais
+  ---
+  duration_ms: 1.355662
+  type: 'test'
+  ...
+# Subtest: Aulas e diagnósticos disponíveis para os 163 subtópicos
+ok 112 - Aulas e diagnósticos disponíveis para os 163 subtópicos
+  ---
+  duration_ms: 0.356559
+  type: 'test'
+  ...
+# Subtest: Quatro itens por subtópico: duas médias (uma C/E) e duas difíceis
+ok 113 - Quatro itens por subtópico: duas médias (uma C/E) e duas difíceis
+  ---
+  duration_ms: 4.384684
+  type: 'test'
+  ...
+# Subtest: Gabaritos válidos, alternativas distintas e comentários individualizados
+ok 114 - Gabaritos válidos, alternativas distintas e comentários individualizados
+  ---
+  duration_ms: 0.663074
+  type: 'test'
+  ...
+# Subtest: C/E fixo; demais formatos com índices estáveis após permutação simulada
+ok 115 - C/E fixo; demais formatos com índices estáveis após permutação simulada
+  ---
+  duration_ms: 1.567165
+  type: 'test'
+  ...
+# Subtest: Oito enunciados de lacunas corrigidos sem deixar o padrão gramatical antigo
+ok 116 - Oito enunciados de lacunas corrigidos sem deixar o padrão gramatical antigo
+  ---
+  duration_ms: 0.21059
+  type: 'test'
+  ...
+# Subtest: As sete modalidades estão presentes e nenhuma questão invoca tipo novo caso
+ok 117 - As sete modalidades estão presentes e nenhuma questão invoca tipo novo caso
+  ---
+  duration_ms: 0.204469
+  type: 'test'
+  ...
+# Subtest: Todos os itens têm um ID estável e vínculo adequado
+ok 118 - Todos os itens têm um ID estável e vínculo adequado
+  ---
+  duration_ms: 0.416377
+  type: 'test'
+  ...
+# Subtest: Questões autorais não contêm referências inventadas de banca
+ok 119 - Questões autorais não contêm referências inventadas de banca
+  ---
+  duration_ms: 0.489312
+  type: 'test'
+  ...
+# Subtest: Exemplos e desafios têm conteúdo distinto em todo o banco
+ok 120 - Exemplos e desafios têm conteúdo distinto em todo o banco
+  ---
+  duration_ms: 0.520314
+  type: 'test'
+  ...
+# Subtest: Riscos não cobertos por automação são explicitados no relatório
+ok 121 - Riscos não cobertos por automação são explicitados no relatório
+  ---
+  duration_ms: 0.165924
+  type: 'test'
+  ...
+# node:internal/modules/esm/resolve:275
+#     throw new ERR_MODULE_NOT_FOUND(
+#           ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/progress-conflict-guard.js' imported from /mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/storage.js
+#     at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+#     at moduleResolve (node:internal/modules/esm/resolve:860:10)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND',
+#   url: 'file:///mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/js/core/progress-conflict-guard.js'
+# }
+# Node.js v22.16.0
+# Subtest: tests/inf-isolamento.test.mjs
+not ok 24 - tests/inf-isolamento.test.mjs
+  ---
+  duration_ms: 63.14122
+  type: 'test'
+  location: '/mnt/data/INF-ESTUDO_FASE_E_VALIDACAO/tests/inf-isolamento.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+1..122
+# tests 122
+# suites 0
+# pass 114
+# fail 8
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1399.595266

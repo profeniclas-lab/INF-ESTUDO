@@ -209,7 +209,7 @@ export const INF_04_QUESTIONS = [
     "topic": "Janelas, menus, pesquisa e configurações",
     "type": "lacunas",
     "difficulty": "dificil",
-    "stem": "Complete a lacuna para orientar a equipe: “Uma funcionária precisa alternar repetidamente entre duas janelas durante cadastro sem fechar nenhuma. Nessa situação, deve-se ____.”",
+    "stem": "Situação: “Uma funcionária precisa alternar repetidamente entre duas janelas durante cadastro sem fechar nenhuma.” Na ficha de atendimento, complete a lacuna do campo “Conclusão técnica ou providência: ____”. Escolha a alternativa que descreve corretamente o fato ou a ação indicada.",
     "options": [
       "Pressionar Windows+L, que bloqueia a sessão sem alternar janelas.",
       "Usar Alt+Tab para alternar entre as janelas abertas.",
@@ -557,7 +557,7 @@ export const INF_04_QUESTIONS = [
     "topic": "Painel de Configurações, dispositivos e impressoras",
     "type": "lacunas",
     "difficulty": "dificil",
-    "stem": "Complete a lacuna para orientar a equipe: “O setor instalou duas impressoras e deseja que a mais próxima seja selecionada automaticamente na maioria dos trabalhos. Nessa situação, deve-se ____.”",
+    "stem": "Situação: “O setor instalou duas impressoras e deseja que a mais próxima seja selecionada automaticamente na maioria dos trabalhos.” Na ficha de atendimento, complete a lacuna do campo “Conclusão técnica ou providência: ____”. Escolha a alternativa que descreve corretamente o fato ou a ação indicada.",
     "options": [
       "Ajustar a impressora padrão nas configurações disponíveis.",
       "Selecionar manualmente a impressora em cada aplicativo sem alterar o padrão do sistema.",

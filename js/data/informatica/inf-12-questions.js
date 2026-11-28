@@ -42,10 +42,10 @@ export const INF_12_QUESTIONS = [
     ],
     "answer": 1,
     "optionComments": [
-      "Associação incorreta para 'Slide': Unidade de exibição da apresentação. O item da coluna II indicado nessa proposta descreve outro conceito.",
+      "Correspondência incorreta: o item 1 (Slide) foi associado a B (Conjunto coordenado de estilos visuais), mas corresponde a C (Unidade de exibição da apresentação); o item 3 (Tema) foi associado a C (Unidade de exibição da apresentação), mas corresponde a B (Conjunto coordenado de estilos visuais). A sequência proposta não respeita as definições de todas as colunas.",
       "Associação correta: Slide corresponde a Unidade de exibição da apresentação.; Layout corresponde a Arranjo de espaços reservados e conteúdo.; Tema corresponde a Conjunto coordenado de estilos visuais.",
-      "Associação incorreta para 'Slide': Unidade de exibição da apresentação. O item da coluna II indicado nessa proposta descreve outro conceito.",
-      "Associação incorreta para 'Slide': Unidade de exibição da apresentação. O item da coluna II indicado nessa proposta descreve outro conceito."
+      "Correspondência incorreta: o item 1 (Slide) foi associado a A (Arranjo de espaços reservados e conteúdo), mas corresponde a C (Unidade de exibição da apresentação); o item 2 (Layout) foi associado a B (Conjunto coordenado de estilos visuais), mas corresponde a A (Arranjo de espaços reservados e conteúdo); o item 3 (Tema) foi associado a C (Unidade de exibição da apresentação), mas corresponde a B (Conjunto coordenado de estilos visuais). A sequência proposta não respeita as definições de todas as colunas.",
+      "Correspondência incorreta: o item 1 (Slide) foi associado a A (Arranjo de espaços reservados e conteúdo), mas corresponde a C (Unidade de exibição da apresentação); o item 2 (Layout) foi associado a C (Unidade de exibição da apresentação), mas corresponde a A (Arranjo de espaços reservados e conteúdo). A sequência proposta não respeita as definições de todas as colunas."
     ],
     "explanation": "Slide: Unidade de exibição da apresentação.; Layout: Arranjo de espaços reservados e conteúdo.; Tema: Conjunto coordenado de estilos visuais.",
     "concept": "Slide é a página de uma apresentação; layout define a disposição de espaços reservados, tema coordena estilos e modelo fornece estrutura reutilizável.",
@@ -218,10 +218,10 @@ export const INF_12_QUESTIONS = [
     ],
     "answer": 2,
     "optionComments": [
-      "Combinação incorreta: I deveria integrar a resposta. Células e cabeçalhos explicitam cada dado.",
-      "Combinação incorreta: I deveria integrar a resposta. Células e cabeçalhos explicitam cada dado.",
+      "A combinação “Apenas II” é incorreta: inclui como verdadeira(s) II, embora não seja(m) correta(s) no contexto; deixa de incluir I, III, que é(são) verdadeira(s). Fundamento técnico: I correta: Células e cabeçalhos explicitam cada dado. II incorreta: Contraste, rótulos e leitura alternativa também importam. III correta: Um objeto à frente pode ocultar outro.",
+      "A combinação “Apenas III” é incorreta: deixa de incluir I, que é(são) verdadeira(s). Fundamento técnico: I correta: Células e cabeçalhos explicitam cada dado. II incorreta: Contraste, rótulos e leitura alternativa também importam. III correta: Um objeto à frente pode ocultar outro.",
       "Combinação correta: I é válida: Células e cabeçalhos explicitam cada dado. II é falsa: Contraste, rótulos e leitura alternativa também importam. III é válida: Um objeto à frente pode ocultar outro.",
-      "Combinação incorreta: III deveria integrar a resposta. Um objeto à frente pode ocultar outro."
+      "A combinação “Apenas I” é incorreta: deixa de incluir III, que é(são) verdadeira(s). Fundamento técnico: I correta: Células e cabeçalhos explicitam cada dado. II incorreta: Contraste, rótulos e leitura alternativa também importam. III correta: Um objeto à frente pode ocultar outro."
     ],
     "explanation": "I correta: Células e cabeçalhos explicitam cada dado. II incorreta: Contraste, rótulos e leitura alternativa também importam. III correta: Um objeto à frente pode ocultar outro.",
     "concept": "Texto, imagens, formas e tabelas são objetos de slide que podem ser posicionados e formatados separadamente, respeitando hierarquia e legibilidade.",
@@ -334,10 +334,10 @@ export const INF_12_QUESTIONS = [
     ],
     "answer": 1,
     "optionComments": [
-      "Associação incorreta para 'Mestre': Base compartilhada de estilo e componentes. O item da coluna II indicado nessa proposta descreve outro conceito.",
+      "Correspondência incorreta: o item 1 (Mestre) foi associado a B (Elemento criado ou modificado num slide específico), mas corresponde a A (Base compartilhada de estilo e componentes); o item 3 (Objeto local) foi associado a A (Base compartilhada de estilo e componentes), mas corresponde a B (Elemento criado ou modificado num slide específico). A sequência proposta não respeita as definições de todas as colunas.",
       "Associação correta: Mestre corresponde a Base compartilhada de estilo e componentes.; Layout do mestre corresponde a Variante de organização herdada pelos slides.; Objeto local corresponde a Elemento criado ou modificado num slide específico.",
-      "Associação incorreta para 'Layout do mestre': Variante de organização herdada pelos slides. O item da coluna II indicado nessa proposta descreve outro conceito.",
-      "Associação incorreta para 'Mestre': Base compartilhada de estilo e componentes. O item da coluna II indicado nessa proposta descreve outro conceito."
+      "Correspondência incorreta: o item 2 (Layout do mestre) foi associado a B (Elemento criado ou modificado num slide específico), mas corresponde a C (Variante de organização herdada pelos slides); o item 3 (Objeto local) foi associado a C (Variante de organização herdada pelos slides), mas corresponde a B (Elemento criado ou modificado num slide específico). A sequência proposta não respeita as definições de todas as colunas.",
+      "Correspondência incorreta: o item 1 (Mestre) foi associado a B (Elemento criado ou modificado num slide específico), mas corresponde a A (Base compartilhada de estilo e componentes); o item 2 (Layout do mestre) foi associado a A (Base compartilhada de estilo e componentes), mas corresponde a C (Variante de organização herdada pelos slides); o item 3 (Objeto local) foi associado a C (Variante de organização herdada pelos slides), mas corresponde a B (Elemento criado ou modificado num slide específico). A sequência proposta não respeita as definições de todas as colunas."
     ],
     "explanation": "Mestre: Base compartilhada de estilo e componentes.; Layout do mestre: Variante de organização herdada pelos slides.; Objeto local: Elemento criado ou modificado num slide específico.",
     "concept": "Mestre de slides estabelece elementos e layouts reutilizáveis, permitindo mudanças coerentes em grupos de slides vinculados.",
@@ -506,10 +506,10 @@ export const INF_12_QUESTIONS = [
     ],
     "answer": 1,
     "optionComments": [
-      "Associação incorreta para 'Notas': Informações de apoio à fala no arquivo. O item da coluna II indicado nessa proposta descreve outro conceito.",
+      "Correspondência incorreta: o item 1 (Notas) foi associado a B (Visualização de apoio em configuração de telas compatível), mas corresponde a A (Informações de apoio à fala no arquivo); o item 3 (Modo do Apresentador) foi associado a A (Informações de apoio à fala no arquivo), mas corresponde a B (Visualização de apoio em configuração de telas compatível). A sequência proposta não respeita as definições de todas as colunas.",
       "Associação correta: Notas corresponde a Informações de apoio à fala no arquivo.; Classificação corresponde a Visão de múltiplas miniaturas para organização.; Modo do Apresentador corresponde a Visualização de apoio em configuração de telas compatível.",
-      "Associação incorreta para 'Classificação': Visão de múltiplas miniaturas para organização. O item da coluna II indicado nessa proposta descreve outro conceito.",
-      "Associação incorreta para 'Notas': Informações de apoio à fala no arquivo. O item da coluna II indicado nessa proposta descreve outro conceito."
+      "Correspondência incorreta: o item 2 (Classificação) foi associado a B (Visualização de apoio em configuração de telas compatível), mas corresponde a C (Visão de múltiplas miniaturas para organização); o item 3 (Modo do Apresentador) foi associado a C (Visão de múltiplas miniaturas para organização), mas corresponde a B (Visualização de apoio em configuração de telas compatível). A sequência proposta não respeita as definições de todas as colunas.",
+      "Correspondência incorreta: o item 1 (Notas) foi associado a B (Visualização de apoio em configuração de telas compatível), mas corresponde a A (Informações de apoio à fala no arquivo); o item 2 (Classificação) foi associado a A (Informações de apoio à fala no arquivo), mas corresponde a C (Visão de múltiplas miniaturas para organização); o item 3 (Modo do Apresentador) foi associado a C (Visão de múltiplas miniaturas para organização), mas corresponde a B (Visualização de apoio em configuração de telas compatível). A sequência proposta não respeita as definições de todas as colunas."
     ],
     "explanation": "Notas: Informações de apoio à fala no arquivo.; Classificação: Visão de múltiplas miniaturas para organização.; Modo do Apresentador: Visualização de apoio em configuração de telas compatível.",
     "concept": "Anotações do apresentador auxiliam a fala; modos Normal, Classificação e Apresentação oferecem perspectivas diferentes do mesmo arquivo.",

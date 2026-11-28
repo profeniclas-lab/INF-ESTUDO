@@ -93,7 +93,7 @@ export const INF_05_QUESTIONS = [
     "topic": "Explorador de Arquivos, painéis, caminhos e navegação",
     "type": "lacunas",
     "difficulty": "dificil",
-    "stem": "Complete a lacuna para orientar a equipe: “A pasta “Projetos” foi fixada para acesso rápido, mas precisa continuar no mesmo local físico. Nessa situação, deve-se ____.”",
+    "stem": "Situação: “A pasta “Projetos” foi fixada para acesso rápido, mas precisa continuar no mesmo local físico.” Na ficha de atendimento, complete a lacuna do campo “Conclusão técnica ou providência: ____”. Escolha a alternativa que descreve corretamente o fato ou a ação indicada.",
     "options": [
       "Copiar fisicamente a pasta para a área de acesso rápido, criando duplicata desnecessária.",
       "Mover a pasta para outro local apenas para aproximá-la do painel de navegação.",
@@ -441,7 +441,7 @@ export const INF_05_QUESTIONS = [
     "topic": "Pesquisa, propriedades, visualizações e ordenação",
     "type": "lacunas",
     "difficulty": "dificil",
-    "stem": "Complete a lacuna para orientar a equipe: “Uma equipe precisa localizar os PDFs de uma pasta e exibi-los do mais recente para o mais antigo. Nessa situação, deve-se ____.”",
+    "stem": "Situação: “Uma equipe precisa localizar os PDFs de uma pasta e exibi-los do mais recente para o mais antigo.” Na ficha de atendimento, complete a lacuna do campo “Conclusão técnica ou providência: ____”. Escolha a alternativa que descreve corretamente o fato ou a ação indicada.",
     "options": [
       "Filtrar por tamanho e depois alterar manualmente as datas dos arquivos.",
       "Renomear os PDFs em ordem alfabética para simular ordem cronológica.",

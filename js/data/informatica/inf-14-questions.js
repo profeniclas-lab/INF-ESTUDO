@@ -42,9 +42,9 @@ export const INF_14_QUESTIONS = [
     ],
     "answer": 3,
     "optionComments": [
-      "Combinação incorreta: III deveria integrar a resposta. O controle é definido por política e tecnologia de acesso.",
-      "Combinação incorreta: I deveria integrar a resposta. Parceiros podem ter acesso delimitado a serviços específicos.",
-      "Combinação incorreta: I deveria integrar a resposta. Parceiros podem ter acesso delimitado a serviços específicos.",
+      "A combinação “Apenas I” é incorreta: deixa de incluir III, que é(são) verdadeira(s). Fundamento técnico: I correta: Parceiros podem ter acesso delimitado a serviços específicos. II incorreta: Web é apenas um conjunto de serviços da infraestrutura de internet. III correta: O controle é definido por política e tecnologia de acesso.",
+      "A combinação “Apenas II” é incorreta: inclui como verdadeira(s) II, embora não seja(m) correta(s) no contexto; deixa de incluir I, III, que é(são) verdadeira(s). Fundamento técnico: I correta: Parceiros podem ter acesso delimitado a serviços específicos. II incorreta: Web é apenas um conjunto de serviços da infraestrutura de internet. III correta: O controle é definido por política e tecnologia de acesso.",
+      "A combinação “Apenas III” é incorreta: deixa de incluir I, que é(são) verdadeira(s). Fundamento técnico: I correta: Parceiros podem ter acesso delimitado a serviços específicos. II incorreta: Web é apenas um conjunto de serviços da infraestrutura de internet. III correta: O controle é definido por política e tecnologia de acesso.",
       "Combinação correta: I é válida: Parceiros podem ter acesso delimitado a serviços específicos. II é falsa: Web é apenas um conjunto de serviços da infraestrutura de internet. III é válida: O controle é definido por política e tecnologia de acesso."
     ],
     "explanation": "I correta: Parceiros podem ter acesso delimitado a serviços específicos. II incorreta: Web é apenas um conjunto de serviços da infraestrutura de internet. III correta: O controle é definido por política e tecnologia de acesso.",
@@ -158,10 +158,10 @@ export const INF_14_QUESTIONS = [
     ],
     "answer": 2,
     "optionComments": [
-      "Associação incorreta para 'URL': Endereço de um recurso com esquema e localização. O item da coluna II indicado nessa proposta descreve outro conceito.",
-      "Associação incorreta para 'Domínio': Nome hierárquico empregado na identificação de hosts. O item da coluna II indicado nessa proposta descreve outro conceito.",
+      "Correspondência incorreta: o item 1 (URL) foi associado a A (Nome hierárquico empregado na identificação de hosts), mas corresponde a B (Endereço de um recurso com esquema e localização); o item 2 (Domínio) foi associado a C (Serviço de resolução de nomes e registros), mas corresponde a A (Nome hierárquico empregado na identificação de hosts); o item 3 (DNS) foi associado a B (Endereço de um recurso com esquema e localização), mas corresponde a C (Serviço de resolução de nomes e registros). A sequência proposta não respeita as definições de todas as colunas.",
+      "Correspondência incorreta: o item 2 (Domínio) foi associado a C (Serviço de resolução de nomes e registros), mas corresponde a A (Nome hierárquico empregado na identificação de hosts); o item 3 (DNS) foi associado a A (Nome hierárquico empregado na identificação de hosts), mas corresponde a C (Serviço de resolução de nomes e registros). A sequência proposta não respeita as definições de todas as colunas.",
       "Associação correta: URL corresponde a Endereço de um recurso com esquema e localização.; Domínio corresponde a Nome hierárquico empregado na identificação de hosts.; DNS corresponde a Serviço de resolução de nomes e registros.",
-      "Associação incorreta para 'URL': Endereço de um recurso com esquema e localização. O item da coluna II indicado nessa proposta descreve outro conceito."
+      "Correspondência incorreta: o item 1 (URL) foi associado a A (Nome hierárquico empregado na identificação de hosts), mas corresponde a B (Endereço de um recurso com esquema e localização); o item 2 (Domínio) foi associado a B (Endereço de um recurso com esquema e localização), mas corresponde a A (Nome hierárquico empregado na identificação de hosts). A sequência proposta não respeita as definições de todas as colunas."
     ],
     "explanation": "URL: Endereço de um recurso com esquema e localização.; Domínio: Nome hierárquico empregado na identificação de hosts.; DNS: Serviço de resolução de nomes e registros.",
     "concept": "URL identifica o endereço de um recurso; domínio nomeia um espaço de endereços; DNS traduz nomes para registros necessários à comunicação.",
@@ -622,10 +622,10 @@ export const INF_14_QUESTIONS = [
     ],
     "answer": 2,
     "optionComments": [
-      "Associação incorreta para 'Download': Recebimento de dados remotos. O item da coluna II indicado nessa proposta descreve outro conceito.",
-      "Associação incorreta para 'Download': Recebimento de dados remotos. O item da coluna II indicado nessa proposta descreve outro conceito.",
+      "Correspondência incorreta: o item 1 (Download) foi associado a B (Envio de dados ao serviço), mas corresponde a A (Recebimento de dados remotos); o item 2 (Upload) foi associado a A (Recebimento de dados remotos), mas corresponde a B (Envio de dados ao serviço). A sequência proposta não respeita as definições de todas as colunas.",
+      "Correspondência incorreta: o item 1 (Download) foi associado a B (Envio de dados ao serviço), mas corresponde a A (Recebimento de dados remotos); o item 2 (Upload) foi associado a C (Oferta de acesso, sujeita a permissões), mas corresponde a B (Envio de dados ao serviço); o item 3 (Compartilhamento) foi associado a A (Recebimento de dados remotos), mas corresponde a C (Oferta de acesso, sujeita a permissões). A sequência proposta não respeita as definições de todas as colunas.",
       "Associação correta: Download corresponde a Recebimento de dados remotos.; Upload corresponde a Envio de dados ao serviço.; Compartilhamento corresponde a Oferta de acesso, sujeita a permissões.",
-      "Associação incorreta para 'Upload': Envio de dados ao serviço. O item da coluna II indicado nessa proposta descreve outro conceito."
+      "Correspondência incorreta: o item 2 (Upload) foi associado a C (Oferta de acesso, sujeita a permissões), mas corresponde a B (Envio de dados ao serviço); o item 3 (Compartilhamento) foi associado a B (Envio de dados ao serviço), mas corresponde a C (Oferta de acesso, sujeita a permissões). A sequência proposta não respeita as definições de todas as colunas."
     ],
     "explanation": "Download: Recebimento de dados remotos.; Upload: Envio de dados ao serviço.; Compartilhamento: Oferta de acesso, sujeita a permissões.",
     "concept": "Download recebe dados de um serviço remoto; upload envia dados do dispositivo para um serviço, respeitando permissões e limites do destinatário.",
@@ -683,9 +683,9 @@ export const INF_14_QUESTIONS = [
     "answer": 0,
     "optionComments": [
       "Combinação correta: I é válida: O serviço precisa confirmar o recebimento conforme suas regras. II é falsa: O acesso depende das permissões e da validade do link. III é válida: É o fluxo usado para anexar documento ao portal.",
-      "Combinação incorreta: III deveria integrar a resposta. É o fluxo usado para anexar documento ao portal.",
-      "Combinação incorreta: I deveria integrar a resposta. O serviço precisa confirmar o recebimento conforme suas regras.",
-      "Combinação incorreta: I deveria integrar a resposta. O serviço precisa confirmar o recebimento conforme suas regras."
+      "A combinação “Apenas I” é incorreta: deixa de incluir III, que é(são) verdadeira(s). Fundamento técnico: I correta: O serviço precisa confirmar o recebimento conforme suas regras. II incorreta: O acesso depende das permissões e da validade do link. III correta: É o fluxo usado para anexar documento ao portal.",
+      "A combinação “Apenas II” é incorreta: inclui como verdadeira(s) II, embora não seja(m) correta(s) no contexto; deixa de incluir I, III, que é(são) verdadeira(s). Fundamento técnico: I correta: O serviço precisa confirmar o recebimento conforme suas regras. II incorreta: O acesso depende das permissões e da validade do link. III correta: É o fluxo usado para anexar documento ao portal.",
+      "A combinação “Apenas III” é incorreta: deixa de incluir I, que é(são) verdadeira(s). Fundamento técnico: I correta: O serviço precisa confirmar o recebimento conforme suas regras. II incorreta: O acesso depende das permissões e da validade do link. III correta: É o fluxo usado para anexar documento ao portal."
     ],
     "explanation": "I correta: O serviço precisa confirmar o recebimento conforme suas regras. II incorreta: O acesso depende das permissões e da validade do link. III correta: É o fluxo usado para anexar documento ao portal.",
     "concept": "Download recebe dados de um serviço remoto; upload envia dados do dispositivo para um serviço, respeitando permissões e limites do destinatário.",

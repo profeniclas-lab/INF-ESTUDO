@@ -1,0 +1,106 @@
+TAP version 13
+# Subtest: Manifesto identifica exatamente 17 arquivos substituídos e 48 questões alteradas
+ok 1 - Manifesto identifica exatamente 17 arquivos substituídos e 48 questões alteradas
+  ---
+  duration_ms: 0.967038
+  type: 'test'
+  ...
+# Subtest: Todos os 48 itens mantiveram ID, módulo, alternativas e índice do gabarito
+ok 2 - Todos os 48 itens mantiveram ID, módulo, alternativas e índice do gabarito
+  ---
+  duration_ms: 1.036227
+  type: 'test'
+  ...
+# Subtest: Enunciados corrigidos continuam como lacunas e não pedem formas gramaticais incompatíveis
+ok 3 - Enunciados corrigidos continuam como lacunas e não pedem formas gramaticais incompatíveis
+  ---
+  duration_ms: 0.230681
+  type: 'test'
+  ...
+# Subtest: Comentários corrigidos variam por alternativa e a opção correta continua sendo a original
+ok 4 - Comentários corrigidos variam por alternativa e a opção correta continua sendo a original
+  ---
+  duration_ms: 0.285761
+  type: 'test'
+  ...
+# Subtest: Cada arquivo alterado coincide com o SHA-256 registrado no manifesto
+ok 5 - Cada arquivo alterado coincide com o SHA-256 registrado no manifesto
+  ---
+  duration_ms: 2.853441
+  type: 'test'
+  ...
+# Subtest: Catálogo completo e sem erros estruturais
+ok 6 - Catálogo completo e sem erros estruturais
+  ---
+  duration_ms: 0.963056
+  type: 'test'
+  ...
+# Subtest: Aulas e diagnósticos disponíveis para os 163 subtópicos
+ok 7 - Aulas e diagnósticos disponíveis para os 163 subtópicos
+  ---
+  duration_ms: 0.347219
+  type: 'test'
+  ...
+# Subtest: Quatro itens por subtópico: duas médias (uma C/E) e duas difíceis
+ok 8 - Quatro itens por subtópico: duas médias (uma C/E) e duas difíceis
+  ---
+  duration_ms: 4.412691
+  type: 'test'
+  ...
+# Subtest: Gabaritos válidos, alternativas distintas e comentários individualizados
+ok 9 - Gabaritos válidos, alternativas distintas e comentários individualizados
+  ---
+  duration_ms: 0.900054
+  type: 'test'
+  ...
+# Subtest: C/E fixo; demais formatos com índices estáveis após permutação simulada
+ok 10 - C/E fixo; demais formatos com índices estáveis após permutação simulada
+  ---
+  duration_ms: 1.960543
+  type: 'test'
+  ...
+# Subtest: Oito enunciados de lacunas corrigidos sem deixar o padrão gramatical antigo
+ok 11 - Oito enunciados de lacunas corrigidos sem deixar o padrão gramatical antigo
+  ---
+  duration_ms: 0.290852
+  type: 'test'
+  ...
+# Subtest: As sete modalidades estão presentes e nenhuma questão invoca tipo novo caso
+ok 12 - As sete modalidades estão presentes e nenhuma questão invoca tipo novo caso
+  ---
+  duration_ms: 0.230565
+  type: 'test'
+  ...
+# Subtest: Todos os itens têm um ID estável e vínculo adequado
+ok 13 - Todos os itens têm um ID estável e vínculo adequado
+  ---
+  duration_ms: 0.287896
+  type: 'test'
+  ...
+# Subtest: Questões autorais não contêm referências inventadas de banca
+ok 14 - Questões autorais não contêm referências inventadas de banca
+  ---
+  duration_ms: 0.379895
+  type: 'test'
+  ...
+# Subtest: Exemplos e desafios têm conteúdo distinto em todo o banco
+ok 15 - Exemplos e desafios têm conteúdo distinto em todo o banco
+  ---
+  duration_ms: 0.487033
+  type: 'test'
+  ...
+# Subtest: Riscos não cobertos por automação são explicitados no relatório
+ok 16 - Riscos não cobertos por automação são explicitados no relatório
+  ---
+  duration_ms: 0.157526
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 208.334243

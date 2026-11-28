@@ -275,9 +275,9 @@ export const INF_11_QUESTIONS = [
     "answer": 0,
     "optionComments": [
       "Associação correta: Intervalo corresponde a Endereços de células, como A2:A50, numa planilha.; Tabela do Excel corresponde a Objeto com cabeçalhos, nome e referências estruturadas.; Referência estruturada corresponde a Expressão que usa o nome da tabela e de suas colunas.",
-      "Associação incorreta para 'Intervalo': Endereços de células, como A2:A50, numa planilha. O item da coluna II indicado nessa proposta descreve outro conceito.",
-      "Associação incorreta para 'Intervalo': Endereços de células, como A2:A50, numa planilha. O item da coluna II indicado nessa proposta descreve outro conceito.",
-      "Associação incorreta para 'Intervalo': Endereços de células, como A2:A50, numa planilha. O item da coluna II indicado nessa proposta descreve outro conceito."
+      "Correspondência incorreta: o item 1 (Intervalo) foi associado a A (Objeto com cabeçalhos, nome e referências estruturadas), mas corresponde a C (Endereços de células, como A2:A50, numa planilha); o item 2 (Tabela do Excel) foi associado a B (Expressão que usa o nome da tabela e de suas colunas), mas corresponde a A (Objeto com cabeçalhos, nome e referências estruturadas); o item 3 (Referência estruturada) foi associado a C (Endereços de células, como A2:A50, numa planilha), mas corresponde a B (Expressão que usa o nome da tabela e de suas colunas). A sequência proposta não respeita as definições de todas as colunas.",
+      "Correspondência incorreta: o item 1 (Intervalo) foi associado a A (Objeto com cabeçalhos, nome e referências estruturadas), mas corresponde a C (Endereços de células, como A2:A50, numa planilha); o item 2 (Tabela do Excel) foi associado a C (Endereços de células, como A2:A50, numa planilha), mas corresponde a A (Objeto com cabeçalhos, nome e referências estruturadas). A sequência proposta não respeita as definições de todas as colunas.",
+      "Correspondência incorreta: o item 1 (Intervalo) foi associado a B (Expressão que usa o nome da tabela e de suas colunas), mas corresponde a C (Endereços de células, como A2:A50, numa planilha); o item 3 (Referência estruturada) foi associado a C (Endereços de células, como A2:A50, numa planilha), mas corresponde a B (Expressão que usa o nome da tabela e de suas colunas). A sequência proposta não respeita as definições de todas as colunas."
     ],
     "explanation": "Intervalo: Endereços de células, como A2:A50, numa planilha.; Tabela do Excel: Objeto com cabeçalhos, nome e referências estruturadas.; Referência estruturada: Expressão que usa o nome da tabela e de suas colunas.",
     "concept": "Um intervalo comum é apenas uma região de células; uma Tabela do Excel é um objeto com cabeçalhos, filtros e referências estruturadas.",
@@ -334,10 +334,10 @@ export const INF_11_QUESTIONS = [
     ],
     "answer": 2,
     "optionComments": [
-      "Combinação incorreta: I deveria integrar a resposta. Os dois programas têm modelos e funções de tabela com diferenças.",
-      "Combinação incorreta: I deveria integrar a resposta. Os dois programas têm modelos e funções de tabela com diferenças.",
+      "A combinação “Apenas II” é incorreta: inclui como verdadeira(s) II, embora não seja(m) correta(s) no contexto; deixa de incluir I, III, que é(são) verdadeira(s). Fundamento técnico: I correta: Os dois programas têm modelos e funções de tabela com diferenças. II incorreta: São entidades diferentes e têm opções próprias de nomeação. III correta: Seu comportamento estruturado facilita manter intervalos coerentes.",
+      "A combinação “Apenas III” é incorreta: deixa de incluir I, que é(são) verdadeira(s). Fundamento técnico: I correta: Os dois programas têm modelos e funções de tabela com diferenças. II incorreta: São entidades diferentes e têm opções próprias de nomeação. III correta: Seu comportamento estruturado facilita manter intervalos coerentes.",
       "Combinação correta: I é válida: Os dois programas têm modelos e funções de tabela com diferenças. II é falsa: São entidades diferentes e têm opções próprias de nomeação. III é válida: Seu comportamento estruturado facilita manter intervalos coerentes.",
-      "Combinação incorreta: III deveria integrar a resposta. Seu comportamento estruturado facilita manter intervalos coerentes."
+      "A combinação “Apenas I” é incorreta: deixa de incluir III, que é(são) verdadeira(s). Fundamento técnico: I correta: Os dois programas têm modelos e funções de tabela com diferenças. II incorreta: São entidades diferentes e têm opções próprias de nomeação. III correta: Seu comportamento estruturado facilita manter intervalos coerentes."
     ],
     "explanation": "I correta: Os dois programas têm modelos e funções de tabela com diferenças. II incorreta: São entidades diferentes e têm opções próprias de nomeação. III correta: Seu comportamento estruturado facilita manter intervalos coerentes.",
     "concept": "Um intervalo comum é apenas uma região de células; uma Tabela do Excel é um objeto com cabeçalhos, filtros e referências estruturadas.",
@@ -450,10 +450,10 @@ export const INF_11_QUESTIONS = [
     ],
     "answer": 1,
     "optionComments": [
-      "Associação incorreta para 'Colunas': Comparação de categorias por barras verticais. O item da coluna II indicado nessa proposta descreve outro conceito.",
+      "Correspondência incorreta: o item 1 (Colunas) foi associado a B (Evolução de valores ao longo de uma sequência ordenada), mas corresponde a A (Comparação de categorias por barras verticais); o item 2 (Linhas) foi associado a C (Proporção de categorias em relação a um todo), mas corresponde a B (Evolução de valores ao longo de uma sequência ordenada); o item 3 (Setores) foi associado a A (Comparação de categorias por barras verticais), mas corresponde a C (Proporção de categorias em relação a um todo). A sequência proposta não respeita as definições de todas as colunas.",
       "Associação correta: Colunas corresponde a Comparação de categorias por barras verticais.; Linhas corresponde a Evolução de valores ao longo de uma sequência ordenada.; Setores corresponde a Proporção de categorias em relação a um todo.",
-      "Associação incorreta para 'Linhas': Evolução de valores ao longo de uma sequência ordenada. O item da coluna II indicado nessa proposta descreve outro conceito.",
-      "Associação incorreta para 'Colunas': Comparação de categorias por barras verticais. O item da coluna II indicado nessa proposta descreve outro conceito."
+      "Correspondência incorreta: o item 2 (Linhas) foi associado a C (Proporção de categorias em relação a um todo), mas corresponde a B (Evolução de valores ao longo de uma sequência ordenada); o item 3 (Setores) foi associado a B (Evolução de valores ao longo de uma sequência ordenada), mas corresponde a C (Proporção de categorias em relação a um todo). A sequência proposta não respeita as definições de todas as colunas.",
+      "Correspondência incorreta: o item 1 (Colunas) foi associado a B (Evolução de valores ao longo de uma sequência ordenada), mas corresponde a A (Comparação de categorias por barras verticais); o item 2 (Linhas) foi associado a A (Comparação de categorias por barras verticais), mas corresponde a B (Evolução de valores ao longo de uma sequência ordenada). A sequência proposta não respeita as definições de todas as colunas."
     ],
     "explanation": "Colunas: Comparação de categorias por barras verticais.; Linhas: Evolução de valores ao longo de uma sequência ordenada.; Setores: Proporção de categorias em relação a um todo.",
     "concept": "Gráficos transformam dados em representação visual: colunas comparam categorias, linhas destacam evolução temporal e setores exibem partes de um todo.",
@@ -622,10 +622,10 @@ export const INF_11_QUESTIONS = [
     ],
     "answer": 1,
     "optionComments": [
-      "Combinação incorreta: I deveria integrar a resposta. A folha tem mais espaço horizontal que em retrato de mesmo tamanho.",
+      "A combinação “Apenas III” é incorreta: inclui como verdadeira(s) III, embora não seja(m) correta(s) no contexto; deixa de incluir I, II, que é(são) verdadeira(s). Fundamento técnico: I correta: A folha tem mais espaço horizontal que em retrato de mesmo tamanho. II correta: A prévia mostra a distribuição estimada do conteúdo. III incorreta: A redução excessiva pode deixar texto pequeno demais.",
       "Combinação correta: I é válida: A folha tem mais espaço horizontal que em retrato de mesmo tamanho. II é válida: A prévia mostra a distribuição estimada do conteúdo. III é falsa: A redução excessiva pode deixar texto pequeno demais.",
-      "Combinação incorreta: II deveria integrar a resposta. A prévia mostra a distribuição estimada do conteúdo.",
-      "Combinação incorreta: I deveria integrar a resposta. A folha tem mais espaço horizontal que em retrato de mesmo tamanho."
+      "A combinação “Apenas I” é incorreta: deixa de incluir II, que é(são) verdadeira(s). Fundamento técnico: I correta: A folha tem mais espaço horizontal que em retrato de mesmo tamanho. II correta: A prévia mostra a distribuição estimada do conteúdo. III incorreta: A redução excessiva pode deixar texto pequeno demais.",
+      "A combinação “Apenas II” é incorreta: deixa de incluir I, que é(são) verdadeira(s). Fundamento técnico: I correta: A folha tem mais espaço horizontal que em retrato de mesmo tamanho. II correta: A prévia mostra a distribuição estimada do conteúdo. III incorreta: A redução excessiva pode deixar texto pequeno demais."
     ],
     "explanation": "I correta: A folha tem mais espaço horizontal que em retrato de mesmo tamanho. II correta: A prévia mostra a distribuição estimada do conteúdo. III incorreta: A redução excessiva pode deixar texto pequeno demais.",
     "concept": "Área de impressão define quais células serão impressas; orientação, escala e margens controlam como a seleção será distribuída nas páginas.",

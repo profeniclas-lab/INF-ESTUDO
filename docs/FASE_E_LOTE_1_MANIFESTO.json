@@ -1,0 +1,1016 @@
+{
+  "version": "fase-e-lote-1",
+  "branchConferida": "nova-arquitetura",
+  "commitBase": "81469a8fc3bf3e0f15f83290c6231069a4c15918",
+  "source": "Arquivos publicados correspondentes aos ZIPs de Fase D; 27 hashes Git confirmados",
+  "files": [
+    {
+      "path": "js/data/informatica/inf-01-questions.js",
+      "antesGitBlobSHA1": "e5988b7f1fb2770872980ad7117aaf251639843f",
+      "antesSHA256": "697321b64734ead635b334307a994497a234103d839ed7aace5304e1361c4859",
+      "depoisSHA256": "9775d9ad2f2ebc7bdfc997bae70971a371846842e1e2690bd331a862307fb927",
+      "bytesDepois": 72058,
+      "itensAlterados": 2
+    },
+    {
+      "path": "js/data/informatica/inf-02-questions.js",
+      "antesGitBlobSHA1": "ab1f0dafa36f82eeacdb2438ba501d615f91dbc4",
+      "antesSHA256": "83c646b10da2fbb9d48d4d830aac434937db29ff3c4b2b0b9674769071a9433f",
+      "depoisSHA256": "eadda7005e5c75007231a6d8c4a000ccc405cc3ed84edcfb0b94e39911e89e71",
+      "bytesDepois": 66966,
+      "itensAlterados": 1
+    },
+    {
+      "path": "js/data/informatica/inf-03-questions.js",
+      "antesGitBlobSHA1": "2b7d3517822067be979f89a3e6fd0e00743d13d2",
+      "antesSHA256": "1fb00e8cd77cc5fcbff5cde9808a3d35ff3f4588808723d79a0d030a50e6af9c",
+      "depoisSHA256": "a5af8cd8f3d6d3ba8325a184085273a43409bb88eb4fb268a9f6b49f7186cd43",
+      "bytesDepois": 64835,
+      "itensAlterados": 1
+    },
+    {
+      "path": "js/data/informatica/inf-04-questions.js",
+      "antesGitBlobSHA1": "67a38e5b38aaadc6f93a73aa6d00e98c8d908bea",
+      "antesSHA256": "fa38936cf3b5a60829f7358ee80b96769871fe2a89497f343c91b01ed2d1fa49",
+      "depoisSHA256": "fab370505206b7367563934dadedc70b2c1d7aa6500aebf19090e4457569142b",
+      "bytesDepois": 74245,
+      "itensAlterados": 2
+    },
+    {
+      "path": "js/data/informatica/inf-05-questions.js",
+      "antesGitBlobSHA1": "f717210ede1751c7ca0a180e0e0fa261246c9e33",
+      "antesSHA256": "ede0b5d797c42090e076ff0c4b018e5d7df3a8348f30bca03ae93611e5d90f9b",
+      "depoisSHA256": "93fac37a91cd1ca64f0ca5d46a037c5eceabdd8942ccc1c1c811258b9f3c71d2",
+      "bytesDepois": 63574,
+      "itensAlterados": 2
+    },
+    {
+      "path": "js/data/informatica/inf-11-questions.js",
+      "antesGitBlobSHA1": "5783fe089139f320133d9abfa0cc330f053ae21c",
+      "antesSHA256": "56e2fc8f2ec3427a267a70d681441e96b42e9a8ca8d531dc7561d57b6ad5ac59",
+      "depoisSHA256": "138df6c5c0381508042462595cdfb0270953f0f3f554bbe2597b3e8c7a05a5eb",
+      "bytesDepois": 79251,
+      "itensAlterados": 4
+    },
+    {
+      "path": "js/data/informatica/inf-12-questions.js",
+      "antesGitBlobSHA1": "c9d9a4e8dbe6d82475f95b1ca3fdbd3bab41096c",
+      "antesSHA256": "c98f7548fa996876aeeafe0db03ee836d9c487b0cea6489441ee425b2c89d23f",
+      "depoisSHA256": "fd82c897017608ea196f39ec7a6daf2f4cfb3086ef11a2944d9ff716f3508c30",
+      "bytesDepois": 77119,
+      "itensAlterados": 4
+    },
+    {
+      "path": "js/data/informatica/inf-13-questions.js",
+      "antesGitBlobSHA1": "f709cbd6c77e8613d3c51adf6a603f859a53e53e",
+      "antesSHA256": "cf336015caeb1274d4cbf0b75e744eb4603f789197acca2057a55ef0d02ecdd9",
+      "depoisSHA256": "7360e8a0e8dc9f8b6053f885970e5b5b48f8452b649fae1faf8ea9bf616ba506",
+      "bytesDepois": 64329,
+      "itensAlterados": 4
+    },
+    {
+      "path": "js/data/informatica/inf-14-questions.js",
+      "antesGitBlobSHA1": "4cd80a0ae2edff91714b484fce762a0e82a4e6e7",
+      "antesSHA256": "c1ebc85b2499c58cf6e5b7e33a1a1ef24df444cbd1fdd4e96e31fd326feec2d5",
+      "depoisSHA256": "76c2ca0b3648705dece8e805313433d3338e1a34c2a07210e5da5896f6dcfaa1",
+      "bytesDepois": 76833,
+      "itensAlterados": 4
+    },
+    {
+      "path": "js/data/informatica/inf-15-questions.js",
+      "antesGitBlobSHA1": "1cbe1be5f9a9a8f53be3a46c6e4452d5c21d8b75",
+      "antesSHA256": "3c6acf0ab601dc0b9e2b87ba0b78344569b75c758aea6cf72f02bb4f81621282",
+      "depoisSHA256": "f3fdd4735ce2ec703fd1ab41a4041350c436b950ca01bc4c2f335766df622c53",
+      "bytesDepois": 79033,
+      "itensAlterados": 5
+    },
+    {
+      "path": "js/data/informatica/inf-17-questions.js",
+      "antesGitBlobSHA1": "2ac88122c8efbae0ad0b65a5f1f3f644d26177e7",
+      "antesSHA256": "68bb88ab45839e55d282a3f9ddf0c9dc2b4f3eb59694c0309fc8bc44bd38b972",
+      "depoisSHA256": "b44998f1905a41ea65f298692c83a21ed1f28db0139126c6f577096e19dfc438",
+      "bytesDepois": 91156,
+      "itensAlterados": 4
+    },
+    {
+      "path": "js/data/informatica/inf-18-questions.js",
+      "antesGitBlobSHA1": "3aedff189bb599c813c14213981173a616b21976",
+      "antesSHA256": "59675f8319ec5bd59dba17c0c4d132ecc77d137368199f8cd1cf8fd4e5bfce8d",
+      "depoisSHA256": "0680b4f4be36151f96896b4825d67a17bbe6848c971851296f18f1acb7bbc449",
+      "bytesDepois": 92035,
+      "itensAlterados": 2
+    },
+    {
+      "path": "js/data/informatica/inf-19-questions.js",
+      "antesGitBlobSHA1": "8cd2b4f01dc5d60e9bf3c05bc98009ee54578334",
+      "antesSHA256": "28f3ebccf08a8f56f1adb27a73839e0a9d5da7750377580e5a1009e73f4cc5d5",
+      "depoisSHA256": "9a4fb5e4b69e030b581b6390cb9ca723903dee160badf92f735f02fc83af54d1",
+      "bytesDepois": 91371,
+      "itensAlterados": 4
+    },
+    {
+      "path": "js/data/informatica/inf-20-questions.js",
+      "antesGitBlobSHA1": "549fb27d884ead3664f520d62fdae894a6d6d38e",
+      "antesSHA256": "c8554f5c47015f1e637b5c25c47b382904babbec309bd29a7ca1abffe49b0c6d",
+      "depoisSHA256": "a15363ae90773ee36c1e99f83bad863591ec5498e62acaff838bb88839094547",
+      "bytesDepois": 93556,
+      "itensAlterados": 2
+    },
+    {
+      "path": "js/data/informatica/inf-23-questions.js",
+      "antesGitBlobSHA1": "9688e2674853212c3a0ecdea26ed1e1bdce1d081",
+      "antesSHA256": "38e0a2849653f98f15af6c9045b579b090c650d83be8ea4cd1ad67ec390d2d7c",
+      "depoisSHA256": "738c69f3bdce32d005e5724a08866f727e14748dcecbea5948d963ee9b8ec93b",
+      "bytesDepois": 92671,
+      "itensAlterados": 2
+    },
+    {
+      "path": "js/data/informatica/inf-24-questions.js",
+      "antesGitBlobSHA1": "4c1a83d1e7693cbded0f048009e14a4dd72b30ba",
+      "antesSHA256": "2dea1e3d71eeba21f7f6fbfa7189e1d6078d04364b443f4981ddd69ea6f2687b",
+      "depoisSHA256": "ce948eceb1949d43697427e51510ba47c35d2290ca5d167bfd24b4bb20146421",
+      "bytesDepois": 95800,
+      "itensAlterados": 4
+    },
+    {
+      "path": "js/data/informatica/inf-25-questions.js",
+      "antesGitBlobSHA1": "0f96927b12d4d3ff72ac5ca0fd2ef5d95122d0f3",
+      "antesSHA256": "e115a06a824c2e9b26b79c3ab04cfefdd2806373830562ae9eac4075e5b1c268",
+      "depoisSHA256": "23cb55e261f1537e3c40ec1bd44dcf77c2bb1c5561ff3272d9af7be7cb171eb6",
+      "bytesDepois": 89799,
+      "itensAlterados": 1
+    }
+  ],
+  "changes": [
+    {
+      "id": "Q-INF-01-002-04",
+      "moduleId": "INF-01",
+      "subtopicId": "INF-01-002",
+      "type": "lacunas",
+      "alteracao": "stem",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 0,
+      "optionsSHA256": "1ea1db2b273fc4913019d559957fababffa7f1a2d3f49979d4b8465f4bf3c03f",
+      "originalOptions": [
+        "Foi atualizado o firmware do equipamento.",
+        "Atualizou apenas o driver de impressão instalado no computador.",
+        "Substituiu fisicamente a placa controladora da impressora.",
+        "Alterou somente as preferências de impressão salvas no aplicativo."
+      ],
+      "originalStem": "Complete a lacuna para orientar a equipe: “Ao atualizar o código interno de uma impressora, o técnico não substituiu suas peças. Nessa situação, deve-se ____.”"
+    },
+    {
+      "id": "Q-INF-01-005-04",
+      "moduleId": "INF-01",
+      "subtopicId": "INF-01-005",
+      "type": "lacunas",
+      "alteracao": "stem",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 3,
+      "optionsSHA256": "5ecbc3e2bb250658e02492b66dd34ada2e22934f507feaa890f652a245e6a721",
+      "originalOptions": [
+        "Foi removido somente o executável do programa, sem os dados.",
+        "O atalho foi convertido em um novo aplicativo instalado.",
+        "A exclusão do atalho removeu a associação de todos os arquivos daquele formato.",
+        "O atalho era apenas uma referência visual para abrir o aplicativo."
+      ],
+      "originalStem": "Complete a lacuna para orientar a equipe: “Após retirar um atalho da área de trabalho, o editor de texto continua instalado. Nessa situação, deve-se ____.”"
+    },
+    {
+      "id": "Q-INF-02-004-04",
+      "moduleId": "INF-02",
+      "subtopicId": "INF-02-004",
+      "type": "lacunas",
+      "alteracao": "stem",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 1,
+      "optionsSHA256": "0ddfaba6504a5a0345f9b6dc9a787a70f9edffd9368988c51e7f6f461b0b847d",
+      "originalOptions": [
+        "Usar apenas a opção de ampliar a imagem, sem reconhecimento de caracteres.",
+        "Aplicar OCR adequado e conferir o texto reconhecido.",
+        "Extrair páginas como imagens PNG e esperar que a pesquisa funcione automaticamente.",
+        "Pesquisar o PDF como texto sem verificar se há camada textual reconhecida."
+      ],
+      "originalStem": "Complete a lacuna para orientar a equipe: “O setor recebeu um PDF composto apenas de imagens escaneadas e precisa pesquisar pelo nome do interessado. Nessa situação, deve-se ____.”"
+    },
+    {
+      "id": "Q-INF-03-003-04",
+      "moduleId": "INF-03",
+      "subtopicId": "INF-03-003",
+      "type": "lacunas",
+      "alteracao": "stem",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 3,
+      "optionsSHA256": "b6847c21f0f28138b054b5908fb26f12b8bd9e776ee1fd6e98ac5fc416a63eac",
+      "originalOptions": [
+        "Comparar somente os nomes, pois o sistema nunca aceita arquivos homônimos.",
+        "Decidir exclusivamente pela extensão .pdf, ignorando a pasta de origem.",
+        "Selecionar o primeiro resultado de pesquisa sem conferir o caminho e a data.",
+        "Conferir o caminho completo de cada cópia, não apenas o nome do arquivo."
+      ],
+      "originalStem": "Complete a lacuna para orientar a equipe: “Uma pessoa salvou relatorio.pdf em duas pastas diferentes e precisa localizar a versão de novembro. Nessa situação, deve-se ____.”"
+    },
+    {
+      "id": "Q-INF-04-002-04",
+      "moduleId": "INF-04",
+      "subtopicId": "INF-04-002",
+      "type": "lacunas",
+      "alteracao": "stem",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 1,
+      "optionsSHA256": "e8501e944a8224aee8afd306262d578faee56432f7782fc52817337ddebfc8c0",
+      "originalOptions": [
+        "Pressionar Windows+L, que bloqueia a sessão sem alternar janelas.",
+        "Usar Alt+Tab para alternar entre as janelas abertas.",
+        "Pressionar Windows+D, que mostra a área de trabalho em vez de alternar entre os aplicativos.",
+        "Pressionar Ctrl+Shift+Esc, que abre a gestão de processos em lugar de alternar as janelas."
+      ],
+      "originalStem": "Complete a lacuna para orientar a equipe: “Uma funcionária precisa alternar repetidamente entre duas janelas durante cadastro sem fechar nenhuma. Nessa situação, deve-se ____.”"
+    },
+    {
+      "id": "Q-INF-04-005-04",
+      "moduleId": "INF-04",
+      "subtopicId": "INF-04-005",
+      "type": "lacunas",
+      "alteracao": "stem",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 0,
+      "optionsSHA256": "4d9ee928c9cb90e7e9d5800f36ae624c68a342478b4b7e455db63e37ef516233",
+      "originalOptions": [
+        "Ajustar a impressora padrão nas configurações disponíveis.",
+        "Selecionar manualmente a impressora em cada aplicativo sem alterar o padrão do sistema.",
+        "Renomear a impressora mais próxima esperando que o padrão seja alterado.",
+        "Modificar apenas as preferências de papel de um trabalho sem escolher o dispositivo padrão."
+      ],
+      "originalStem": "Complete a lacuna para orientar a equipe: “O setor instalou duas impressoras e deseja que a mais próxima seja selecionada automaticamente na maioria dos trabalhos. Nessa situação, deve-se ____.”"
+    },
+    {
+      "id": "Q-INF-05-001-04",
+      "moduleId": "INF-05",
+      "subtopicId": "INF-05-001",
+      "type": "lacunas",
+      "alteracao": "stem",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 3,
+      "optionsSHA256": "bd95a507436942f10977aec9169342cf195ad793a9343dcf135aea6ac76f76f3",
+      "originalOptions": [
+        "Copiar fisicamente a pasta para a área de acesso rápido, criando duplicata desnecessária.",
+        "Mover a pasta para outro local apenas para aproximá-la do painel de navegação.",
+        "Criar uma pasta vazia com o mesmo nome no lugar do atalho de navegação.",
+        "Manter o atalho fixado, pois isso facilita a navegação sem mover a pasta."
+      ],
+      "originalStem": "Complete a lacuna para orientar a equipe: “A pasta “Projetos” foi fixada para acesso rápido, mas precisa continuar no mesmo local físico. Nessa situação, deve-se ____.”"
+    },
+    {
+      "id": "Q-INF-05-004-04",
+      "moduleId": "INF-05",
+      "subtopicId": "INF-05-004",
+      "type": "lacunas",
+      "alteracao": "stem",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 2,
+      "optionsSHA256": "bef4967c1fd5059c0662a0c0f37016dd63d1aecfc21227e1bb492ae76be8999c",
+      "originalOptions": [
+        "Filtrar por tamanho e depois alterar manualmente as datas dos arquivos.",
+        "Renomear os PDFs em ordem alfabética para simular ordem cronológica.",
+        "Filtrar pelo tipo/extensão e ordenar por data de modificação, verificando o escopo da pasta.",
+        "Pesquisar em toda a unidade sem conferir a pasta solicitada nem a data de modificação."
+      ],
+      "originalStem": "Complete a lacuna para orientar a equipe: “Uma equipe precisa localizar os PDFs de uma pasta e exibi-los do mais recente para o mais antigo. Nessa situação, deve-se ____.”"
+    },
+    {
+      "id": "Q-INF-11-003-02",
+      "moduleId": "INF-11",
+      "subtopicId": "INF-11-003",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 0,
+      "optionsSHA256": "2247d6835f3631b956fc0494e79e3eb40fff17a7da7298b6649ee8e90b466b34",
+      "originalOptions": [
+        "C, A, B",
+        "A, B, C",
+        "A, C, B",
+        "B, A, C"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-11-003-04",
+      "moduleId": "INF-11",
+      "subtopicId": "INF-11-003",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 2,
+      "optionsSHA256": "84718a5931131794dd60e0d071744cff1690bb35d10b8060980ac0a886b20403",
+      "originalOptions": [
+        "Apenas II",
+        "Apenas III",
+        "Apenas I e III",
+        "Apenas I"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-11-004-04",
+      "moduleId": "INF-11",
+      "subtopicId": "INF-11-004",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 1,
+      "optionsSHA256": "ed46d614c120d02c43edb7508449bbeec13430413e4db96a569f3a8011960f9c",
+      "originalOptions": [
+        "B, C, A",
+        "A, B, C",
+        "A, C, B",
+        "B, A, C"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-11-006-02",
+      "moduleId": "INF-11",
+      "subtopicId": "INF-11-006",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 1,
+      "optionsSHA256": "ece25beb1bd73d79e4cab48d3eb8eddbd49dd67826582879dbaf4e92a5bc9c84",
+      "originalOptions": [
+        "Apenas III",
+        "Apenas I e II",
+        "Apenas I",
+        "Apenas II"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-12-001-02",
+      "moduleId": "INF-12",
+      "subtopicId": "INF-12-001",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 1,
+      "optionsSHA256": "ca6ff907e679fd22083c40acdd08eeadd3a7cc1ab664d855da00c9baaad3e9a8",
+      "originalOptions": [
+        "B, A, C",
+        "C, A, B",
+        "A, B, C",
+        "A, C, B"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-12-002-04",
+      "moduleId": "INF-12",
+      "subtopicId": "INF-12-002",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 2,
+      "optionsSHA256": "84718a5931131794dd60e0d071744cff1690bb35d10b8060980ac0a886b20403",
+      "originalOptions": [
+        "Apenas II",
+        "Apenas III",
+        "Apenas I e III",
+        "Apenas I"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-12-003-04",
+      "moduleId": "INF-12",
+      "subtopicId": "INF-12-003",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 1,
+      "optionsSHA256": "e7342f75c257fe16d619835123d2811c1cebc36cab344cf9f7f0ac1c9aba75ef",
+      "originalOptions": [
+        "B, C, A",
+        "A, C, B",
+        "A, B, C",
+        "B, A, C"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-12-005-02",
+      "moduleId": "INF-12",
+      "subtopicId": "INF-12-005",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 1,
+      "optionsSHA256": "e7342f75c257fe16d619835123d2811c1cebc36cab344cf9f7f0ac1c9aba75ef",
+      "originalOptions": [
+        "B, C, A",
+        "A, C, B",
+        "A, B, C",
+        "B, A, C"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-13-001-04",
+      "moduleId": "INF-13",
+      "subtopicId": "INF-13-001",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 2,
+      "optionsSHA256": "84718a5931131794dd60e0d071744cff1690bb35d10b8060980ac0a886b20403",
+      "originalOptions": [
+        "Apenas II",
+        "Apenas III",
+        "Apenas I e III",
+        "Apenas I"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-13-002-02",
+      "moduleId": "INF-13",
+      "subtopicId": "INF-13-002",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 3,
+      "optionsSHA256": "96b8d8ca68c537894237c64c560631dbaa4cb8e426f7627a5115ab0a8388d494",
+      "originalOptions": [
+        "Apenas I",
+        "Apenas II",
+        "Apenas III",
+        "Apenas I e III"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-13-002-04",
+      "moduleId": "INF-13",
+      "subtopicId": "INF-13-002",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 1,
+      "optionsSHA256": "9418d7591cd621860cf18b0f968aa95570fc228e13873d4a2fbfb436a291fcec",
+      "originalOptions": [
+        "B, C, A",
+        "B, A, C",
+        "A, B, C",
+        "A, C, B"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-13-003-02",
+      "moduleId": "INF-13",
+      "subtopicId": "INF-13-003",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 2,
+      "optionsSHA256": "40d71f64f1c059483a69fd48cdd0e2eaf0999bf1f7a3aadbd6983d1234a69a09",
+      "originalOptions": [
+        "B, A, C",
+        "B, C, A",
+        "A, C, B",
+        "A, B, C"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-14-001-02",
+      "moduleId": "INF-14",
+      "subtopicId": "INF-14-001",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 3,
+      "optionsSHA256": "96b8d8ca68c537894237c64c560631dbaa4cb8e426f7627a5115ab0a8388d494",
+      "originalOptions": [
+        "Apenas I",
+        "Apenas II",
+        "Apenas III",
+        "Apenas I e III"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-14-002-02",
+      "moduleId": "INF-14",
+      "subtopicId": "INF-14-002",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 2,
+      "optionsSHA256": "b63d1908e34f00b8507d52069ee5c45efaadb2f2ecc29224fd484cadd45f0b5c",
+      "originalOptions": [
+        "A, C, B",
+        "B, C, A",
+        "B, A, C",
+        "A, B, C"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-14-006-02",
+      "moduleId": "INF-14",
+      "subtopicId": "INF-14-006",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 2,
+      "optionsSHA256": "84be43159ec1ab0bb33ced5300cd4dc8703d8dbad3f7b4ab3160cf7b15bdc147",
+      "originalOptions": [
+        "B, A, C",
+        "B, C, A",
+        "A, B, C",
+        "A, C, B"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-14-006-04",
+      "moduleId": "INF-14",
+      "subtopicId": "INF-14-006",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 0,
+      "optionsSHA256": "4943b913c62a59125d3a86b0184d46408b795ca49a0dfd34a810b136ff97c929",
+      "originalOptions": [
+        "Apenas I e III",
+        "Apenas I",
+        "Apenas II",
+        "Apenas III"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-15-001-04",
+      "moduleId": "INF-15",
+      "subtopicId": "INF-15-001",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 0,
+      "optionsSHA256": "606789637213f392bf1a2309ac5b3d4c428fcef698f9635f7f1eeda9e694baa4",
+      "originalOptions": [
+        "C, B, A",
+        "A, B, C",
+        "A, C, B",
+        "B, A, C"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-15-003-02",
+      "moduleId": "INF-15",
+      "subtopicId": "INF-15-003",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 0,
+      "optionsSHA256": "4943b913c62a59125d3a86b0184d46408b795ca49a0dfd34a810b136ff97c929",
+      "originalOptions": [
+        "Apenas I e III",
+        "Apenas I",
+        "Apenas II",
+        "Apenas III"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-15-004-02",
+      "moduleId": "INF-15",
+      "subtopicId": "INF-15-004",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 3,
+      "optionsSHA256": "34a5fb352f3e90d724e38ce49046a64367943a707e52c37971f856cbbaf17d01",
+      "originalOptions": [
+        "A, C, B",
+        "B, A, C",
+        "B, C, A",
+        "A, B, C"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-15-005-04",
+      "moduleId": "INF-15",
+      "subtopicId": "INF-15-005",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 0,
+      "optionsSHA256": "4943b913c62a59125d3a86b0184d46408b795ca49a0dfd34a810b136ff97c929",
+      "originalOptions": [
+        "Apenas I e III",
+        "Apenas I",
+        "Apenas II",
+        "Apenas III"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-15-006-04",
+      "moduleId": "INF-15",
+      "subtopicId": "INF-15-006",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 3,
+      "optionsSHA256": "769388c5dab5b45648f065e991b2fdd7cc70ac4d44032e115e60cddeee6ee03a",
+      "originalOptions": [
+        "A, B, C",
+        "A, C, B",
+        "B, A, C",
+        "B, C, A"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-17-001-04",
+      "moduleId": "INF-17",
+      "subtopicId": "INF-17-001",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 2,
+      "optionsSHA256": "dc353705ac97a3c26efd9410e423bb7e610cee704cc16727b9ac2e746cc79667",
+      "originalOptions": [
+        "Apenas I e II",
+        "Todas as assertivas",
+        "Apenas II e III",
+        "Apenas I"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-17-002-04",
+      "moduleId": "INF-17",
+      "subtopicId": "INF-17-002",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 3,
+      "optionsSHA256": "90890bf8869fd0566cd6980b68ddcb5ac7501db148341fbd79b6ee974284cefd",
+      "originalOptions": [
+        "1-A, 2-C, 3-B",
+        "1-B, 2-C, 3-A",
+        "1-A, 2-B, 3-C",
+        "1-C, 2-A, 3-B"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-17-003-02",
+      "moduleId": "INF-17",
+      "subtopicId": "INF-17-003",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 2,
+      "optionsSHA256": "dc353705ac97a3c26efd9410e423bb7e610cee704cc16727b9ac2e746cc79667",
+      "originalOptions": [
+        "Apenas I e II",
+        "Todas as assertivas",
+        "Apenas II e III",
+        "Apenas I"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-17-004-02",
+      "moduleId": "INF-17",
+      "subtopicId": "INF-17-004",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 3,
+      "optionsSHA256": "90890bf8869fd0566cd6980b68ddcb5ac7501db148341fbd79b6ee974284cefd",
+      "originalOptions": [
+        "1-A, 2-C, 3-B",
+        "1-B, 2-C, 3-A",
+        "1-A, 2-B, 3-C",
+        "1-C, 2-A, 3-B"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-18-001-04",
+      "moduleId": "INF-18",
+      "subtopicId": "INF-18-001",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 0,
+      "optionsSHA256": "f58cdf147973f3ee48a2b5f79cdb6e4c380a1a899e2e1fdb36d86800c670a40a",
+      "originalOptions": [
+        "Apenas II e III",
+        "Apenas III",
+        "Apenas I e III",
+        "Nenhuma das assertivas"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-18-003-02",
+      "moduleId": "INF-18",
+      "subtopicId": "INF-18-003",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 0,
+      "optionsSHA256": "f58cdf147973f3ee48a2b5f79cdb6e4c380a1a899e2e1fdb36d86800c670a40a",
+      "originalOptions": [
+        "Apenas II e III",
+        "Apenas III",
+        "Apenas I e III",
+        "Nenhuma das assertivas"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-19-001-04",
+      "moduleId": "INF-19",
+      "subtopicId": "INF-19-001",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 2,
+      "optionsSHA256": "557520355e68238d8c729159a98eda60ce8dc2bd850871ac5f163ea4c9c0b621",
+      "originalOptions": [
+        "Apenas II",
+        "Apenas I e II",
+        "Apenas II e III",
+        "Todas as assertivas"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-19-002-04",
+      "moduleId": "INF-19",
+      "subtopicId": "INF-19-002",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 3,
+      "optionsSHA256": "7fc8e4be3271e6297ac13da7f2d652c9ffa90e06746877971920cbe420838911",
+      "originalOptions": [
+        "1-B, 2-C, 3-A",
+        "1-A, 2-B, 3-C",
+        "1-B, 2-A, 3-C",
+        "1-C, 2-A, 3-B"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-19-003-02",
+      "moduleId": "INF-19",
+      "subtopicId": "INF-19-003",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 2,
+      "optionsSHA256": "557520355e68238d8c729159a98eda60ce8dc2bd850871ac5f163ea4c9c0b621",
+      "originalOptions": [
+        "Apenas II",
+        "Apenas I e II",
+        "Apenas II e III",
+        "Todas as assertivas"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-19-004-02",
+      "moduleId": "INF-19",
+      "subtopicId": "INF-19-004",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 3,
+      "optionsSHA256": "7fc8e4be3271e6297ac13da7f2d652c9ffa90e06746877971920cbe420838911",
+      "originalOptions": [
+        "1-B, 2-C, 3-A",
+        "1-A, 2-B, 3-C",
+        "1-B, 2-A, 3-C",
+        "1-C, 2-A, 3-B"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-20-001-04",
+      "moduleId": "INF-20",
+      "subtopicId": "INF-20-001",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 0,
+      "optionsSHA256": "dd80d9f34d2cf44947b02b907db734ceda95d3186cc2955e5bfe97454b28a412",
+      "originalOptions": [
+        "Apenas II e III",
+        "Apenas I",
+        "Apenas III",
+        "Apenas I e III"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-20-003-02",
+      "moduleId": "INF-20",
+      "subtopicId": "INF-20-003",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 0,
+      "optionsSHA256": "dd80d9f34d2cf44947b02b907db734ceda95d3186cc2955e5bfe97454b28a412",
+      "originalOptions": [
+        "Apenas II e III",
+        "Apenas I",
+        "Apenas III",
+        "Apenas I e III"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-23-001-04",
+      "moduleId": "INF-23",
+      "subtopicId": "INF-23-001",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 0,
+      "optionsSHA256": "f58cdf147973f3ee48a2b5f79cdb6e4c380a1a899e2e1fdb36d86800c670a40a",
+      "originalOptions": [
+        "Apenas II e III",
+        "Apenas III",
+        "Apenas I e III",
+        "Nenhuma das assertivas"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-23-005-02",
+      "moduleId": "INF-23",
+      "subtopicId": "INF-23-005",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 2,
+      "optionsSHA256": "fb9250bb4f7ccf2795eaf04efac2bdb02f21f5a15e89c2a7552d7eee2d65659f",
+      "originalOptions": [
+        "Apenas II e III",
+        "Nenhuma das assertivas",
+        "Apenas I e III",
+        "Apenas II"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-24-003-02",
+      "moduleId": "INF-24",
+      "subtopicId": "INF-24-003",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 2,
+      "optionsSHA256": "557520355e68238d8c729159a98eda60ce8dc2bd850871ac5f163ea4c9c0b621",
+      "originalOptions": [
+        "Apenas II",
+        "Apenas I e II",
+        "Apenas II e III",
+        "Todas as assertivas"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-24-004-02",
+      "moduleId": "INF-24",
+      "subtopicId": "INF-24-004",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 3,
+      "optionsSHA256": "7fc8e4be3271e6297ac13da7f2d652c9ffa90e06746877971920cbe420838911",
+      "originalOptions": [
+        "1-B, 2-C, 3-A",
+        "1-A, 2-B, 3-C",
+        "1-B, 2-A, 3-C",
+        "1-C, 2-A, 3-B"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-24-005-04",
+      "moduleId": "INF-24",
+      "subtopicId": "INF-24-005",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 2,
+      "optionsSHA256": "cdf4c070ed58b2848ca7dc959b550654d72f3ff44d2676102eb930a6b9179c06",
+      "originalOptions": [
+        "1-A, 2-C, 3-B",
+        "1-B, 2-C, 3-A",
+        "1-C, 2-A, 3-B",
+        "1-A, 2-B, 3-C"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-24-006-04",
+      "moduleId": "INF-24",
+      "subtopicId": "INF-24-006",
+      "type": "afirmacoes",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 3,
+      "optionsSHA256": "a008f4fb8422d8224348cc33302e606d4037e6d76df5bab34cfaa15e4d94abbd",
+      "originalOptions": [
+        "Nenhuma das assertivas",
+        "Apenas II",
+        "Apenas I e II",
+        "Apenas I e III"
+      ],
+      "originalStem": null
+    },
+    {
+      "id": "Q-INF-25-001-04",
+      "moduleId": "INF-25",
+      "subtopicId": "INF-25-001",
+      "type": "associacao",
+      "alteracao": "optionComments",
+      "gabarito_preservado": true,
+      "alternativas_preservadas": true,
+      "answer": 0,
+      "optionsSHA256": "4aae31a05625de7b415966b5a6dfaf131643b82021105a893f2ef2c33eb92635",
+      "originalOptions": [
+        "1-C, 2-A, 3-B",
+        "1-B, 2-C, 3-A",
+        "1-A, 2-B, 3-C",
+        "1-B, 2-A, 3-C"
+      ],
+      "originalStem": null
+    }
+  ],
+  "invariants": [
+    "Preservados os 652 IDs",
+    "Preservados 652 índices de gabarito",
+    "Preservadas todas as alternativas",
+    "Preservados os arquivos de progresso/backup e o motor pedagógico"
+  ]
+}
