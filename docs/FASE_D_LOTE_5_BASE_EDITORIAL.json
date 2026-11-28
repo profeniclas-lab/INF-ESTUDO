@@ -1,0 +1,1682 @@
+{
+  "INF-21-001": {
+    "terms": [
+      [
+        "Backup completo",
+        "cópia de todo o conjunto selecionado a cada execução."
+      ],
+      [
+        "Backup incremental",
+        "cópia das alterações desde o último backup pertinente, completo ou incremental."
+      ],
+      [
+        "Backup diferencial",
+        "cópia das alterações acumuladas desde o último backup completo."
+      ]
+    ],
+    "facts": [
+      [
+        "Para uma cadeia incremental típica, a restauração pode exigir o backup completo e incrementais subsequentes.",
+        "Cada incremento contém alterações em relação ao backup anterior da cadeia."
+      ],
+      [
+        "Para restaurar com uma estratégia diferencial típica, usa-se a cópia completa e o diferencial escolhido.",
+        "O diferencial acumula alterações desde o completo."
+      ],
+      [
+        "Backup completo pode simplificar a recuperação, mas costuma copiar mais dados.",
+        "Copiar o conjunto integral tende a exigir mais espaço e tempo de execução."
+      ]
+    ],
+    "myth": [
+      "O backup diferencial copia apenas mudanças desde o último incremental, como se fosse o incremental.",
+      "O diferencial utiliza o último completo como referência, ao contrário do incremental."
+    ],
+    "case": "O setor arquiva centenas de formulários e pretende recuperar documentos de quarta-feira mantendo cópias completas de domingo e cópias sucessivas nos dias úteis.",
+    "decision": [
+      "Identificar a política adotada e reconstruir a cadeia de cópias necessária para a quarta-feira.",
+      "Na modalidade incremental, recuperar o completo e os incrementos sucessivos até a data é a regra geral."
+    ],
+    "wrongs": [
+      [
+        "Restaurar apenas o incremento de quarta e dispensar a cópia completa.",
+        "Um incremento normalmente não contém todo o conjunto de dados."
+      ],
+      [
+        "Tratar o diferencial de quarta como alterações desde terça.",
+        "Diferencial acumula alterações desde o backup completo."
+      ],
+      [
+        "Excluir a cópia completa antes de confirmar a restauração.",
+        "Isso pode inutilizar a cadeia necessária para recuperar os arquivos."
+      ]
+    ],
+    "nuance": "Estratégias de backup podem incorporar deduplicação, snapshots e políticas específicas; explique sempre o modelo simples considerado.",
+    "procedure": "Listar pontos de restauração, conferir integridade da cadeia e ensaiar recuperação de arquivos de teste sem sobrescrever a produção.",
+    "risk": "Uma cadeia incompleta impede recuperar o ponto pretendido apesar da presença de diversos arquivos de cópia."
+  },
+  "INF-21-002": {
+    "terms": [
+      [
+        "Cópia local",
+        "cópia mantida no mesmo ambiente ou infraestrutura próxima dos dados de trabalho."
+      ],
+      [
+        "Cópia externa",
+        "cópia mantida em localização ou meio separado do ambiente principal."
+      ],
+      [
+        "Cópia em nuvem",
+        "cópia armazenada em infraestrutura remota contratada e sujeita a políticas de acesso e retenção."
+      ]
+    ],
+    "facts": [
+      [
+        "Uma cópia externa reduz a exposição a incidentes que atingem fisicamente o local principal.",
+        "Separação de local protege contra eventos concentrados numa instalação."
+      ],
+      [
+        "A nuvem requer controle de credenciais, permissões e disponibilidade de restauração.",
+        "O armazenamento remoto não elimina responsabilidades de segurança."
+      ],
+      [
+        "Uma cópia local pode acelerar restauração de rotina, mas compartilhar riscos com a origem.",
+        "Um incidente no mesmo prédio pode atingir original e cópia."
+      ]
+    ],
+    "myth": [
+      "Guardar o backup no mesmo computador elimina os riscos de defeito físico ou furto do equipamento.",
+      "Original e cópia podem ser perdidos simultaneamente no mesmo incidente."
+    ],
+    "case": "Uma escola mantém planilhas no computador da secretaria e uma segunda cópia no mesmo disco, mas precisa preservar documentos após falha ou sinistro.",
+    "decision": [
+      "Combinar cópia separada, protegida e com restauração testada, conforme a política do órgão.",
+      "A separação reduz risco de perda simultânea e o teste confirma recuperabilidade."
+    ],
+    "wrongs": [
+      [
+        "Manter duas pastas diferentes no mesmo disco como única proteção.",
+        "Ambas dependem do mesmo equipamento e podem falhar juntas."
+      ],
+      [
+        "Deixar mídia externa permanentemente conectada e gravável por todos.",
+        "A cópia pode sofrer exclusão indevida ou o mesmo incidente do ambiente principal."
+      ],
+      [
+        "Usar conta pessoal de nuvem sem autorização e sem controle de acesso.",
+        "A instituição perde governança sobre dados, acesso e retenção."
+      ]
+    ],
+    "nuance": "A regra 3-2-1 é uma referência de boas práticas, não uma garantia matemática universal nem substitui a política institucional.",
+    "procedure": "Inventariar localização, acesso, calendário, retenção, cópia isolada e ensaios de restauração em ambiente controlado.",
+    "risk": "Falta de separação entre original e cópia amplia o impacto de danos físicos e falhas administrativas."
+  },
+  "INF-21-003": {
+    "terms": [
+      [
+        "Sincronização",
+        "propagação de alterações entre dispositivos ou repositórios conectados."
+      ],
+      [
+        "Backup independente",
+        "cópia recuperável mantida com retenção e separação suficientes para recuperação."
+      ],
+      [
+        "Exclusão sincronizada",
+        "remoção propagada a outras cópias sincronizadas segundo as regras do serviço."
+      ]
+    ],
+    "facts": [
+      [
+        "Sincronizar uma pasta pode propagar exclusões acidentais a outros dispositivos.",
+        "O mecanismo replica mudanças, inclusive mudanças indesejadas."
+      ],
+      [
+        "Versionamento e retenção podem ajudar a recuperar arquivos, mas dependem das configurações.",
+        "O histórico do serviço pode ter limites e prazos."
+      ],
+      [
+        "Backup independente deve permitir recuperar uma versão mesmo após alteração indevida da origem.",
+        "Recuperação pressupõe disponibilidade de cópia útil além do estado atual."
+      ]
+    ],
+    "myth": [
+      "Uma pasta sincronizada em dois computadores equivale automaticamente a um backup isolado e imutável.",
+      "A sincronização pode propagar corrupção ou exclusões, diferentemente de cópia preservada."
+    ],
+    "case": "Um atendente apaga por engano uma pasta sincronizada e percebe que o desaparecimento ocorreu também no segundo computador.",
+    "decision": [
+      "Consultar o histórico ou a lixeira do serviço e restaurar de cópia independente, conforme procedimentos.",
+      "A duplicação sincronizada não garante cópia anterior recuperável."
+    ],
+    "wrongs": [
+      [
+        "Esperar que a segunda pasta sincronizada permaneça intacta sem verificar.",
+        "A exclusão pode ter sido propagada antes da conferência."
+      ],
+      [
+        "Criar outro atalho para a pasta sincronizada e chamar isso de backup.",
+        "Atalho não cria cópia independente dos dados."
+      ],
+      [
+        "Desligar o serviço e apagar a lixeira sem consultar a retenção.",
+        "Isso pode eliminar vias de recuperação ainda disponíveis."
+      ]
+    ],
+    "nuance": "Alguns serviços possuem histórico e recuperação de exclusões; essas funcionalidades devem ser verificadas, não presumidas como infinitas.",
+    "procedure": "Identificar a origem, verificar lixeira e histórico, testar restauração controlada e instituir backup separado.",
+    "risk": "Confundir sincronização com backup pode transformar uma única exclusão em perda disseminada."
+  },
+  "INF-21-004": {
+    "terms": [
+      [
+        "Versionamento",
+        "manutenção de estados anteriores de um arquivo ou conjunto de dados."
+      ],
+      [
+        "Restauração",
+        "procedimento de recuperar versão ou conteúdo a partir de cópia preservada."
+      ],
+      [
+        "Teste de recuperação",
+        "ensaio controlado que verifica se a cópia realmente pode ser utilizada."
+      ]
+    ],
+    "facts": [
+      [
+        "Versionamento pode ajudar a recuperar um documento após edição incorreta.",
+        "Versões anteriores permitem selecionar um estado passado quando retidas."
+      ],
+      [
+        "Cópia existente não comprova restauração bem-sucedida.",
+        "É possível haver arquivos incompletos, inacessíveis ou incompatíveis."
+      ],
+      [
+        "O teste deve preservar a produção e confirmar conteúdo, não apenas presença de nome.",
+        "É necessário verificar leitura, integridade e dados relevantes."
+      ]
+    ],
+    "myth": [
+      "A indicação de backup concluído significa que não se deve mais testar a recuperação.",
+      "Sucesso da gravação e sucesso da restauração são verificações diferentes."
+    ],
+    "case": "Após alterações indevidas em uma ata, o setor encontra um histórico de versões e precisa comprovar que a versão anterior está íntegra.",
+    "decision": [
+      "Localizar a versão correta e restaurar uma cópia em área de testes antes de substituir o arquivo vigente.",
+      "O teste evita sobrescrita precipitada e verifica o conteúdo recuperado."
+    ],
+    "wrongs": [
+      [
+        "Substituir o documento original diretamente sem conferir data ou conteúdo.",
+        "Uma versão errada pode sobrescrever o registro correto."
+      ],
+      [
+        "Apenas verificar se o arquivo de backup aparece na lista.",
+        "A presença na lista não comprova que ele abre e contém todos os dados."
+      ],
+      [
+        "Eliminar todas as versões anteriores para economizar espaço antes do teste.",
+        "A exclusão pode remover o ponto necessário à recuperação."
+      ]
+    ],
+    "nuance": "Históricos variam por aplicativo, plano, política e prazo; backups de sistema e versões de arquivo não são necessariamente equivalentes.",
+    "procedure": "Selecionar ponto de recuperação, validar permissões, restaurar amostra isolada e conferir conteúdo com o responsável.",
+    "risk": "Restauração não testada pode falhar no momento em que um documento essencial estiver indisponível."
+  },
+  "INF-21-005": {
+    "terms": [
+      [
+        "Armazenamento em nuvem",
+        "uso de serviço remoto para guardar e recuperar arquivos por contas autorizadas."
+      ],
+      [
+        "Compartilhamento",
+        "concessão de acesso a um arquivo ou pasta a pessoas ou identidades definidas."
+      ],
+      [
+        "Disponibilidade de acesso",
+        "possibilidade efetiva de usar o serviço conforme conexão, autenticação e permissões."
+      ]
+    ],
+    "facts": [
+      [
+        "Salvar um arquivo na nuvem não o torna público por definição.",
+        "A publicidade depende de permissões e escolhas de compartilhamento."
+      ],
+      [
+        "Um link de nuvem pode exigir autenticação de identidade autorizada.",
+        "A política do item pode impedir acesso por pessoas não convidadas."
+      ],
+      [
+        "Acesso remoto pode depender de conexão e políticas de disponibilidade.",
+        "Uma rede indisponível pode impedir uso imediato do serviço remoto."
+      ]
+    ],
+    "myth": [
+      "Todo arquivo armazenado na nuvem é visível a qualquer pessoa na Internet sem configurar permissões.",
+      "Armazenamento remoto e publicação pública são decisões diferentes."
+    ],
+    "case": "Uma equipe precisa consultar um manual atualizado em duas unidades e evitar diferentes anexos circulando por e-mail.",
+    "decision": [
+      "Guardar o manual em repositório institucional e fornecer acesso adequado aos grupos autorizados.",
+      "Um arquivo centralizado com permissões reduz confusão de versões e divulgação indevida."
+    ],
+    "wrongs": [
+      [
+        "Publicar o manual em conta particular sem aval institucional.",
+        "A conta pessoal dificulta auditoria e controle de propriedade do arquivo."
+      ],
+      [
+        "Compartilhar senha de uma conta única para todos acessarem.",
+        "Credenciais compartilhadas enfraquecem rastreabilidade e controle."
+      ],
+      [
+        "Enviar anexos diferentes sem indicar versão ou data.",
+        "Cópias divergentes dificultam determinar o texto vigente."
+      ]
+    ],
+    "nuance": "Nuvem não significa disponibilidade ininterrupta; também não dispensa backup, governança e política de dados.",
+    "procedure": "Conferir versão, dono institucional, permissões, acesso de perfil autorizado e plano de continuidade.",
+    "risk": "Compartilhamento excessivo ou ausência de controle de versões pode comprometer integridade de informações."
+  },
+  "INF-21-006": {
+    "terms": [
+      [
+        "Leitor",
+        "permissão destinada à visualização do item conforme as regras do serviço."
+      ],
+      [
+        "Comentador",
+        "permissão para inserir comentários sem edição integral de conteúdo, quando suportada."
+      ],
+      [
+        "Editor",
+        "permissão para alterar o conteúdo, sujeita a limites do serviço e do proprietário."
+      ]
+    ],
+    "facts": [
+      [
+        "Permissão de leitura não autoriza necessariamente alterar o arquivo original.",
+        "A capacidade de edição depende do papel concedido."
+      ],
+      [
+        "Links públicos podem ser acessíveis a pessoas além dos destinatários pretendidos.",
+        "Quem obtém o link pode conseguir abrir o item se a opção pública estiver ativa."
+      ],
+      [
+        "Permissões herdadas de pastas podem influenciar o acesso a arquivos internos.",
+        "O serviço pode aplicar regras do contêiner ao item compartilhado."
+      ]
+    ],
+    "myth": [
+      "Dar acesso de leitura a um usuário significa que ele poderá editar livremente o documento original.",
+      "Visualização e edição são privilégios diferentes."
+    ],
+    "case": "Uma planilha com nomes de alunos deve ser consultada por fiscais internos sem permitir alterações ou compartilhamento amplo.",
+    "decision": [
+      "Conceder acesso restrito e somente de leitura aos fiscais autorizados e revisar herança de pasta.",
+      "O privilégio deve corresponder à tarefa e evitar edição ou exposição indevida."
+    ],
+    "wrongs": [
+      [
+        "Usar qualquer pessoa com link com permissão de edição.",
+        "O link amplo aumenta exposição e alteração não autorizada."
+      ],
+      [
+        "Conceder papel de editor a todos porque o arquivo será usado apenas uma vez.",
+        "Duração curta não elimina risco de edições ou compartilhamento."
+      ],
+      [
+        "Confiar apenas no papel do arquivo sem verificar permissões herdadas da pasta.",
+        "Herança pode conceder acesso maior do que o pretendido."
+      ]
+    ],
+    "nuance": "A nomenclatura e os efeitos de papéis podem variar entre Drive, OneDrive e políticas de domínio; sempre observe herança.",
+    "procedure": "Verificar usuários e grupos, nível efetivo de acesso, herança e resultado com uma conta de teste autorizada.",
+    "risk": "Permissões excessivas expõem dados e permitem modificações difíceis de atribuir ou reverter."
+  },
+  "INF-22-001": {
+    "terms": [
+      [
+        "Google Drive",
+        "serviço de armazenamento e compartilhamento de arquivos em nuvem."
+      ],
+      [
+        "Google Docs",
+        "editor colaborativo de documentos de texto no ecossistema Google."
+      ],
+      [
+        "Google Sheets",
+        "editor de planilhas com células, fórmulas e colaboração."
+      ]
+    ],
+    "facts": [
+      [
+        "Google Slides é voltado à criação e edição de apresentações.",
+        "Sua função principal difere do editor de textos e das planilhas."
+      ],
+      [
+        "Docs e Sheets podem permitir coautoria de pessoas autorizadas.",
+        "A edição simultânea depende das permissões de acesso."
+      ],
+      [
+        "Um arquivo no Drive pode ser compartilhado sem conceder edição.",
+        "Papel de leitor não equivale a editor."
+      ]
+    ],
+    "myth": [
+      "O Google Drive é somente um editor de slides, incapaz de armazenar documentos ou planilhas.",
+      "Drive é repositório de arquivos; Slides é aplicativo de apresentações."
+    ],
+    "case": "Um setor quer centralizar atas, controle de materiais e apresentação de resultados sem misturar as funções das ferramentas.",
+    "decision": [
+      "Organizar os itens no Drive e usar Docs para atas, Sheets para controles e Slides para apresentações.",
+      "Cada aplicativo atende a uma finalidade específica, enquanto o Drive organiza e compartilha os arquivos."
+    ],
+    "wrongs": [
+      [
+        "Criar a planilha de estoque como apresentação e usar slides para cálculos.",
+        "Slides não é o editor apropriado para cálculos estruturados de planilha."
+      ],
+      [
+        "Editar atas exclusivamente em uma tabela de controle numérico sem razão funcional.",
+        "Sheets é adequado a tabelas e fórmulas; o texto narrativo é melhor atendido pelo Docs."
+      ],
+      [
+        "Publicar todos os documentos como acessíveis por link a qualquer pessoa.",
+        "O armazenamento central não justifica acesso irrestrito."
+      ]
+    ],
+    "nuance": "Recursos de arquivos Office, edição offline e compartilhamento podem variar por tipo de conta, configuração e aplicativo.",
+    "procedure": "Escolher ferramenta pelo produto final, salvar em pasta institucional e validar acesso adequado a cada colaborador.",
+    "risk": "Escolher ferramenta incompatível com a tarefa ou compartilhar amplamente pode gerar retrabalho e exposição de dados."
+  },
+  "INF-22-002": {
+    "terms": [
+      [
+        "OneDrive",
+        "serviço Microsoft de armazenamento e sincronização de arquivos."
+      ],
+      [
+        "Word na Web",
+        "editor de documentos de texto acessado por navegador, com recursos conforme conta e serviço."
+      ],
+      [
+        "Excel na Web",
+        "editor de planilhas pelo navegador, com funcionalidades que podem diferir da versão desktop."
+      ]
+    ],
+    "facts": [
+      [
+        "PowerPoint na Web permite trabalhar em apresentações por navegador.",
+        "A aplicação é voltada a slides e não ao armazenamento em si."
+      ],
+      [
+        "OneDrive pode disponibilizar arquivos para aplicativos Office na Web.",
+        "A identidade e a permissão condicionam o acesso aos arquivos."
+      ],
+      [
+        "Nem todo recurso da edição desktop existe com comportamento idêntico na Web.",
+        "Interfaces e recursos variam por versão, conta e organização."
+      ]
+    ],
+    "myth": [
+      "A versão Web do Excel é necessariamente idêntica à edição desktop em todos os recursos e comandos.",
+      "Aplicativos Web e desktop podem ter diferenças de funções e opções."
+    ],
+    "case": "Um escritório público precisa revisar um ofício no navegador e atualizar planilha de atendimento de modo colaborativo.",
+    "decision": [
+      "Manter os arquivos em repositório Microsoft institucional e abrir Word na Web e Excel na Web conforme cada tarefa.",
+      "A edição em navegador pode atender o trabalho com permissões e compatibilidade adequadas."
+    ],
+    "wrongs": [
+      [
+        "Instalar programa de origem desconhecida para abrir arquivo que já está acessível na Web.",
+        "Não é necessário adicionar software não aprovado quando o serviço autorizado atende a tarefa."
+      ],
+      [
+        "Transformar a planilha em imagem de slide para calcular fórmulas.",
+        "A imagem não preserva a lógica de cálculo do Excel."
+      ],
+      [
+        "Conceder edição pública ao arquivo para evitar autenticação.",
+        "A comodidade não justifica divulgar ou permitir edição irrestrita."
+      ]
+    ],
+    "nuance": "Diferenças entre versões devem ser consideradas para macros, suplementos, recursos avançados e políticas do serviço; não presumir paridade total.",
+    "procedure": "Verificar extensão, acesso institucional, recurso exigido e compatibilidade antes de escolher navegador ou aplicativo local.",
+    "risk": "Presumir identidade entre Web e desktop pode causar perda de recursos em etapas importantes do trabalho."
+  },
+  "INF-22-003": {
+    "terms": [
+      [
+        "Link restrito",
+        "endereço cujo acesso é limitado a contas autorizadas conforme configuração."
+      ],
+      [
+        "Link amplo",
+        "endereço que pode ser acessível a qualquer pessoa que o obtenha, conforme permissão."
+      ],
+      [
+        "Papel de editor",
+        "autorização para modificar conteúdo nos limites do serviço e da política."
+      ]
+    ],
+    "facts": [
+      [
+        "Leitura e edição são papéis diferentes no compartilhamento.",
+        "A tarefa determina o nível mínimo necessário."
+      ],
+      [
+        "O link restrito pode exigir autenticação para reconhecer a pessoa convidada.",
+        "O acesso é controlado pelo serviço e pela identidade autorizada."
+      ],
+      [
+        "A herança de permissões em pastas pode afetar o acesso efetivo.",
+        "Compartilhar um item exige conferir também suas regras herdadas."
+      ]
+    ],
+    "myth": [
+      "Enviar um link somente ao chefe torna o arquivo privado mesmo que o link esteja configurado como público.",
+      "A configuração do link, e não o destinatário do e-mail, determina quem pode abrir o item."
+    ],
+    "case": "Uma assistente precisa enviar relatório com dados de servidores a duas chefias para leitura, sem alterações nem exposição pública.",
+    "decision": [
+      "Criar compartilhamento restrito às duas chefias como leitor e confirmar o acesso efetivo.",
+      "Permissão mínima e identidade definida protegem o relatório sem impedir consulta."
+    ],
+    "wrongs": [
+      [
+        "Habilitar qualquer pessoa com link porque só as duas chefias receberão a mensagem.",
+        "O link pode circular e permitir acesso a outras pessoas."
+      ],
+      [
+        "Dar edição a todos para facilitar o download.",
+        "Permissão de edição é desnecessária para simples leitura."
+      ],
+      [
+        "Não conferir permissões herdadas de uma pasta aberta a grupo maior.",
+        "A herança pode manter acesso indesejado mesmo com convite restrito."
+      ]
+    ],
+    "nuance": "Opções e nomes de compartilhamento variam por plataforma e administração da organização.",
+    "procedure": "Inspecionar quem tem acesso, papel, herança, expiração quando disponível e acesso de teste por conta autorizada.",
+    "risk": "Um link configurado incorretamente pode ampliar a divulgação de dados além dos destinatários pretendidos."
+  },
+  "INF-22-004": {
+    "terms": [
+      [
+        "Coautoria",
+        "edição compartilhada de um documento por colaboradores autorizados."
+      ],
+      [
+        "Comentário",
+        "anotação para discussão que não equivale automaticamente a alteração do corpo do documento."
+      ],
+      [
+        "Histórico de versões",
+        "recurso que permite consultar estados anteriores quando retidos pelo serviço."
+      ]
+    ],
+    "facts": [
+      [
+        "Comentários ajudam a registrar dúvidas sem necessariamente modificar o texto principal.",
+        "Anotações podem ser respondidas e resolvidas conforme o editor."
+      ],
+      [
+        "Histórico de versões pode identificar alterações e facilitar recuperação.",
+        "O recurso depende de retenção e de permissões do serviço."
+      ],
+      [
+        "Coautoria não dispensa coordenação de conteúdo e responsabilidades.",
+        "Conflitos de edição e revisão conceitual continuam possíveis."
+      ]
+    ],
+    "myth": [
+      "Inserir comentário em documento equivale obrigatoriamente a substituir seu conteúdo e eliminar o histórico.",
+      "Comentário, edição e histórico são funções distintas."
+    ],
+    "case": "Três servidores elaboram um relatório; uma chefia quer sugerir correções sem sobrescrever o texto principal.",
+    "decision": [
+      "Conceder acesso de comentário à chefia, registrar sugestões e usar histórico de versões quando precisar conferir mudanças.",
+      "A equipe separa discussão de edição e mantém rastreabilidade do processo."
+    ],
+    "wrongs": [
+      [
+        "Solicitar que todos baixem uma cópia e a substituam sem coordenação.",
+        "Cópias isoladas criam divergências e dificultam consolidar mudanças."
+      ],
+      [
+        "Conceder ao revisor acesso público de edição para registrar sugestões.",
+        "O papel permite alterações além do necessário e amplia riscos."
+      ],
+      [
+        "Apagar versões anteriores após cada revisão para poupar atenção.",
+        "Isso prejudica auditoria e dificulta recuperação de mudanças."
+      ]
+    ],
+    "nuance": "Disponibilidade de histórico e comentários depende da ferramenta, da versão e das políticas de retenção.",
+    "procedure": "Definir responsáveis por texto e revisão, aplicar papel adequado e conferir as alterações antes de fechar a versão final.",
+    "risk": "Sem controle de autoria e revisão, a coautoria pode produzir versão final inconsistente."
+  },
+  "INF-22-005": {
+    "terms": [
+      [
+        "Agenda compartilhada",
+        "calendário cuja visualização e edição podem ser concedidas a participantes."
+      ],
+      [
+        "Convite de reunião",
+        "solicitação de participação que contém horário, participantes e informações necessárias."
+      ],
+      [
+        "Permissão de agenda",
+        "regra que determina quem pode ver detalhes ou alterar compromissos."
+      ]
+    ],
+    "facts": [
+      [
+        "Compartilhar disponibilidade não exige revelar todos os detalhes de compromissos.",
+        "Algumas plataformas oferecem nível apenas livre/ocupado."
+      ],
+      [
+        "Convites devem indicar horário e fuso quando equipes estão em localidades diferentes.",
+        "O fuso influencia o instante efetivo do encontro."
+      ],
+      [
+        "O acesso à agenda pode ser separado do convite de uma reunião específica.",
+        "Participar de reunião não significa editar todo o calendário."
+      ]
+    ],
+    "myth": [
+      "Convidar um servidor para uma reunião concede automaticamente a ele administração sobre todos os compromissos da agenda.",
+      "Convite individual não equivale a permissão de gerenciamento do calendário."
+    ],
+    "case": "Três unidades precisam agendar reunião para discutir atendimento, mas devem preservar os detalhes de compromissos internos.",
+    "decision": [
+      "Consultar disponibilidade autorizada, enviar convite com fuso e pauta e limitar detalhes da agenda ao necessário.",
+      "A reunião pode ser organizada sem exposição de compromissos não relacionados."
+    ],
+    "wrongs": [
+      [
+        "Compartilhar agenda inteira com permissão de edição para todos os convidados.",
+        "A tarefa de participar não exige modificar a agenda da unidade."
+      ],
+      [
+        "Enviar apenas a expressão amanhã às dez sem informar fuso ou data.",
+        "Equipe em cidades diferentes pode interpretar horários distintos."
+      ],
+      [
+        "Anexar ao convite lista completa de atendimentos individuais sigilosos.",
+        "A pauta não precisa expor dados pessoais desnecessários."
+      ]
+    ],
+    "nuance": "A visibilidade livre/ocupado e as opções de convite variam por Microsoft 365, Google Workspace e política do órgão.",
+    "procedure": "Conferir data, fuso, acesso aos detalhes, convocados, pauta e necessidade real de anexos.",
+    "risk": "Convites ambíguos e excesso de informação prejudicam organização e confidencialidade."
+  },
+  "INF-22-006": {
+    "terms": [
+      [
+        "Sincronização",
+        "propagação de alterações entre cópias gerenciadas por serviço."
+      ],
+      [
+        "Edição offline",
+        "alteração local possível sem conexão, conforme suporte e configuração."
+      ],
+      [
+        "Conflito de versões",
+        "situação em que alterações distintas precisam ser conciliadas."
+      ]
+    ],
+    "facts": [
+      [
+        "Edição offline pode depender de configuração prévia e suporte do aplicativo.",
+        "Nem todos os arquivos e contas funcionam igualmente sem conexão."
+      ],
+      [
+        "Alterações concorrentes podem exigir revisão quando a sincronização retornar.",
+        "Conflitos podem não ser resolvidos automaticamente do modo esperado."
+      ],
+      [
+        "Histórico pode ajudar a inspecionar alterações, mas não substitui cópia de segurança.",
+        "Retenção de versões é limitada por regras do serviço."
+      ]
+    ],
+    "myth": [
+      "Trabalhar offline com qualquer arquivo garante fusão perfeita de alterações quando dois usuários editam a mesma passagem.",
+      "Conflitos e versões divergentes podem precisar de intervenção."
+    ],
+    "case": "Duas pessoas modificaram offline a mesma planilha de escala e o sistema sinalizou versões divergentes depois da conexão.",
+    "decision": [
+      "Preservar ambas as versões, comparar alterações e consolidar os dados com o responsável.",
+      "A conciliação evita descartar mudanças sem análise."
+    ],
+    "wrongs": [
+      [
+        "Apagar imediatamente a versão mais antiga sem revisar diferenças.",
+        "Uma versão aparentemente antiga pode conter informações ainda não incorporadas."
+      ],
+      [
+        "Sobrescrever automaticamente a planilha de colega para eliminar alerta.",
+        "O conflito pode esconder alteração útil e irreversível."
+      ],
+      [
+        "Desativar registro de alterações e assumir que tudo já foi salvo na nuvem.",
+        "Sem confirmação de sincronização, o estado remoto pode estar incompleto."
+      ]
+    ],
+    "nuance": "O resultado depende do formato do arquivo, aplicativo, conectividade e mecanismo de coautoria; descreva as condições.",
+    "procedure": "Verificar estado de sincronização, conservar cópias conflitantes e conciliar diferenças com validação de responsáveis.",
+    "risk": "Ignorar conflitos offline pode produzir perda silenciosa de informações administrativas."
+  },
+  "INF-23-001": {
+    "terms": [
+      [
+        "PDF",
+        "formato para apresentar documentos mantendo características de aparência e paginação."
+      ],
+      [
+        "Exportar para PDF",
+        "gerar documento PDF a partir de arquivo editável de origem."
+      ],
+      [
+        "Imprimir para PDF",
+        "criar saída PDF por recurso de impressão virtual, quando disponível."
+      ]
+    ],
+    "facts": [
+      [
+        "Um PDF pode preservar a aparência da página em diferentes dispositivos.",
+        "A finalidade do formato inclui apresentação consistente."
+      ],
+      [
+        "Exportar PDF não significa eliminar automaticamente o arquivo original editável.",
+        "Os dois documentos podem coexistir como versões diferentes."
+      ],
+      [
+        "Alguns PDFs possuem texto selecionável e outros contêm somente imagem.",
+        "A forma de criação influencia o conteúdo interno do arquivo."
+      ]
+    ],
+    "myth": [
+      "Gerar um PDF a partir de texto garante que o documento original nunca mais poderá ser editado.",
+      "PDF não torna necessariamente o conteúdo imutável e não elimina o arquivo-fonte."
+    ],
+    "case": "O setor deve enviar um edital com paginação consistente e conservar a versão de texto para correções futuras.",
+    "decision": [
+      "Guardar o arquivo-fonte sob controle de versão e exportar cópia em PDF para distribuição.",
+      "O PDF facilita leitura estável sem sacrificar a edição autorizada no documento de origem."
+    ],
+    "wrongs": [
+      [
+        "Apagar o arquivo-fonte depois de exportar para PDF.",
+        "Isso dificulta correções futuras e reaproveitamento do texto."
+      ],
+      [
+        "Renomear .docx para .pdf sem converter o conteúdo.",
+        "Trocar extensão não transforma o formato interno."
+      ],
+      [
+        "Publicar imagem de baixa qualidade como único documento sem verificar leitura.",
+        "Pode prejudicar acesso, pesquisa textual e acessibilidade."
+      ]
+    ],
+    "nuance": "PDF não é sinônimo de assinatura ou criptografia; exportação, bloqueio e autenticidade são atributos distintos.",
+    "procedure": "Conferir paginação, fontes, leitura, título, integridade do arquivo-fonte e requisitos de acessibilidade.",
+    "risk": "Conversão inadequada pode comprometer leitura, pesquisa e manutenção do conteúdo institucional."
+  },
+  "INF-23-002": {
+    "terms": [
+      [
+        "Digitalização",
+        "captura de documento físico como representação digital, frequentemente imagem."
+      ],
+      [
+        "OCR",
+        "reconhecimento óptico de caracteres para obter texto a partir de imagem."
+      ],
+      [
+        "Resolução de captura",
+        "nível de detalhe espacial que influencia legibilidade do material digitalizado."
+      ]
+    ],
+    "facts": [
+      [
+        "Imagem de documento digitalizado pode não ter texto pesquisável.",
+        "A imagem representa pixels, não necessariamente caracteres estruturados."
+      ],
+      [
+        "OCR pode cometer erros e exige conferência quando a fidelidade é importante.",
+        "Qualidade da imagem e tipografia afetam reconhecimento."
+      ],
+      [
+        "Aumentar resolução indiscriminadamente eleva tamanho sem garantia de melhor reconhecimento.",
+        "Há trade-offs entre detalhe, nitidez, armazenamento e processamento."
+      ]
+    ],
+    "myth": [
+      "Escanear um formulário em PDF garante que todos os campos já serão texto editável e perfeitamente reconhecido.",
+      "A digitalização pode conter apenas imagem; OCR é etapa específica e sujeita a erros."
+    ],
+    "case": "Uma repartição precisa pesquisar pelo número do processo em arquivos digitalizados que hoje são imagens sem texto selecionável.",
+    "decision": [
+      "Aplicar OCR em cópia de trabalho e verificar campos relevantes com o documento original.",
+      "O reconhecimento torna texto pesquisável, mas é necessário revisar possíveis erros de leitura."
+    ],
+    "wrongs": [
+      [
+        "Tratar qualquer PDF como pesquisável sem conferir a seleção de texto.",
+        "PDF de imagem pode não ter caracteres indexáveis."
+      ],
+      [
+        "Descartar os originais e confiar em OCR não revisado de dados críticos.",
+        "Erro de reconhecimento pode alterar números, nomes e datas."
+      ],
+      [
+        "Reduzir drasticamente a qualidade da imagem antes do reconhecimento.",
+        "Baixa nitidez pode prejudicar extração de caracteres."
+      ]
+    ],
+    "nuance": "A técnica e o idioma configurado no OCR variam por software; reconhecimento textual não substitui assinatura nem certificação de autenticidade.",
+    "procedure": "Verificar legibilidade, idioma, páginas, texto extraído e fidelidade de amostras críticas.",
+    "risk": "OCR não conferido pode introduzir erros silenciosos em informações de processo."
+  },
+  "INF-23-003": {
+    "terms": [
+      [
+        "Assinatura simples",
+        "assinatura eletrônica com identificação básica do signatário conforme hipóteses legais."
+      ],
+      [
+        "Assinatura avançada",
+        "assinatura que atende requisitos adicionais de vínculo com signatário e detecção de alterações, nos termos legais."
+      ],
+      [
+        "Assinatura qualificada",
+        "assinatura eletrônica que utiliza certificado digital ICP-Brasil, conforme a Lei 14.063/2020."
+      ]
+    ],
+    "facts": [
+      [
+        "A Lei 14.063/2020 diferencia assinaturas simples, avançada e qualificada.",
+        "A categoria aplicável depende de requisitos e ato jurídico."
+      ],
+      [
+        "A assinatura qualificada utiliza certificado no âmbito da ICP-Brasil.",
+        "É uma distinção legal específica, não apenas visual."
+      ],
+      [
+        "A validade de assinatura deve ser verificada pelo método e contexto aplicável.",
+        "Imagem de rubrica no PDF não comprova por si só autoria e integridade."
+      ]
+    ],
+    "myth": [
+      "Inserir fotografia de assinatura manuscrita em PDF transforma automaticamente o documento em assinatura eletrônica qualificada.",
+      "Imagem de rubrica não implica certificado ICP-Brasil nem verificação criptográfica."
+    ],
+    "case": "O protocolo recebe PDF assinado e precisa verificar o tipo de assinatura exigido antes de incorporar o documento ao processo.",
+    "decision": [
+      "Conferir requisito do ato, autoria, integridade e validação do mecanismo de assinatura adequado.",
+      "Verificação considera o tipo exigido e evidências técnicas, não só aparência da rubrica."
+    ],
+    "wrongs": [
+      [
+        "Aceitar captura de tela de rubrica como prova automática de assinatura qualificada.",
+        "A imagem não demonstra uso de certificado ICP-Brasil."
+      ],
+      [
+        "Classificar toda assinatura feita via gov.br como qualificada sem analisar o mecanismo.",
+        "Assinatura GOV.BR pode ser avançada; qualificada exige ICP-Brasil."
+      ],
+      [
+        "Retirar a assinatura digital da cópia para reduzir tamanho antes de validar.",
+        "A alteração pode comprometer verificação de integridade e evidências."
+      ]
+    ],
+    "nuance": "Regras da Lei 14.063/2020 e do ente público determinam o nível aplicável; assinatura eletrônica não se confunde sempre com assinatura digital qualificada.",
+    "procedure": "Consultar exigência normativa, verificar assinatura por serviço apropriado e conservar documento e resultado da validação.",
+    "risk": "Classificação incorreta de assinatura pode gerar rejeição formal ou dúvida sobre autenticidade documental."
+  },
+  "INF-23-004": {
+    "terms": [
+      [
+        "Metadados",
+        "informações estruturadas sobre características e contexto de um documento."
+      ],
+      [
+        "Nome de arquivo",
+        "identificador escolhido para localizar e distinguir arquivos no sistema."
+      ],
+      [
+        "Classificação documental",
+        "organização de documentos por função, assunto e regras institucionais."
+      ]
+    ],
+    "facts": [
+      [
+        "Metadados podem incluir autor, data e outros atributos de arquivo.",
+        "As propriedades dependem do formato e aplicativo."
+      ],
+      [
+        "Renomear um arquivo não altera necessariamente seu conteúdo interno.",
+        "Identificação externa e texto do documento são elementos distintos."
+      ],
+      [
+        "Classificação documental facilita localização e aplicação de políticas de retenção.",
+        "Organização consistente atende finalidade administrativa."
+      ]
+    ],
+    "myth": [
+      "O nome do arquivo contém obrigatoriamente todos os metadados e substitui qualquer registro de classificação.",
+      "Propriedades internas e organização documental não se resumem ao nome visível."
+    ],
+    "case": "Uma instituição acumula versões de pareceres com nomes aleatórios e precisa localizar o documento final de cada processo.",
+    "decision": [
+      "Adotar padrão de identificação, conferir propriedades e associar documentos à classificação institucional.",
+      "O conjunto permite localizar registros com contexto, autoria e versão."
+    ],
+    "wrongs": [
+      [
+        "Nomear todos os documentos como final.pdf e guardar na mesma pasta.",
+        "Nomes repetidos geram conflito e não identificam o processo."
+      ],
+      [
+        "Remover qualquer metadado de autoria sem conferir exigências de arquivo.",
+        "A remoção pode prejudicar rastreabilidade e obrigação de registro."
+      ],
+      [
+        "Misturar documentos de processos distintos sem identificador confiável.",
+        "A classificação perde associação com os procedimentos correspondentes."
+      ]
+    ],
+    "nuance": "Metadados podem conter informações pessoais; sua exposição externa deve ser avaliada antes de compartilhar o arquivo.",
+    "procedure": "Revisar nome, tipo, data, origem, classificação e regras de retenção aprovadas pela instituição.",
+    "risk": "Documentos sem contexto ou identificação consistente são difíceis de localizar, preservar e auditar."
+  },
+  "INF-23-005": {
+    "terms": [
+      [
+        "Texto alternativo",
+        "descrição textual de imagem relevante para usuários de tecnologias assistivas."
+      ],
+      [
+        "Estrutura de títulos",
+        "hierarquia semântica de cabeçalhos que auxilia navegação no documento."
+      ],
+      [
+        "Ordem de leitura",
+        "sequência em que o conteúdo deve ser apresentado, inclusive por leitor de tela."
+      ]
+    ],
+    "facts": [
+      [
+        "Um PDF baseado apenas em imagem pode dificultar acesso por leitor de tela.",
+        "OCR e estrutura acessível podem ser necessários."
+      ],
+      [
+        "Título visualmente grande não substitui automaticamente marcação de cabeçalho.",
+        "Semântica precisa ser definida no arquivo, não apenas aparentada."
+      ],
+      [
+        "Texto alternativo significativo descreve a função de imagem informativa.",
+        "A descrição permite compreender conteúdo não visual."
+      ]
+    ],
+    "myth": [
+      "Um documento é plenamente acessível apenas porque usa letras grandes e cores chamativas.",
+      "Acessibilidade também exige estrutura, leitura lógica e alternativas a conteúdo visual."
+    ],
+    "case": "Uma secretaria publica manual em PDF com fluxograma importante, mas usuários de leitor de tela não conseguem compreender o gráfico.",
+    "decision": [
+      "Criar estrutura de títulos, ordem de leitura e descrição textual do fluxograma no arquivo-fonte e validar o PDF.",
+      "A estrutura semântica e o equivalente textual favorecem navegação por tecnologias assistivas."
+    ],
+    "wrongs": [
+      [
+        "Adicionar apenas sombra e cor mais forte ao fluxograma.",
+        "Melhoria visual não transmite o conteúdo a quem não vê o gráfico."
+      ],
+      [
+        "Converter todas as páginas em uma única imagem sem descrição.",
+        "Isso elimina estrutura textual e prejudica navegação."
+      ],
+      [
+        "Repetir título visual sem marcação estrutural e considerar a tarefa concluída.",
+        "Leitores de tela dependem da semântica disponível no documento."
+      ]
+    ],
+    "nuance": "Em documentos complexos, tabelas, formulários e gráficos podem exigir verificações adicionais; não presumir acessibilidade automática na exportação.",
+    "procedure": "Conferir hierarquia de títulos, descrição de imagens, idioma, ordem de leitura e teste com ferramenta de acessibilidade.",
+    "risk": "Falhas de acessibilidade impedem que parte do público compreenda informações e utilize o serviço."
+  },
+  "INF-23-006": {
+    "terms": [
+      [
+        "Senha de abertura",
+        "restrição para abrir documento quando configurada e suportada pelo formato."
+      ],
+      [
+        "Permissão de edição",
+        "regra ou mecanismo que controla alterações no documento ou serviço."
+      ],
+      [
+        "Compartilhamento restrito",
+        "concessão de acesso apenas a pessoas autorizadas."
+      ]
+    ],
+    "facts": [
+      [
+        "Proteger um arquivo por senha não define automaticamente quem pode receber sua cópia.",
+        "Controle de distribuição e criptografia são decisões diferentes."
+      ],
+      [
+        "Permissão em serviço de nuvem pode ser retirada sem eliminar cópias já baixadas.",
+        "Revogação do link não apaga necessariamente cópias locais."
+      ],
+      [
+        "Antes de enviar PDF com dados pessoais é necessário conferir destinatários e metadados.",
+        "O arquivo pode carregar dados visíveis e propriedades."
+      ]
+    ],
+    "myth": [
+      "Revogar acesso a um link elimina automaticamente todas as cópias do arquivo que já foram baixadas.",
+      "As cópias externas podem continuar existentes fora do serviço."
+    ],
+    "case": "Um setor deve enviar documento eletrônico com informações pessoais apenas à equipe do processo.",
+    "decision": [
+      "Conferir dados e metadados, restringir destinatários e permissões, e usar proteção institucional adequada.",
+      "A segurança exige controle de conteúdo, envio e acesso conforme a finalidade."
+    ],
+    "wrongs": [
+      [
+        "Compartilhar como qualquer pessoa com link porque o arquivo exige login do remetente.",
+        "O link amplo pode dar acesso a terceiros sem autorização."
+      ],
+      [
+        "Enviar senha e PDF com dados sensíveis em mensagem de destinatários não revisada.",
+        "A proteção do arquivo não corrige endereçamento incorreto."
+      ],
+      [
+        "Remover o acesso no Drive e assumir que cópias já baixadas desapareceram.",
+        "Revogação de link não alcança necessariamente arquivos exportados."
+      ]
+    ],
+    "nuance": "As proteções do PDF e do serviço de compartilhamento variam por software e configuração; acesso visual não equivale a sigilo institucional.",
+    "procedure": "Revisar dados, destinatários, versão, permissões, metadados e canal de entrega antes do envio.",
+    "risk": "Uma configuração inadequada pode expor documentos ou criar falsa sensação de controle sobre cópias distribuídas."
+  },
+  "INF-24-001": {
+    "terms": [
+      [
+        "Dado pessoal",
+        "informação relacionada a pessoa natural identificada ou identificável."
+      ],
+      [
+        "Dado pessoal sensível",
+        "categoria legal que inclui, nas condições da LGPD, saúde, biometria vinculada e convicção religiosa."
+      ],
+      [
+        "Anonimização",
+        "processo que busca impedir identificação do titular com meios razoáveis disponíveis ao tempo do tratamento."
+      ]
+    ],
+    "facts": [
+      [
+        "Nome completo associado a matrícula pode ser dado pessoal.",
+        "A informação pode identificar diretamente o titular."
+      ],
+      [
+        "Dados de saúde de pessoa natural enquadram-se entre os dados pessoais sensíveis na LGPD.",
+        "A lei atribui proteção específica a essa categoria."
+      ],
+      [
+        "Pseudonimização não equivale necessariamente a anonimização irreversível.",
+        "A existência de chave ou informação adicional pode permitir reidentificação."
+      ]
+    ],
+    "myth": [
+      "Dados de saúde identificáveis são sempre apenas dados comuns, sem classificação sensível na LGPD.",
+      "A LGPD inclui dados referentes à saúde entre os pessoais sensíveis."
+    ],
+    "case": "Uma planilha de atendimento inclui nome, telefone, justificativa médica e matrícula; o setor precisa separá-la de estatísticas públicas.",
+    "decision": [
+      "Restringir acesso aos dados identificáveis e produzir relatório agregado compatível com a finalidade e com avaliação de identificação.",
+      "A presença de dados de saúde exige especial cuidado e agregação não é anonimização automática."
+    ],
+    "wrongs": [
+      [
+        "Publicar a planilha completa porque ela foi criada em órgão público.",
+        "Origem pública não elimina proteção de dados pessoais."
+      ],
+      [
+        "Retirar apenas a coluna nome e considerar todos os registros seguramente anônimos.",
+        "Outros atributos combinados podem permitir reidentificação."
+      ],
+      [
+        "Copiar justificativas médicas para apresentação geral sem controle de acesso.",
+        "Dados sensíveis não são necessários para relatórios agregados de atendimento."
+      ]
+    ],
+    "nuance": "A categoria legal de dado sensível tem enumeração própria; um dado pessoal merece cuidado mesmo quando não sensível.",
+    "procedure": "Identificar finalidade e titulares, classificar campos, limitar acessos e testar risco de reidentificação antes de publicar.",
+    "risk": "Exposição de informações identificáveis pode violar direitos de titulares e deveres institucionais."
+  },
+  "INF-24-002": {
+    "terms": [
+      [
+        "Finalidade",
+        "princípio de tratar dados para propósitos legítimos, específicos, explícitos e informados."
+      ],
+      [
+        "Adequação",
+        "compatibilidade do tratamento com as finalidades informadas e seu contexto."
+      ],
+      [
+        "Necessidade",
+        "limitação do tratamento ao mínimo pertinente, proporcional e não excessivo."
+      ]
+    ],
+    "facts": [
+      [
+        "A LGPD exige observar finalidade, adequação e necessidade no tratamento.",
+        "São princípios previstos no artigo 6º da lei."
+      ],
+      [
+        "Órgão público deve justificar tratamento conforme finalidade pública e competências legais.",
+        "As regras de tratamento pelo poder público não tornam todo uso irrestrito."
+      ],
+      [
+        "A coleta de dados em excesso pode contrariar o princípio da necessidade.",
+        "Somente dados pertinentes à finalidade devem ser tratados."
+      ]
+    ],
+    "myth": [
+      "Se um formulário é digital, o órgão pode exigir qualquer dado pessoal mesmo sem relação com a finalidade do serviço.",
+      "A informatização não afasta finalidade e necessidade previstas na LGPD."
+    ],
+    "case": "Para emitir comprovante simples, um formulário eletrônico pede religião, doença e dados bancários sem justificativa.",
+    "decision": [
+      "Rever o formulário e manter apenas os campos pertinentes à finalidade e às exigências legais.",
+      "O princípio da necessidade evita coletar atributos excessivos ou incompatíveis."
+    ],
+    "wrongs": [
+      [
+        "Manter todos os campos obrigatórios para facilitar cadastros futuros hipotéticos.",
+        "Finalidade vaga futura não justifica coleta indiscriminada."
+      ],
+      [
+        "Exigir consentimento para todo procedimento e ignorar dever legal do órgão.",
+        "Consentimento não é a única hipótese legal de tratamento pelo poder público."
+      ],
+      [
+        "Publicar todos os cadastros para demonstrar transparência irrestrita.",
+        "Transparência exige informação e controle, não exposição automática de dados pessoais."
+      ]
+    ],
+    "nuance": "Além dos princípios, há bases legais e regras próprias do poder público; não reduzir o sistema da LGPD à obtenção de consentimento.",
+    "procedure": "Mapear finalidade pública, base legal aplicável, campos necessários e comunicação clara ao titular.",
+    "risk": "Coleta excessiva amplia riscos, aumenta responsabilidade de guarda e dificulta conformidade."
+  },
+  "INF-24-003": {
+    "terms": [
+      [
+        "Minimização",
+        "redução dos dados tratados ao necessário para finalidade justificada."
+      ],
+      [
+        "Acesso por necessidade",
+        "permissão concedida conforme atribuições do servidor."
+      ],
+      [
+        "Compartilhamento controlado",
+        "transmissão de dados com finalidade, destinatário e salvaguardas definidos."
+      ]
+    ],
+    "facts": [
+      [
+        "Uma planilha de estatísticas pode usar totais sem expor identificadores de cidadãos.",
+        "A finalidade agregada pode dispensar dados individualizados."
+      ],
+      [
+        "Perfis de acesso restritos ajudam a prevenir divulgação indevida.",
+        "Cada servidor recebe as informações necessárias à função."
+      ],
+      [
+        "O compartilhamento institucional não dispensa análise de base legal e finalidade.",
+        "A comunicação de dados deve obedecer regras aplicáveis ao caso."
+      ]
+    ],
+    "myth": [
+      "Compartilhar arquivo com todo o órgão é sempre permitido porque os destinatários são servidores públicos.",
+      "Vínculo funcional não concede automaticamente necessidade de acesso a todos os dados."
+    ],
+    "case": "Uma unidade precisa informar a quantidade mensal de atendimentos a outro setor sem enviar nomes nem CPFs.",
+    "decision": [
+      "Transmitir dados consolidados e apenas detalhes individualizados quando necessários e autorizados.",
+      "O recorte cumpre a finalidade estatística e reduz exposição pessoal."
+    ],
+    "wrongs": [
+      [
+        "Enviar base inteira com CPF, endereço e histórico porque é mais fácil exportar.",
+        "Os dados excedem a finalidade de contar atendimentos."
+      ],
+      [
+        "Colocar a planilha em link público e presumir que ninguém a descobrirá.",
+        "Qualquer pessoa com acesso ao link pode obter dados conforme sua configuração."
+      ],
+      [
+        "Conceder edição permanente a todos os setores apenas para leitura ocasional.",
+        "Edição ampla não corresponde à finalidade e aumenta risco de alterações."
+      ]
+    ],
+    "nuance": "Anonimização não é sinônimo de apagar só o nome; relatórios pequenos podem manter possibilidade de identificação indireta.",
+    "procedure": "Definir campos mínimos, avaliar identificação indireta, registrar destinatários e revisar permissões e retenção.",
+    "risk": "Transmissão excessiva pode expor pessoas sem benefício para a finalidade administrativa."
+  },
+  "INF-24-004": {
+    "terms": [
+      [
+        "Transparência",
+        "dever de informar de modo claro aspectos relevantes do tratamento, nos limites legais."
+      ],
+      [
+        "Sigilo protegido",
+        "restrição de divulgação fundada em norma ou proteção legítima de informações."
+      ],
+      [
+        "Registro de operação",
+        "evidência de acesso, compartilhamento ou outra atividade de tratamento quando aplicável."
+      ]
+    ],
+    "facts": [
+      [
+        "Transparência administrativa não significa publicar indiscriminadamente dados pessoais.",
+        "Publicidade e proteção de direitos precisam ser conciliadas."
+      ],
+      [
+        "Registros de acesso podem apoiar rastreabilidade de atividades em sistemas.",
+        "Logs permitem compreender quem realizou determinadas operações, conforme política."
+      ],
+      [
+        "Pedidos de acesso a informação podem demandar tratamento de dados pessoais protegidos.",
+        "Resposta deve respeitar LAI, LGPD e outras regras pertinentes."
+      ]
+    ],
+    "myth": [
+      "Atender ao princípio da transparência exige publicar na Internet todo cadastro pessoal mantido pelo órgão.",
+      "Transparência não autoriza divulgação ilimitada de informação identificável."
+    ],
+    "case": "Uma pessoa solicita dados gerais de atendimento, enquanto a base do setor contém dados pessoais protegidos.",
+    "decision": [
+      "Disponibilizar informação pública pertinente sem expor identificadores desnecessários e registrar o tratamento.",
+      "O órgão concilia transparência e proteção com resposta proporcional à solicitação."
+    ],
+    "wrongs": [
+      [
+        "Enviar a base completa sem avaliar proteção de dados para responder mais rápido.",
+        "O atendimento ao pedido deve respeitar restrições legais aplicáveis."
+      ],
+      [
+        "Negar qualquer informação de funcionamento apenas porque o setor usa dados pessoais.",
+        "Informações agregadas podem ser acessíveis sem revelar titulares."
+      ],
+      [
+        "Apagar os registros de acesso após gerar o relatório para reduzir documentos.",
+        "Pode comprometer rastreabilidade e obrigações institucionais de guarda."
+      ]
+    ],
+    "nuance": "A classificação de sigilo, prazos de retenção e hipóteses de publicidade dependem da legislação aplicável e do caso concreto.",
+    "procedure": "Segregar dados pessoais, avaliar finalidade do pedido, registrar operação e aplicar procedimento oficial de transparência.",
+    "risk": "Divulgação indevida ou bloqueio injustificado de informação pode ferir deveres distintos da Administração."
+  },
+  "INF-24-005": {
+    "terms": [
+      [
+        "Conta gov.br",
+        "identidade digital usada para autenticar acesso a serviços públicos compatíveis."
+      ],
+      [
+        "Níveis bronze, prata e ouro",
+        "graus de confiabilidade de identificação que condicionam alguns acessos."
+      ],
+      [
+        "Autenticação em duas etapas",
+        "controle adicional à credencial principal para reduzir risco de acesso indevido."
+      ]
+    ],
+    "facts": [
+      [
+        "A conta gov.br possui níveis bronze, prata e ouro.",
+        "Os níveis refletem diferentes formas de validação de identidade."
+      ],
+      [
+        "Alguns serviços públicos digitais exigem nível mínimo de conta.",
+        "A política de acesso considera segurança e natureza do serviço."
+      ],
+      [
+        "O código de autenticação recebido é pessoal e não deve ser divulgado a terceiros.",
+        "Compartilhá-lo pode permitir invasão mesmo quando a senha é conhecida."
+      ]
+    ],
+    "myth": [
+      "O nível bronze, prata ou ouro corresponde apenas à cor do aplicativo, sem relação com a confiabilidade da identidade.",
+      "Os níveis são categorias de confiabilidade de cadastro e acesso a serviços."
+    ],
+    "case": "Um cidadão não consegue usar serviço que exige identidade de nível superior ao de sua conta e pede ajuda ao atendente.",
+    "decision": [
+      "Orientar a pessoa a consultar os meios oficiais de elevação do nível e manter controle exclusivo da própria conta.",
+      "O requisito depende de validação da identidade, não de senha informada a servidor."
+    ],
+    "wrongs": [
+      [
+        "Pedir senha e código de duas etapas do cidadão para realizar elevação por ele.",
+        "Credenciais e códigos são pessoais e não devem ser solicitados pelo atendente."
+      ],
+      [
+        "Informar que bronze oferece automaticamente acesso a qualquer serviço.",
+        "Algumas plataformas condicionam serviço a nível superior."
+      ],
+      [
+        "Criar uma conta institucional compartilhada para contornar exigência de identificação pessoal.",
+        "Isso elimina autoria e não cumpre validação do titular."
+      ]
+    ],
+    "nuance": "Meios de elevação de nível e requisitos de cada serviço podem mudar; consultar sempre canal oficial vigente.",
+    "procedure": "Orientar para portal/app oficiais, conferir exigência do serviço e nunca pedir ou registrar credenciais pessoais.",
+    "risk": "Manuseio indevido de identidade digital pode expor dados e comprometer a segurança do cidadão."
+  },
+  "INF-24-006": {
+    "terms": [
+      [
+        "Cco",
+        "campo que oculta endereços de cópia aos demais destinatários de e-mail."
+      ],
+      [
+        "Proteção de planilha",
+        "conjunto de permissões e controles de acesso para conteúdo tabular."
+      ],
+      [
+        "Revisão de arquivo",
+        "conferência de campos visíveis, ocultos, comentários e metadados antes do envio."
+      ]
+    ],
+    "facts": [
+      [
+        "Cco oculta a lista de destinatários em cópia, mas não o conteúdo da mensagem.",
+        "Campos de endereço e corpo do e-mail são elementos diferentes."
+      ],
+      [
+        "Uma planilha pode conter dados ocultos que ainda permanecem no arquivo.",
+        "Ocultar uma coluna não é remover informação do documento."
+      ],
+      [
+        "A revisão de anexos reduz risco de enviar dados extras por engano.",
+        "Abas, comentários e propriedades podem carregar informações adicionais."
+      ]
+    ],
+    "myth": [
+      "Esconder a coluna CPF na planilha é suficiente para remover esses dados do arquivo exportado.",
+      "Colunas ocultas podem continuar presentes e recuperáveis conforme o formato."
+    ],
+    "case": "Uma servidora precisa compartilhar relatório mensal de pagamentos por e-mail com responsáveis de áreas distintas.",
+    "decision": [
+      "Criar versão com apenas campos necessários, revisar abas e destinatários e aplicar compartilhamento restrito.",
+      "A seleção de dados e permissões protege mais do que apenas ocultar colunas."
+    ],
+    "wrongs": [
+      [
+        "Ocultar a coluna de identificação e compartilhar o arquivo integral com acesso de edição.",
+        "Ocultar não exclui dados nem justifica edição ampla."
+      ],
+      [
+        "Enviar todos os endereços em Cc quando o grupo inclui pessoas externas.",
+        "Cc pode revelar e-mails a terceiros sem necessidade."
+      ],
+      [
+        "Reaproveitar anexo antigo sem revisar abas ocultas e comentários.",
+        "O arquivo pode trazer informações de outros períodos ou processos."
+      ]
+    ],
+    "nuance": "Cco não substitui avaliação do conteúdo e a proteção de planilha não é necessariamente criptografia do arquivo.",
+    "procedure": "Gerar cópia mínima, conferir campos ocultos e metadados, destinatários e acesso do link antes de enviar.",
+    "risk": "Relatórios com dados extras podem provocar divulgação não pretendida ou decisões baseadas em versões incorretas."
+  },
+  "INF-25-001": {
+    "terms": [
+      [
+        "Alt+Tab",
+        "atalho de alternância entre janelas abertas em sistemas Windows."
+      ],
+      [
+        "Win+E",
+        "atalho de abertura do Explorador de Arquivos em Windows."
+      ],
+      [
+        "Win+D",
+        "atalho que mostra a área de trabalho ou restaura janelas no Windows."
+      ]
+    ],
+    "facts": [
+      [
+        "Atalhos de teclado podem reduzir troca entre mouse e teclado em tarefas repetitivas.",
+        "A escolha do atalho deve atender ao objetivo de navegação."
+      ],
+      [
+        "Win+E abre o Explorador de Arquivos no Windows 11.",
+        "É uma forma de chegar a arquivos e pastas."
+      ],
+      [
+        "Alt+Tab alterna o foco entre janelas abertas.",
+        "Não representa o comando de salvar um arquivo."
+      ]
+    ],
+    "myth": [
+      "Win+E é o atalho padrão para abrir a Lixeira e apagar todos os arquivos selecionados.",
+      "Win+E abre o Explorador de Arquivos e não exclui itens."
+    ],
+    "case": "Uma atendente alterna constantemente entre planilha e sistema web e precisa abrir pasta de documentos sem perder o trabalho atual.",
+    "decision": [
+      "Usar Alt+Tab para trocar de janela e Win+E quando precisar abrir o Explorador.",
+      "Cada atalho corresponde à operação desejada, sem fechar documentos."
+    ],
+    "wrongs": [
+      [
+        "Usar Alt+F4 para alternar de janela sem risco.",
+        "Alt+F4 costuma fechar a janela ativa, não trocar de aplicativo."
+      ],
+      [
+        "Usar Ctrl+S para abrir o Explorador de Arquivos.",
+        "Ctrl+S costuma salvar documentos, não abrir pastas."
+      ],
+      [
+        "Usar Delete na área de trabalho como atalho de mostrar janelas.",
+        "Delete é relacionado a exclusão, não a organização das janelas."
+      ]
+    ],
+    "nuance": "Atalhos podem variar por sistema e aplicativo; as combinações aqui se referem ao ambiente Windows 11 padrão.",
+    "procedure": "Identificar objetivo, testar atalho em ambiente não crítico e confirmar a janela ativa antes de comandos potencialmente destrutivos.",
+    "risk": "Trocar atalhos de navegação por comandos de fechamento ou exclusão pode interromper trabalho ou perder dados."
+  },
+  "INF-25-002": {
+    "terms": [
+      [
+        "Formato de arquivo",
+        "estrutura que define como dados são codificados e interpretados por programas."
+      ],
+      [
+        "Driver de impressora",
+        "software que auxilia a comunicação entre sistema operacional e dispositivo de impressão."
+      ],
+      [
+        "Conversão de formato",
+        "processo de produzir arquivo em formato diferente preservando o conteúdo tanto quanto possível."
+      ]
+    ],
+    "facts": [
+      [
+        "Renomear extensão não converte corretamente o formato interno de arquivo.",
+        "O aplicativo lê a estrutura real, não apenas o nome."
+      ],
+      [
+        "Driver compatível pode ser necessário para o sistema controlar uma impressora.",
+        "A comunicação depende de suporte do sistema e do dispositivo."
+      ],
+      [
+        "Converter documento pode alterar recursos de layout e edição.",
+        "Compatibilidade não é garantia de identidade perfeita entre formatos."
+      ]
+    ],
+    "myth": [
+      "Basta trocar .xlsx por .pdf no nome para converter uma planilha em PDF pesquisável.",
+      "Extensão renomeada não transforma estrutura do conteúdo em outro formato."
+    ],
+    "case": "O setor recebe planilha que outro programa não abre e precisa imprimir relatório usando impressora institucional.",
+    "decision": [
+      "Identificar formato e versão, abrir com software compatível, exportar adequadamente e verificar a impressora instalada.",
+      "Conversão verdadeira e driver adequado tratam duas causas distintas do problema."
+    ],
+    "wrongs": [
+      [
+        "Renomear extensão do arquivo para tentar forçar leitura e impressão.",
+        "A estrutura do arquivo permanece a mesma."
+      ],
+      [
+        "Instalar driver desconhecido enviado por mensagem informal.",
+        "A origem não verificada pode comprometer segurança e compatibilidade."
+      ],
+      [
+        "Converter para imagem e assumir que fórmulas continuarão editáveis.",
+        "Imagem não preserva células e fórmulas de planilha."
+      ]
+    ],
+    "nuance": "Impressão também depende de fila, rede, permissões e configurações; não atribuir toda falha a driver automaticamente.",
+    "procedure": "Conferir extensão real, programa usado, opção de exportação, driver homologado e impressão de teste não sigilosa.",
+    "risk": "Compatibilidade inadequada pode resultar em layout corrompido, dados não editáveis ou falhas na impressão."
+  },
+  "INF-25-003": {
+    "terms": [
+      [
+        "Conectividade",
+        "capacidade de alcançar recursos de rede com configuração e serviço funcional."
+      ],
+      [
+        "Fila de impressão",
+        "conjunto de trabalhos aguardando processamento pela impressora."
+      ],
+      [
+        "Permissão de acesso",
+        "autorização que determina operações possíveis sobre recurso ou serviço."
+      ]
+    ],
+    "facts": [
+      [
+        "Uma impressora pode estar acessível na rede e ainda ter trabalhos presos na fila.",
+        "Conexão e processamento do trabalho são etapas diferentes."
+      ],
+      [
+        "Falha para um único usuário pode envolver permissão ou perfil.",
+        "Não se deve inferir indisponibilidade geral sem comparar alcance."
+      ],
+      [
+        "Consultar mensagens de erro e status do serviço é parte de diagnóstico básico.",
+        "Evidências ajudam a distinguir causas possíveis."
+      ]
+    ],
+    "myth": [
+      "Se a página não imprime, isso demonstra necessariamente que a Internet de toda a instituição caiu.",
+      "Falha de impressão pode decorrer de fila, dispositivo, driver ou permissão, mesmo com rede ativa."
+    ],
+    "case": "Uma servidora não consegue imprimir uma autorização enquanto colegas acessam a internet e outra impressora normalmente.",
+    "decision": [
+      "Conferir impressora selecionada, fila, mensagem de erro, conectividade local e permissões sem apagar trabalhos alheios.",
+      "O diagnóstico por etapas diferencia problemas de rede, fila e dispositivo."
+    ],
+    "wrongs": [
+      [
+        "Reiniciar todos os computadores da unidade antes de verificar a fila.",
+        "Ação ampla pode interromper trabalho sem identificar a causa."
+      ],
+      [
+        "Excluir toda a fila de impressão compartilhada sem autorização.",
+        "Pode remover documentos de outros usuários e dificultar rastrear a falha."
+      ],
+      [
+        "Desabilitar segurança e compartilhar credenciais para testar a impressora.",
+        "Permissões e proteção não devem ser contornadas por improvisação."
+      ]
+    ],
+    "nuance": "A sequência exata de interface depende do Windows, driver e administração; testes devem começar pelos menos intrusivos.",
+    "procedure": "Anotar mensagem de erro, conferir dispositivo ativo, fila, rede e acesso, e encaminhar ao suporte com evidências.",
+    "risk": "Diagnóstico precipitado pode causar interrupção desnecessária e exposição de documentos em filas compartilhadas."
+  },
+  "INF-25-004": {
+    "terms": [
+      [
+        "Pasta de processo",
+        "diretório associado a uma unidade de trabalho e seus documentos."
+      ],
+      [
+        "Convenção de nomes",
+        "padrão definido para identificar assunto, data e versão sem ambiguidades."
+      ],
+      [
+        "Versionamento",
+        "mecanismo de preservar revisões anteriores quando disponível ou previsto."
+      ]
+    ],
+    "facts": [
+      [
+        "Nomes consistentes podem facilitar localizar um documento entre muitos arquivos.",
+        "Identificadores relevantes reduzem confusão de versões."
+      ],
+      [
+        "Pasta associada ao processo ajuda manter contexto de arquivos.",
+        "A organização reflete o fluxo documental."
+      ],
+      [
+        "Uma versão marcada final não impede que outra revisão seja criada depois.",
+        "O nome é convenção, não trava técnica de edição."
+      ]
+    ],
+    "myth": [
+      "Adicionar final ao nome do arquivo impede automaticamente qualquer alteração posterior ao documento.",
+      "O nome não ativa mecanismo de bloqueio ou controle de edição."
+    ],
+    "case": "Uma comissão recebeu dez minutas de edital em pastas diversas, com nomes como novo_final2 e ultima_correta.",
+    "decision": [
+      "Definir pasta por processo e padrão de nome com data e revisão, mantendo histórico apropriado.",
+      "A padronização permite identificar documento e alteração sem depender de nomes subjetivos."
+    ],
+    "wrongs": [
+      [
+        "Agrupar todos os processos em uma pasta com arquivo chamado documento.pdf.",
+        "Identificadores repetidos dificultam recuperar o arquivo correto."
+      ],
+      [
+        "Excluir versões antigas sem aplicar regra institucional de retenção.",
+        "Pode remover histórico e evidências necessários ao processo."
+      ],
+      [
+        "Usar nomes com informações sensíveis desnecessárias expostas a todos.",
+        "O nome do arquivo também pode revelar dados pessoais."
+      ]
+    ],
+    "nuance": "Políticas arquivísticas e de retenção devem prevalecer sobre convenções pessoais; organização não substitui backup.",
+    "procedure": "Definir código de processo, tipo documental, data e versão; documentar a convenção e conferir retenção.",
+    "risk": "Desorganização compromete produtividade, rastreabilidade e escolha da versão correta."
+  },
+  "INF-25-005": {
+    "terms": [
+      [
+        "Diagnóstico não destrutivo",
+        "investigação de problema sem apagar ou alterar dados essenciais da produção."
+      ],
+      [
+        "Evidência de falha",
+        "registro de mensagem, horário ou condição observada que apoia diagnóstico."
+      ],
+      [
+        "Escalonamento",
+        "encaminhamento fundamentado a profissional ou equipe com competência para corrigir o incidente."
+      ]
+    ],
+    "facts": [
+      [
+        "Registrar mensagem de erro ajuda o suporte a identificar a falha.",
+        "Evidência reproduzível evita depender apenas de descrição vaga."
+      ],
+      [
+        "Testes simples de leitura ou consulta costumam ter menor impacto que redefinições de sistema.",
+        "A investigação deve preservar dados e continuidade."
+      ],
+      [
+        "Problemas de acesso podem envolver credencial, rede, serviço ou permissão.",
+        "Não há uma única causa para todas as falhas de login."
+      ]
+    ],
+    "myth": [
+      "A primeira atitude recomendada diante de erro desconhecido é formatar o computador sem consultar arquivos ou responsáveis.",
+      "Formatação pode destruir dados e não é teste inicial apropriado."
+    ],
+    "case": "Um aplicativo de protocolo apresenta erro inesperado durante registro de atendimento, com informações ainda não sincronizadas.",
+    "decision": [
+      "Registrar a mensagem e horário, preservar informações existentes e acionar suporte conforme procedimento.",
+      "A investigação deve evitar perda de registros e fornecer evidências ao responsável técnico."
+    ],
+    "wrongs": [
+      [
+        "Forçar encerramento e apagar pasta de dados do aplicativo para começar do zero.",
+        "Pode eliminar registros não recuperáveis e ocultar a origem da falha."
+      ],
+      [
+        "Compartilhar senha do atendente com colegas para tentar login simultâneo.",
+        "Isso compromete autenticação e rastreabilidade."
+      ],
+      [
+        "Instalar utilitário aleatório de limpeza que promete corrigir tudo automaticamente.",
+        "Ferramenta não aprovada pode causar alterações perigosas nos dados."
+      ]
+    ],
+    "nuance": "Quando houver risco de perda ou exposição de dados, a prioridade é contenção e comunicação, não experimentar comandos sem autorização.",
+    "procedure": "Registrar reprodução, erro, contexto, alterações recentes e responsáveis; testar apenas etapas autorizadas e não destrutivas.",
+    "risk": "Ações improvisadas podem ampliar perda de dados ou tornar investigação técnica mais difícil."
+  },
+  "INF-25-006": {
+    "terms": [
+      [
+        "Ergonomia",
+        "adequação da atividade e do posto de trabalho para reduzir desconforto e carga desnecessária."
+      ],
+      [
+        "Acessibilidade",
+        "condições que permitem participação de pessoas com diferentes necessidades e recursos de apoio."
+      ],
+      [
+        "Organização digital",
+        "práticas de estruturação de arquivos, interfaces e atividades para reduzir erros e retrabalho."
+      ]
+    ],
+    "facts": [
+      [
+        "Atalhos acessíveis e opções de ampliação podem facilitar o uso para diferentes pessoas.",
+        "Recursos devem ser adaptados à necessidade funcional."
+      ],
+      [
+        "Pausas e ajuste do posto podem ajudar a reduzir desconforto em tarefas prolongadas.",
+        "Ergonomia envolve ambiente e rotina, não só cadeira."
+      ],
+      [
+        "Padrões claros de nomes e pastas contribuem para organização e recuperação de informações.",
+        "Consistência diminui esforço de busca e ambiguidade."
+      ]
+    ],
+    "myth": [
+      "Um posto é automaticamente acessível para todos apenas porque o monitor é grande.",
+      "Acessibilidade considera múltiplas necessidades, software, interação e ambiente."
+    ],
+    "case": "Uma servidora alterna atendimento, digitação de formulários e consulta a documentos longos em estação compartilhada.",
+    "decision": [
+      "Ajustar o posto segundo orientação institucional, usar recursos de acessibilidade necessários e organizar tarefas e arquivos.",
+      "Ergonomia e organização favorecem atividade sustentável e reduzem erros operacionais."
+    ],
+    "wrongs": [
+      [
+        "Desabilitar todos os recursos de acessibilidade porque ninguém os solicitou formalmente.",
+        "Recursos devem estar disponíveis conforme necessidades de usuários."
+      ],
+      [
+        "Manter postura rígida sem pausas durante toda a jornada para cumprir metas.",
+        "Rotina sem ajuste pode aumentar desconforto e desgaste."
+      ],
+      [
+        "Deixar arquivos em pastas aleatórias e confiar apenas na memória individual.",
+        "A organização deve funcionar para a equipe e permitir continuidade."
+      ]
+    ],
+    "nuance": "Recomendações ergonômicas devem considerar condições individuais e orientação profissional/institucional; não presumir solução única.",
+    "procedure": "Revisar postura, iluminação e interações, disponibilizar recursos de acesso e adotar padrões consistentes de organização.",
+    "risk": "Ambiente desorganizado e não acessível pode dificultar atendimento e aumentar falhas em tarefas repetitivas."
+  }
+}

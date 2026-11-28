@@ -924,7 +924,7 @@ export const ALL_PLANNED_MODULES = Object.freeze([
         "priority": "alta"
       }
     ],
-    "status": "em_preparacao"
+    "status": "disponivel"
   },
   {
     "id": "INF-22",
@@ -968,7 +968,7 @@ export const ALL_PLANNED_MODULES = Object.freeze([
         "priority": "media"
       }
     ],
-    "status": "em_preparacao"
+    "status": "disponivel"
   },
   {
     "id": "INF-23",
@@ -1011,7 +1011,7 @@ export const ALL_PLANNED_MODULES = Object.freeze([
         "priority": "media"
       }
     ],
-    "status": "em_preparacao"
+    "status": "disponivel"
   },
   {
     "id": "INF-24",
@@ -1054,7 +1054,7 @@ export const ALL_PLANNED_MODULES = Object.freeze([
         "priority": "alta"
       }
     ],
-    "status": "em_preparacao"
+    "status": "disponivel"
   },
   {
     "id": "INF-25",
@@ -1098,7 +1098,7 @@ export const ALL_PLANNED_MODULES = Object.freeze([
         "priority": "media"
       }
     ],
-    "status": "em_preparacao"
+    "status": "disponivel"
   },
   {
     "id": "INF-26",

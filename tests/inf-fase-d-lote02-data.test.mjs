@@ -14,12 +14,12 @@ const types=['ce','vf','afirmacoes','associacao','lacunas','classica','exceto'];
 const fields=['id','objective','introduction','concept','explanation','differences','example','examTip','commonMistakes','summary','reviewQuestion','reviewAnswer'];
 const ledger=JSON.parse(readFileSync(new URL('../docs/FASE_D_LOTE_2_GABARITOS_132.json',import.meta.url),'utf8'));
 test('matriz: 27 módulos previstos, 20 disponíveis, 7 pendentes; pré-requisitos preservados',()=>{
- assert.equal(ALL_PLANNED_MODULES.length,27);assert.equal(MODULES.length,20);assert.equal(PENDING_MODULES.length,7);
+ assert.equal(ALL_PLANNED_MODULES.length,27);assert.equal(MODULES.length,25);assert.equal(PENDING_MODULES.length,2);
  assert.deepEqual(MODULES.slice(5,10).map(m=>m.id),IDS);assert.deepEqual(validateCatalog(),[]);
  assert.equal(ALL_PLANNED_MODULES.reduce((s,m)=>s+m.subtopics.length,0),163);
 });
 test('33 subtópicos e exatamente uma aula por subtópico publicado no Lote 2',()=>{
- assert.equal(topicIds.size,33);assert.equal(Object.keys(LESSONS).length,123);
+ assert.equal(topicIds.size,33);assert.equal(Object.keys(LESSONS).length,153);
  for(const mid of IDS){const mod=MODULES.find(m=>m.id===mid);assert.equal(mod.subtopics.length,expected[mid]);
   for(const t of mod.subtopics){const l=LESSONS[t.id];assert.ok(l,t.id);assert.equal(l.id,t.id);
    for(const f of fields.filter(f=>f!=='id'))assert.ok(typeof l[f]==='string'&&l[f].length>45,`${t.id}:${f}`);
@@ -36,7 +36,7 @@ test('33 diagnósticos com frente e verso vinculados e sem pergunta de mera sigl
  assert.equal(count,33);
 });
 test('132 questões: duas médias (uma C/E), duas difíceis, por subtópico',()=>{
- assert.equal(L2.length,132);assert.equal(QUESTIONS.length,492);
+ assert.equal(L2.length,132);assert.equal(QUESTIONS.length,612);
  for(const tid of topicIds){const qs=L2.filter(q=>q.subtopicId===tid);assert.equal(qs.length,4,tid);
   assert.equal(qs.filter(q=>q.difficulty==='media').length,2,tid);
   assert.equal(qs.filter(q=>q.difficulty==='dificil').length,2,tid);
@@ -45,7 +45,7 @@ test('132 questões: duas médias (uma C/E), duas difíceis, por subtópico',()=
  }
 });
 test('questões sem duplicação de IDs; campos, opções e comentários válidos',()=>{
- assert.equal(new Set(QUESTIONS.map(x=>x.id)).size,492);
+ assert.equal(new Set(QUESTIONS.map(x=>x.id)).size,612);
  for(const q of L2){assert.ok(types.includes(q.type),q.id);assert.ok(q.id.startsWith(`Q-${q.subtopicId}-`));
   assert.equal(q.moduleId,q.subtopicId.slice(0,6));assert.equal(q.tipo,'AUTORAL');assert.equal(q.origem,'AUTORAL_INEDITA');
   assert.ok(q.stem.length>=90,q.id);assert.ok(q.options.length>=2&&q.options.length<=5,q.id);

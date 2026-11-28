@@ -1,0 +1,71 @@
+{
+  "branch": "nova-arquitetura",
+  "commitBase": "84220560be522479a084ee24bc05d79d5c9afecc",
+  "modulosNovos": [
+    "INF-21",
+    "INF-22",
+    "INF-23",
+    "INF-24",
+    "INF-25"
+  ],
+  "subtopicos": 30,
+  "aulas": 30,
+  "flashcards": 30,
+  "questoesAutorais": 120,
+  "dificuldade": {
+    "media": 60,
+    "dificil": 60
+  },
+  "tipo": {
+    "ce": 30,
+    "lacunas": 10,
+    "exceto": 21,
+    "afirmacoes": 10,
+    "vf": 9,
+    "classica": 29,
+    "associacao": 11
+  },
+  "indiceAlternativaNaoCE": {
+    "2": 23,
+    "3": 21,
+    "0": 22,
+    "1": 24
+  },
+  "totalAcumulado": {
+    "modulosPlanejados": 27,
+    "modulosDisponiveis": 25,
+    "modulosPendentes": 2,
+    "subtopicosPublicados": 153,
+    "aulas": 153,
+    "flashcardsDiagnosticos": 153,
+    "questoes": 612
+  },
+  "sessaoPorModulo": {
+    "INF-21": {
+      "medias": 12,
+      "dificeisSorteadas": 6,
+      "total": 18
+    },
+    "INF-22": {
+      "medias": 12,
+      "dificeisSorteadas": 6,
+      "total": 18
+    },
+    "INF-23": {
+      "medias": 12,
+      "dificeisSorteadas": 6,
+      "total": 18
+    },
+    "INF-24": {
+      "medias": 12,
+      "dificeisSorteadas": 6,
+      "total": 18
+    },
+    "INF-25": {
+      "medias": 12,
+      "dificeisSorteadas": 6,
+      "total": 18
+    }
+  },
+  "nota": "O índice de resposta foi escolhido após resolver pelo conteúdo da base editorial. A auditoria semântica externa não foi efetuada."
+}

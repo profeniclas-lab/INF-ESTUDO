@@ -1,0 +1,28 @@
+INF-ESTUDO — Fase D / Lote 5 — Resultado de testes em montagem local
+
+Base do catálogo/adaptadores: branch `84220560be522479a084ee24bc05d79d5c9afecc`. Fonte do material anterior: arquivos do ZIP do Lote 4, com os SHA de GitHub correspondentes. A montagem contém dependências de revisão e histórico simuladas SOMENTE PARA TESTES, não enviadas no ZIP.
+
+Testes Node executados (15 arquivos de teste de conteúdo, gabaritos, sessão e regressão):
+# tests 137
+# pass 137
+# fail 0
+# duration_ms 847.47383
+
+Foram 29 verificações específicas do novo Lote 5 e 108 verificações de regressão dos lotes prévios. Também foi feita verificação de sintaxe dos JavaScript novos e de integridade do ZIP.
+
+* Duas suítes antigas de integração (Lote 1-R e Lote 2) dependem do motor completo que não foi incluído na montagem dos ZIPs; não foram executadas nesta bancada. Elas devem ser testadas no repositório completo.
+* O resultado não contempla homologação real via GitHub Pages, login ou restauração de Google Drive.
+* Não substitui segunda revisão semântica independente dos gabaritos.
+
+Trecho de saída:
+  type: 'test'
+  ...
+1..137
+# tests 137
+# suites 0
+# pass 137
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 847.47383

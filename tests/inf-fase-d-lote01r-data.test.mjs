@@ -13,7 +13,7 @@ const L1_QUESTIONS=QUESTIONS.filter(q=>/^Q-INF-0[1-5]-/.test(q.id));
 const L1_LESSONS=Object.fromEntries(Object.entries(LESSONS).filter(([id])=>/^INF-0[1-5]-/.test(id)));
 const ledger=JSON.parse(fs.readFileSync(new URL('../docs/FASE_D_LOTE_1R_GABARITOS_124.json',import.meta.url),'utf8'));
 test('catálogo: cinco módulos iniciais: conjunto global de 20 publicados, sem contratos quebrados',()=>{
- assert.equal(L1_MODULES.length,5);assert.equal(MODULES.length,20);assert.equal(PENDING_MODULES.length,7);
+ assert.equal(L1_MODULES.length,5);assert.equal(MODULES.length,25);assert.equal(PENDING_MODULES.length,2);
  assert.deepEqual(L1_MODULES.map(x=>x.id),['INF-01','INF-02','INF-03','INF-04','INF-05']);
  assert.deepEqual(validateCatalog(),[]);
 });
