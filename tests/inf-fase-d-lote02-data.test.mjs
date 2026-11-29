@@ -5,7 +5,11 @@ import { readFileSync } from 'node:fs';
 import { ALL_PLANNED_MODULES, MODULES, PENDING_MODULES, validateCatalog } from '../js/data/modules.js';
 import { LESSONS } from '../js/data/lessons.js';
 import { DIAGNOSTICS, getDiagnosticCards } from '../js/data/diagnostics.js';
-import { QUESTIONS, questionsForModule } from '../js/data/questions.js';
+import {QUESTIONS as APP_QUESTIONS} from '../js/data/questions.js';
+// Auditoria histórica: testa o currículo original; os novos itens F01 são cobertos pela suíte da Fase F.
+const QUESTIONS=APP_QUESTIONS.filter(q=>!q.id.includes('-F01-'));
+const questionsForModule=id=>QUESTIONS.filter(q=>q.moduleId===id);
+
 const IDS=['INF-06','INF-07','INF-08','INF-09','INF-10'];
 const expected={ 'INF-06':5,'INF-07':6,'INF-08':7,'INF-09':7,'INF-10':8};
 const topicIds=new Set(IDS.flatMap(mid=>MODULES.find(m=>m.id===mid)?.subtopics.map(t=>t.id)||[]));

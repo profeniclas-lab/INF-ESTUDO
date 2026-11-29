@@ -7,7 +7,11 @@ import { dirname, resolve } from 'node:path';
 import { AREAS, ALL_PLANNED_MODULES, MODULES, PENDING_MODULES, getModuleById, getSubtopicById, validateCatalog } from '../js/data/modules.js';
 import { DIAGNOSTICS, getDiagnosticCards } from '../js/data/diagnostics.js';
 import { LESSONS, getLesson } from '../js/data/lessons.js';
-import { QUESTIONS, questionsForModule } from '../js/data/questions.js';
+import {QUESTIONS as APP_QUESTIONS} from '../js/data/questions.js';
+// Auditoria histórica: testa o currículo original; os novos itens F01 são cobertos pela suíte da Fase F.
+const QUESTIONS=APP_QUESTIONS.filter(q=>!q.id.includes('-F01-'));
+const questionsForModule=id=>QUESTIONS.filter(q=>q.moduleId===id);
+
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const read=p=>readFileSync(resolve(ROOT,p),'utf8');
 const curriculum=JSON.parse(read('docs/INF_CURRICULO_FASE_C.json'));

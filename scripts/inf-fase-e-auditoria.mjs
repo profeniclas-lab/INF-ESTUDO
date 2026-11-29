@@ -2,7 +2,11 @@
 import { AREAS, ALL_PLANNED_MODULES, MODULES, PENDING_MODULES, validateCatalog } from '../js/data/modules.js';
 import { LESSONS, getLesson } from '../js/data/lessons.js';
 import { DIAGNOSTICS, getDiagnosticCards } from '../js/data/diagnostics.js';
-import { QUESTIONS, questionsForModule } from '../js/data/questions.js';
+import { QUESTIONS as APP_QUESTIONS } from '../js/data/questions.js';
+// Auditoria histórica da matriz curricular (652 questões da Fase D).
+// Questões F01 são verificadas pela suíte própria e não alteram a proporção pedagógica original.
+const QUESTIONS = APP_QUESTIONS.filter(q => !q.id.includes('-F01-'));
+const questionsForModule = id => QUESTIONS.filter(q => q.moduleId === id);
 import { pathToFileURL } from 'node:url';
 
 const requiredLesson = ['id','objective','concept','introduction','explanation','differences','commonMistakes','example','examTip','summary','reviewQuestion','reviewAnswer'];

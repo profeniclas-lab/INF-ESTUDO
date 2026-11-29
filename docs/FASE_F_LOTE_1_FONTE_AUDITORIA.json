@@ -1,0 +1,72 @@
+[
+  {
+    "prova": "CAUS2501-001",
+    "orgao": "CAU-SP",
+    "banca": "VUNESP",
+    "cargo": "Assistente Técnico-Administrativo — São Paulo",
+    "caderno": "001",
+    "gabaritoNatureza": "Documento de gabarito correspondente à prova 001, sem indicação de definitivo",
+    "arquivoProva": "vunesp-2026-cau-sp-assistente-tecnico-administrativo-sao-paulo-prova.pdf",
+    "arquivoGabarito": "vunesp-2026-cau-sp-assistente-tecnico-administrativo-sao-paulo-gabarito.pdf",
+    "sha256Prova": "d4cf8f8c2fd6e9c07d3a3b5fd9e50a00d953613c56944a4519dbbb41e25f1bc2",
+    "sha256Gabarito": "31bffcbb506fac2906e789e8e9c6f307f84129cf9bc457030cc30a5596ca4127",
+    "criterioCorrespondencia": "Cargo/caderno identificado nas capas e no bloco específico do gabarito",
+    "referenciasTotal": 11
+  },
+  {
+    "prova": "CRA-PR-2026-T1",
+    "orgao": "CRA-PR",
+    "banca": "Instituto Consulplan",
+    "cargo": "Agente Administrativo",
+    "caderno": "Tipo 1 — Branca",
+    "gabaritoNatureza": "Gabarito preliminar da prova Tipo 1 — Branca, sujeito a recursos",
+    "arquivoProva": "instituto-consulplan-2026-cra-pr-agente-administrativo-prova.pdf",
+    "arquivoGabarito": "instituto-consulplan-2026-cra-pr-agente-administrativo-gabarito.pdf",
+    "sha256Prova": "0d1d7258b29521db12166e4321401fd584e9f79bd3a477d3187536ed0868031b",
+    "sha256Gabarito": "4a0fe5a787b9f6851a8bcbdcd6ede6440af445025d1ca09034757e36d9d2546d",
+    "criterioCorrespondencia": "Cargo/caderno identificado nas capas e no bloco específico do gabarito",
+    "referenciasTotal": 5
+  },
+  {
+    "prova": "IPAM-2026-C10",
+    "orgao": "IPAM — Caxias do Sul/RS",
+    "banca": "Fundatec",
+    "cargo": "Agente Administrativo",
+    "caderno": "Cargo 10",
+    "gabaritoNatureza": "Anexo II — gabaritos definitivos, seção 10 — Agente Administrativo",
+    "arquivoProva": "fundatec-2026-ipam-caxias-do-sul-rs-agente-administrativo-prova.pdf",
+    "arquivoGabarito": "fundatec-2026-ipam-caxias-do-sul-rs-agente-administrativo-gabarito.pdf",
+    "sha256Prova": "732fc4507f72b8395492cfef05464e68e6f391fb5f2a81c3923d07370a1536a8",
+    "sha256Gabarito": "c247dfe9029f81de529f1beb8b4b60573a440fe09ffce58367251843be28e571",
+    "criterioCorrespondencia": "Cargo/caderno identificado nas capas e no bloco específico do gabarito",
+    "referenciasTotal": 4
+  },
+  {
+    "prova": "CRA-MG-2026-C1",
+    "orgao": "CRA-MG",
+    "banca": "FUMARC",
+    "cargo": "Técnico em Administração",
+    "caderno": "Caderno 1",
+    "gabaritoNatureza": "Gabarito oficial após recursos — Caderno 1, Técnico em Administração",
+    "arquivoProva": "fumarc-2026-cra-mg-tecnico-em-administracao-prova.pdf",
+    "arquivoGabarito": "fumarc-2026-cra-mg-tecnico-em-administracao-gabarito.pdf",
+    "sha256Prova": "b57e5cdaa3078ea055943d6363051193064eb277bdb1c779e0cf02c941712d4c",
+    "sha256Gabarito": "3b43a67306f954c343b19696ef220688bfd439b6311f6a534d71cbeaf0cc19f8",
+    "criterioCorrespondencia": "Cargo/caderno identificado nas capas e no bloco específico do gabarito",
+    "referenciasTotal": 6
+  },
+  {
+    "prova": "IFPI-2026-D",
+    "orgao": "IFPI",
+    "banca": "CSEP/IFPI",
+    "cargo": "Assistente em Administração",
+    "caderno": "Classe D",
+    "gabaritoNatureza": "Gabarito da Classe D — Assistente em Administração",
+    "arquivoProva": "if-pi-2026-if-pi-assistente-em-administracao-prova(1).pdf",
+    "arquivoGabarito": "if-pi-2026-if-pi-assistente-em-administracao-gabarito(1).pdf",
+    "sha256Prova": "f12c03f674e69b14effe7707079ec23ee95b0eb3adfa797b6d4b19db23db0a52",
+    "sha256Gabarito": "6f83695fbe3f5bf35b8107c6f28a6ad8803e73c8464977b0bdbbbe15e375c3dd",
+    "criterioCorrespondencia": "Cargo/caderno identificado nas capas e no bloco específico do gabarito",
+    "referenciasTotal": 7
+  }
+]

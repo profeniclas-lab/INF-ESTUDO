@@ -15,7 +15,10 @@ const orderFor=(session,q)=>{
 const REVIEW=Object.freeze({seguro:{days:7,label:'Acertei com segurança'},duvida:{days:3,label:'Acertei com dúvida'},chute:{days:1,label:'Acertei chutando'},desconhecimento:{days:1,label:'Errei por desconhecimento'},pegadinha:{days:2,label:'Errei por pegadinha'},interpretacao:{days:2,label:'Errei por interpretação'},desatencao:{days:3,label:'Errei por desatenção'}});
 const selfAssessOptions=correct=>correct?['seguro','duvida','chute']:['desconhecimento','pegadinha','interpretacao','desatencao'];
 const shuffle=a=>{const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;};
-export function exercisePool(moduleId){return questionsForModule(moduleId);}
+/** As provas e os exercícios complementares ficam no Banco global e nos simulados.
+ * O roteiro pós-aula usa só o conjunto curricular Fase D (2 médias/subtópico + 6 difíceis).
+ */
+export function exercisePool(moduleId){return questionsForModule(moduleId).filter(q => q.tipo !== 'REAL' && !(String(q.etapaEditorial || '').startsWith('FASE_F')));}
 export function createExerciseSession(state,moduleId){
  const all=exercisePool(moduleId),base=all.filter(q=>q.difficulty==='media'),hard=all.filter(q=>q.difficulty==='dificil');
  if(!getModuleById(moduleId)||!base.length||hard.length<6)return false;

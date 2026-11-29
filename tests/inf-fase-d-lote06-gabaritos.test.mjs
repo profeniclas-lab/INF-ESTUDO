@@ -1,6 +1,7 @@
 /** Validação editorial derivada do conteúdo, sem usar o índice salvo para decidir a resposta. */
 import test from 'node:test';import assert from 'node:assert/strict';import{readFileSync}from'node:fs';
-import{QUESTIONS}from'../js/data/questions.js';
+import{QUESTIONS as APP_QUESTIONS}from'../js/data/questions.js';
+const QUESTIONS=APP_QUESTIONS.filter(q=>!q.id.includes('-F01-'));
 const base=JSON.parse(readFileSync(new URL('../docs/FASE_D_LOTE_6_BASE_EDITORIAL.json',import.meta.url)));
 const qs=QUESTIONS.filter(q=>/^INF-(?:26|27)$/.test(q.moduleId));
 const factsOf=entry=>new Map([...entry.facts.map(([t,r])=>[t,true]),[entry.myth[0],false]]);
