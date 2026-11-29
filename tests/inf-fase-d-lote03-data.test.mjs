@@ -6,8 +6,8 @@ import {ALL_PLANNED_MODULES,MODULES,PENDING_MODULES,validateCatalog} from '../js
 import {LESSONS,getLesson} from '../js/data/lessons.js';
 import {DIAGNOSTICS,getDiagnosticCards} from '../js/data/diagnostics.js';
 import {QUESTIONS as APP_QUESTIONS} from '../js/data/questions.js';
-// Auditoria histórica: testa o currículo original; os novos itens F01 são cobertos pela suíte da Fase F.
-const QUESTIONS=APP_QUESTIONS.filter(q=>!q.id.includes('-F01-'));
+// Auditoria histórica: testa o currículo original; as questões REAIS são verificadas pela suíte da Fase F.
+const QUESTIONS=APP_QUESTIONS.filter(q=>q.tipo==='AUTORAL');
 const questionsForModule=id=>QUESTIONS.filter(q=>q.moduleId===id);
 
 const expected={"INF-11":6,"INF-12":6,"INF-13":5,"INF-14":6,"INF-15":6};

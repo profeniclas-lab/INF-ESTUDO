@@ -5,7 +5,7 @@ import { MODULES,PENDING_MODULES,validateCatalog } from '../js/data/modules.js';
 import { LESSONS } from '../js/data/lessons.js';
 import { DIAGNOSTICS,getDiagnosticCards } from '../js/data/diagnostics.js';
 import { QUESTIONS as APP_QUESTIONS } from '../js/data/questions.js';
-const QUESTIONS = APP_QUESTIONS.filter(q => !q.id.includes('-F01-'));
+const QUESTIONS = APP_QUESTIONS.filter(q => q.tipo==='AUTORAL');
 const questionsForModule = id => QUESTIONS.filter(q => q.moduleId === id);
 import fs from 'node:fs';
 const fields=['objective','introduction','concept','explanation','differences','example','examTip','commonMistakes','summary','reviewQuestion','reviewAnswer'];

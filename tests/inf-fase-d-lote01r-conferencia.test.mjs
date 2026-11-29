@@ -4,7 +4,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {QUESTIONS as APP_QUESTIONS} from '../js/data/questions.js';
-const QUESTIONS = APP_QUESTIONS.filter(q=>!q.id.includes('-F01-'));
+const QUESTIONS = APP_QUESTIONS.filter(q=>q.tipo==='AUTORAL');
 const L1_QUESTIONS=QUESTIONS.filter(q=>/^Q-INF-0[1-5]-/.test(q.id));
 const roman=['I','II','III'];
 const truth=explanation=>Object.fromEntries([...explanation.matchAll(/\b(I|II|III)\s*[:=]\s*([VF])\b/g)].map(m=>[m[1],m[2]==='V']));

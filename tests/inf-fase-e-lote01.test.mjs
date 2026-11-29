@@ -3,8 +3,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {auditResult} from '../scripts/inf-fase-e-auditoria.mjs';
 import {QUESTIONS as APP_QUESTIONS} from '../js/data/questions.js';
-// Auditoria histórica: testa o currículo original; os novos itens F01 são cobertos pela suíte da Fase F.
-const QUESTIONS=APP_QUESTIONS.filter(q=>!q.id.includes('-F01-'));
+// Auditoria histórica: testa o currículo original; as questões REAIS são verificadas pela suíte da Fase F.
+const QUESTIONS=APP_QUESTIONS.filter(q=>q.tipo==='AUTORAL');
 
 import {MODULES} from '../js/data/modules.js';
 import {getDiagnosticCards} from '../js/data/diagnostics.js';

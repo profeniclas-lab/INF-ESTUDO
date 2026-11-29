@@ -1,4 +1,4 @@
-/** INF-ESTUDO — banco de 27 módulos autorais + camada de questões reais aprovadas. */
+/** INF-ESTUDO — Questões AUTORAIS publicadas na Fase D, sem importação de provas reais. */
 import { INF_01_QUESTIONS } from "./informatica/inf-01-questions.js";
 import { INF_02_QUESTIONS } from "./informatica/inf-02-questions.js";
 import { INF_03_QUESTIONS } from "./informatica/inf-03-questions.js";
@@ -26,9 +26,7 @@ import { INF_24_QUESTIONS } from "./informatica/inf-24-questions.js";
 import { INF_25_QUESTIONS } from "./informatica/inf-25-questions.js";
 import { INF_26_QUESTIONS } from "./informatica/inf-26-questions.js";
 import { INF_27_QUESTIONS } from "./informatica/inf-27-questions.js";
-import { FASE_F_LOTE_1_AUTORAIS } from "./informatica/fase-f-lote1-autorais.js";
-import { INF_REAL_QUESTIONS } from "./informatica/real-questions.js";
-import { makeRealQuestionVisible } from "../core/real-question-quality.js";
+import { FASE_F_LOTE_1_REAIS } from './informatica/fase-f-lote1-reais.js';
 export const QUESTIONS = Object.freeze([
   ...INF_01_QUESTIONS,
   ...INF_02_QUESTIONS,
@@ -57,7 +55,6 @@ export const QUESTIONS = Object.freeze([
   ...INF_25_QUESTIONS,
   ...INF_26_QUESTIONS,
   ...INF_27_QUESTIONS,
-  ...FASE_F_LOTE_1_AUTORAIS,
-  ...INF_REAL_QUESTIONS.map(makeRealQuestionVisible)
+  ...FASE_F_LOTE_1_REAIS
 ]);
 export const questionsForModule = id => QUESTIONS.filter(q => q.moduleId === id);

@@ -1,169 +1,35 @@
 {
-  "fase": "F",
-  "lote": "1-revisado",
-  "criacao": "2026-11-29",
-  "referenciasReais": 33,
-  "informaticaEstrita": 24,
-  "interdisciplinares": 9,
-  "autoraisNovas": 30,
-  "catalogoAnterior": 652,
-  "catalogoDepois": 682,
-  "garantia": "Referencias REAIS com numero e gabarito; apenas exercicios AUTORAIS praticaveis. Direitos de reproducao dos textos originais nao confirmados.",
-  "arquivos": [
-    {
-      "path": "docs/FASE_F_LOTE_1_CATALOGO_REAL.html",
-      "size": 13404,
-      "sha256": "bd1855132d4dc5c2a34177acd8c66c408e71ffb95838f9049de6622d46001205"
-    },
-    {
-      "path": "docs/FASE_F_LOTE_1_FONTES_TECNICAS.md",
-      "size": 762,
-      "sha256": "b606a645bb11efb15f8a854466a3d3ea5d5cba02464634971fd835631ef69ce8"
-    },
-    {
-      "path": "docs/FASE_F_LOTE_1_FONTE_AUDITORIA.json",
-      "size": 3763,
-      "sha256": "5de62e28a266b5c0c9188388ff7201d4f3495ae5c6d661e84862cc46f9d58c1f"
-    },
-    {
-      "path": "docs/FASE_F_LOTE_1_INSTALACAO.md",
-      "size": 2735,
-      "sha256": "0e4d0d5d62aacebc0068e5b45a1e85cc4f2baf0a776b107171d5a992509b086e"
-    },
-    {
-      "path": "docs/FASE_F_LOTE_1_REGISTRO_REAL_33.csv",
-      "size": 20888,
-      "sha256": "c1a6689b6cb8c90ee8e7bcdba903a75908f3ad37afdafc61b1bdafa621e8bce4"
-    },
-    {
-      "path": "docs/FASE_F_LOTE_1_RELATORIO.md",
-      "size": 22662,
-      "sha256": "33ccb7f23f93acdeecd1d028f3323a4b850a3a5880661c047a7aecd3d786a897"
-    },
-    {
-      "path": "docs/FASE_F_LOTE_1_TESTES.md",
-      "size": 1756,
-      "sha256": "ba82bc7d4e96bee60d77e67ce4e4dec672b1d453ec88b16791b22c91b679c9bc"
-    },
-    {
-      "path": "index.html",
-      "size": 4129,
-      "sha256": "33a22fa1f5efe5d4ff631c7c374ffa79f55a33e6df2b1b4e79c7a383c226faa0"
-    },
-    {
-      "path": "js/core/real-question-quality.js",
-      "size": 8120,
-      "sha256": "f16c185a5aecaa67572590f972d15cd3ef63b8c92c9d5fa8f1d8bd5cf47ef8ab"
-    },
-    {
-      "path": "js/data/informatica/fase-f-lote1-autorais.js",
-      "size": 65795,
-      "sha256": "e7418bfbef334449c2228b5ad92f23e33aef044962b547232dbbc3b728494018"
-    },
-    {
-      "path": "js/data/informatica/fase-f-lote1-referencias.js",
-      "size": 54698,
-      "sha256": "6ccb20956857eadae00508d309b001a03b5e157d490d711a4231055c95ccbe60"
-    },
-    {
-      "path": "js/data/informatica/fase-f-lote1-referencias.json",
-      "size": 54527,
-      "sha256": "f78f98ebb0fd4b74cfd4661c2849a4d3291d22b86974861e16ea1b95543ba5d0"
-    },
-    {
-      "path": "js/data/informatica/real-questions.js",
-      "size": 191,
-      "sha256": "d05338b82248c4c45bda83ac2a3c8994f0aaa07b17c7ef47d554412b56b68578"
-    },
-    {
-      "path": "js/data/questions.js",
-      "size": 3038,
-      "sha256": "347fdd3c768b24733480c1e22a5d759d93fea2c5f79078e1fa8c5e559c4426db"
-    },
-    {
-      "path": "js/features/exercises.js",
-      "size": 10434,
-      "sha256": "1b397006c5ef7d71029046cbd398bcb109128ec7fe9fdc81de28b43a5320bd39"
-    },
-    {
-      "path": "scripts/inf-fase-e-auditoria.mjs",
-      "size": 9048,
-      "sha256": "c74344694060c9eaf00f650651d9853114e75a352db0d3bf0d75bdd4d4d071d1"
-    },
-    {
-      "path": "tests/inf-curriculo-fase-c.test.mjs",
-      "size": 4202,
-      "sha256": "ec8392de942db1f26612ea05656a9c0dd2eba5b0ebe87c2de10fd7ce34174ed3"
-    },
-    {
-      "path": "tests/inf-fase-d-lote01r-conferencia.test.mjs",
-      "size": 2461,
-      "sha256": "d6ac355e5ab74f3e578e0d46e50042437944091dd59303e585e96c6c932abf39"
-    },
-    {
-      "path": "tests/inf-fase-d-lote01r-data.test.mjs",
-      "size": 5108,
-      "sha256": "984ddbea123588e28aee1dd732405e6897c251951ea919a595a6a3edab652b00"
-    },
-    {
-      "path": "tests/inf-fase-d-lote02-conferencia.test.mjs",
-      "size": 2408,
-      "sha256": "89e7e7dbbadb69497274e1c14f7f5600a15590402d7f04de7fd34a6b9d562bb4"
-    },
-    {
-      "path": "tests/inf-fase-d-lote02-data.test.mjs",
-      "size": 6000,
-      "sha256": "ce238fe44b62557b9bd91dafc55e15f79ec8e1f3c2d8fa66533a3b029fca1fcf"
-    },
-    {
-      "path": "tests/inf-fase-d-lote03-data.test.mjs",
-      "size": 6369,
-      "sha256": "e59288243e5bf87a501d0183099dc192e9726a5508be6d840043b056d8339ee9"
-    },
-    {
-      "path": "tests/inf-fase-d-lote03-gabaritos.test.mjs",
-      "size": 3859,
-      "sha256": "01b6cf56d5f38fb35c714deb1c3962955df22422fcc99b92c8a2381c9d2edb7b"
-    },
-    {
-      "path": "tests/inf-fase-d-lote04-data.test.mjs",
-      "size": 5626,
-      "sha256": "3d76887aee6dcad0557035b87d4a47007770031626f6f03206b84ab111292304"
-    },
-    {
-      "path": "tests/inf-fase-d-lote04-gabaritos.test.mjs",
-      "size": 3620,
-      "sha256": "70e2f9d7317e1314f7e1c133a315633e91261ac870ff17e0355238089a6a8992"
-    },
-    {
-      "path": "tests/inf-fase-d-lote05-data.test.mjs",
-      "size": 5626,
-      "sha256": "5037ccea377c2943f9ea896bf9ddf808789e5fa74b35e172d1f4aefd0eef4ec6"
-    },
-    {
-      "path": "tests/inf-fase-d-lote05-gabaritos.test.mjs",
-      "size": 3666,
-      "sha256": "0c1e2d97841f5b982d9741d0f0d0148caa9d4371e060ca471cf5d3964dca63fd"
-    },
-    {
-      "path": "tests/inf-fase-d-lote06-data.test.mjs",
-      "size": 5817,
-      "sha256": "1d7488eb23a6626d409965065ee3630814cd2e2b4c53133d5677923fae27bb2c"
-    },
-    {
-      "path": "tests/inf-fase-d-lote06-gabaritos.test.mjs",
-      "size": 3655,
-      "sha256": "d52df069c039ee35bbd7fd4dca25db73d407c071f2ffa960927d4c71ad6abb50"
-    },
-    {
-      "path": "tests/inf-fase-e-lote01.test.mjs",
-      "size": 4075,
-      "sha256": "33ebc67219f7c58dd79a8573b8f0b8ad51b1d8ca8eff2683458f0f68687bed18"
-    },
-    {
-      "path": "tests/inf-fase-f-lote01-revisado.test.mjs",
-      "size": 4338,
-      "sha256": "2a9efc415d69a8c2a50e1b80050b468eaf9bad8139dad5a42594fa8022e0cf6a"
-    }
-  ]
+  "replaces": [
+    "js/data/questions.js",
+    "js/features/banco-questoes.js",
+    "scripts/inf-fase-e-auditoria.mjs",
+    "tests/inf-fase-d-lote03-data.test.mjs",
+    "tests/inf-curriculo-fase-c.test.mjs",
+    "tests/inf-fase-d-lote06-gabaritos.test.mjs",
+    "tests/inf-fase-e-lote01.test.mjs",
+    "tests/inf-fase-d-lote04-data.test.mjs",
+    "tests/inf-fase-d-lote05-data.test.mjs",
+    "tests/inf-fase-d-lote05-gabaritos.test.mjs",
+    "tests/inf-fase-d-lote01r-conferencia.test.mjs",
+    "tests/inf-fase-d-lote02-conferencia.test.mjs",
+    "tests/inf-fase-d-lote04-gabaritos.test.mjs",
+    "tests/inf-fase-d-lote02-data.test.mjs",
+    "tests/inf-fase-d-lote06-data.test.mjs",
+    "tests/inf-fase-d-lote01r-data.test.mjs",
+    "tests/inf-fase-d-lote03-gabaritos.test.mjs"
+  ],
+  "adds": [
+    "js/data/informatica/fase-f-lote1-reais.js",
+    "js/data/informatica/fase-f-lote1-referencias.js",
+    "tests/inf-fase-f-reais-no-banco.test.mjs",
+    "docs/FASE_F_LOTE_1_REAIS_NO_BANCO.md",
+    "docs/FASE_F_LOTE_1_REAIS_METADADOS.json",
+    "docs/FASE_F_LOTE_1_RESULTADO_TESTES.md"
+  ],
+  "totalCurricular": 652,
+  "totalReal": 33,
+  "newAuthorial": 0,
+  "totalQuestions": 685,
+  "baseGitHubBranch": "nova-arquitetura",
+  "date": "2026-11-29"
 }

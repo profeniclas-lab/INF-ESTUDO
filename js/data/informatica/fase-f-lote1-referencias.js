@@ -1,4 +1,4 @@
-/** Catálogo das QUESTÕES REAIS identificadas em 5 provas PDF; apenas METADADOS, não enunciados protegidos. */
+/** Catálogo de referência das 33 questões de concurso, vinculado ao Banco. */
 export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
   {
     "id": "REAL-CAUS2501-001-Q26",
@@ -27,7 +27,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/157723/vunesp-2026-cau-sp-assistente-tecnico-administrativo-sao-paulo-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -57,7 +57,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/157723/vunesp-2026-cau-sp-assistente-tecnico-administrativo-sao-paulo-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -87,7 +87,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/157723/vunesp-2026-cau-sp-assistente-tecnico-administrativo-sao-paulo-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -117,7 +117,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/157723/vunesp-2026-cau-sp-assistente-tecnico-administrativo-sao-paulo-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -147,7 +147,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/157723/vunesp-2026-cau-sp-assistente-tecnico-administrativo-sao-paulo-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -177,7 +177,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/157723/vunesp-2026-cau-sp-assistente-tecnico-administrativo-sao-paulo-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -207,7 +207,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/157723/vunesp-2026-cau-sp-assistente-tecnico-administrativo-sao-paulo-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -237,7 +237,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/157723/vunesp-2026-cau-sp-assistente-tecnico-administrativo-sao-paulo-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -267,7 +267,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/157723/vunesp-2026-cau-sp-assistente-tecnico-administrativo-sao-paulo-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -297,7 +297,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/157723/vunesp-2026-cau-sp-assistente-tecnico-administrativo-sao-paulo-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -327,7 +327,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/159745/instituto-consulplan-2026-cra-pr-agente-administrativo-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -357,7 +357,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/159745/instituto-consulplan-2026-cra-pr-agente-administrativo-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -387,7 +387,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/159745/instituto-consulplan-2026-cra-pr-agente-administrativo-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -417,7 +417,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/159745/instituto-consulplan-2026-cra-pr-agente-administrativo-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -447,7 +447,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/159745/instituto-consulplan-2026-cra-pr-agente-administrativo-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -477,7 +477,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": null,
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -507,7 +507,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": null,
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -537,7 +537,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": null,
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -567,7 +567,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": null,
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -597,7 +597,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": null,
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -627,7 +627,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": null,
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -657,7 +657,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": null,
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -687,7 +687,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": null,
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -717,7 +717,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": null,
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão da seção de Informática do caderno original."
   },
   {
@@ -747,7 +747,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/162443/if-pi-2026-if-pi-assistente-em-administracao-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão de disciplina jurídica correlata; incluir somente como referência transversal."
   },
   {
@@ -777,7 +777,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/162443/if-pi-2026-if-pi-assistente-em-administracao-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão de disciplina jurídica correlata; incluir somente como referência transversal."
   },
   {
@@ -807,7 +807,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/162443/if-pi-2026-if-pi-assistente-em-administracao-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão de disciplina jurídica correlata; incluir somente como referência transversal."
   },
   {
@@ -837,7 +837,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/162443/if-pi-2026-if-pi-assistente-em-administracao-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão de disciplina jurídica correlata; incluir somente como referência transversal."
   },
   {
@@ -867,7 +867,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/162443/if-pi-2026-if-pi-assistente-em-administracao-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão de disciplina jurídica correlata; incluir somente como referência transversal."
   },
   {
@@ -897,7 +897,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/162443/if-pi-2026-if-pi-assistente-em-administracao-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão de disciplina jurídica correlata; incluir somente como referência transversal."
   },
   {
@@ -927,7 +927,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/162443/if-pi-2026-if-pi-assistente-em-administracao-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão de disciplina jurídica correlata; incluir somente como referência transversal."
   },
   {
@@ -957,7 +957,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": null,
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão de disciplina jurídica correlata; incluir somente como referência transversal."
   },
   {
@@ -987,7 +987,7 @@ export const FASE_F_LOTE_1_REFERENCIAS = Object.freeze([
     "urlGabarito": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/157723/vunesp-2026-cau-sp-assistente-tecnico-administrativo-sao-paulo-gabarito.pdf",
     "estadoConferencia": "PROVA_E_GABARITO_CORRESPONDENTES_CONFERIDOS",
     "direitosReproducao": "NAO_VERIFICADOS; não reproduzir enunciados/alternativas sem autorização",
-    "situacaoNoAplicativo": "CATALOGO_REAL_DE_REFERENCIAS; nao e questao interativa reproduzida",
+    "situacaoNoAplicativo": "BANCO_INTERATIVO_COM_CONSULTA_A_PROVA",
     "observacao": "Questão de disciplina jurídica correlata; incluir somente como referência transversal."
   }
 ]);

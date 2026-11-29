@@ -5,7 +5,7 @@ import { DIAGNOSTICS, getDiagnosticCards } from '../js/data/diagnostics.js';
 import { QUESTIONS as APP_QUESTIONS } from '../js/data/questions.js';
 // Auditoria histórica da matriz curricular (652 questões da Fase D).
 // Questões F01 são verificadas pela suíte própria e não alteram a proporção pedagógica original.
-const QUESTIONS = APP_QUESTIONS.filter(q => !q.id.includes('-F01-'));
+const QUESTIONS = APP_QUESTIONS.filter(q => q.tipo==='AUTORAL');
 const questionsForModule = id => QUESTIONS.filter(q => q.moduleId === id);
 import { pathToFileURL } from 'node:url';
 

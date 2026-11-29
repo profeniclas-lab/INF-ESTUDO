@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { QUESTIONS as APP_QUESTIONS } from '../js/data/questions.js';
-const QUESTIONS = APP_QUESTIONS.filter(q=>!q.id.includes('-F01-'));
+const QUESTIONS = APP_QUESTIONS.filter(q=>q.tipo==='AUTORAL');
 const Q=QUESTIONS.filter(q=>/^Q-INF-(?:06|07|08|09|10)-/.test(q.id));
 const roman=['I','II','III'];
 const normalized=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[—–]/g,'-').replace(/\s+/g,' ').trim();

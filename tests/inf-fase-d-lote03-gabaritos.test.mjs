@@ -1,7 +1,7 @@
 /** Resolução editorial independente da posição gravada da resposta. */
 import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
 import {QUESTIONS as APP_QUESTIONS} from '../js/data/questions.js';
-const QUESTIONS = APP_QUESTIONS.filter(q=>!q.id.includes('-F01-'));
+const QUESTIONS = APP_QUESTIONS.filter(q=>q.tipo==='AUTORAL');
 const editorial=JSON.parse(readFileSync(new URL('../docs/FASE_D_LOTE_3_BASE_EDITORIAL.json',import.meta.url)));
 const qs=QUESTIONS.filter(q=>/^INF-1[1-5]$/.test(q.moduleId)).sort((a,b)=>a.id.localeCompare(b.id));
 const topics=Object.keys(editorial).sort();
