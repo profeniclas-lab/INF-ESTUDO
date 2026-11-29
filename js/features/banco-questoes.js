@@ -51,7 +51,7 @@ function renderFilters(main,state,data,all){
  const rate=attempts.length?Math.round(100*right/attempts.length)+'%':'—';
  const coverage=scope.length?Math.round(100*attempts.length/scope.length)+'%':'—';
  main.innerHTML=`<section class="module-detail qb-page" aria-labelledby="qb-title">
- <header class="qb-hero"><div class="qb-hero-label">PRÁTICA E APRENDIZAGEM</div><h1 class="qb-hero-title" id="qb-title">Banco de Questões</h1><p>Escolha a área, o módulo, o subtópico, o formato e pratique com correção comentada.</p><div class="qb-hero-note">Questões REAL são de provas identificadas e exigem consulta ao PDF original. Nenhuma nova questão autoral foi criada na Fase F.</div></header>
+ <header class="qb-hero"><div class="qb-hero-label">PRÁTICA E APRENDIZAGEM</div><h1 class="qb-hero-title" id="qb-title">Banco de Questões</h1><p>Escolha a área, o módulo, o subtópico, o formato e pratique com correção comentada.</p><div class="qb-hero-note">Questões REAL com enunciados e alternativas textuais cadastrados por conversão local das provas, sem PDF na resolução. Nenhuma questão autoral nova foi criada na Fase F.</div></header>
  <div class="qb-summary" aria-label="Resumo do banco">
  ${stat('Disponíveis no banco',all.length,'Questões válidas cadastradas')}
  ${stat('Resultado dos filtros',available.length,'Questões no recorte selecionado')}
@@ -73,41 +73,12 @@ function renderFilters(main,state,data,all){
  ${all.length?'':'<div class="notice">Nenhuma questão válida encontrada.</div>'}<p class="qb-footnote">Questões permanecem no histórico após encerrar a sessão. Aproveitamento e cobertura são métricas distintas.</p></section>`;
 }
 
-/** PDF da banca: anexo pelo usuário fica apenas na memória deste navegador, sem upload. */
-const realPdfInMemory=new Map();
-const isHttps=u=>typeof u==='string'&&/^https:\/\/[^\s<>"']+$/i.test(u);
+/** Metadados da fonte, sem link, sem arquivo PDF e sem conteúdo externo. */
 function sourceWidget(q){
- if(q.tipo!=='REAL'||!q.enunciadoExterno)return '';
- const f=q.fonte||{},where=f.documentoProva||'',page=Number(f.pagina)||1;
- const external=f.urlAcessoProva;
- const direct=f.tipoAcesso==='PDF_DIRETO';
- const h=isHttps(external)?`<a class="btn btn-primary" href="${esc(external)}${direct?'#page='+page:''}" target="_blank" rel="noopener noreferrer">${direct?'Abrir PDF da prova · página '+page:'Localizar prova original · consulta externa'}</a>`:'';
- const stored=realPdfInMemory.get(where);
- const local=stored?`<a class="btn" data-bank-real-local-link="1" href="${esc(stored)}#page=${page}" target="_blank" rel="noopener noreferrer">Abrir PDF local · página ${page}</a>`:`<a class="btn" data-bank-real-local-link="1" style="display:none" href="#" target="_blank" rel="noopener noreferrer">Abrir PDF local</a>`;
- return `<section class="qb-panel qb-real-source" aria-label="Fonte da questão real">
- <p><strong>Questão REAL ${esc(f.numeroQuestao)} · ${esc(f.banca)} · ${esc(f.orgao)} · ${esc(f.ano)} · ${esc(f.caderno)}</strong></p>
- <p>Leia a questão e suas alternativas no caderno original, página <strong>${page}</strong>. As alternativas A–E/A–D abaixo correspondem às letras originais e <strong>não serão embaralhadas</strong>. O aplicativo não reproduz os textos da banca.</p>
- <p style="display:flex;flex-wrap:wrap;gap:8px">${h} ${local}</p>
- <label class="qb-field"><span class="qb-field-title">Ou selecione o PDF que você já possui (apenas neste dispositivo; sem envio pela internet)</span>
- <input type="file" accept="application/pdf,.pdf" data-bank-real-file="1" aria-label="Selecionar PDF original da prova" /></label>
- <p class="qb-hint">Arquivo esperado: ${esc(where)}. A seleção do arquivo é temporária; suas respostas continuam salvas normalmente.</p>
- </section>`;
+ if(q.tipo!=='REAL')return '';
+ const f=q.fonte||{};
+ return `<p class="qb-hint"><strong>Questão REAL ${esc(f.numeroQuestao)} — ${esc(f.banca)} / ${esc(f.orgao)}, ${esc(f.ano)}.</strong> ${esc(f.cargo||'')} · Caderno: ${esc(f.caderno||'não informado')}. Gabarito: ${esc(q.gabaritoAuditado?.tipo||'conferido')}.</p>`;
 }
-function wireLocalPdf(main,q){
- if(q?.tipo!=='REAL'||typeof main?.querySelector!=='function')return;
- const field=main.querySelector('[data-bank-real-file]');
- if(!field||typeof URL==='undefined'||!URL.createObjectURL)return;
- field.addEventListener('change',()=>{
-  const file=field.files?.[0];if(!file)return;
-  if(!/\.pdf$/i.test(file.name)){field.value='';return;}
-  const key=q.fonte.documentoProva,prior=realPdfInMemory.get(key);
-  if(prior&&prior.startsWith('blob:'))URL.revokeObjectURL(prior);
-  const url=URL.createObjectURL(file);realPdfInMemory.set(key,url);
-  const a=main.querySelector('[data-bank-real-local-link]');
-  if(a){a.href=url+'#page='+Number(q.fonte.pagina||1);a.textContent='Abrir PDF selecionado · página '+Number(q.fonte.pagina||1);a.style.display='inline-flex';}
- });
-}
-
 function renderAnswer(main,session){
  const q=get(session.ids[session.cursor]);if(!q){main.innerHTML='<section class="qb-page qb-panel"><h1>Questão indisponível</h1><button class="btn" data-action="bank-close">Encerrar sessão</button></section>';return;}
  const order=session.orders[q.id]||q.options.map((_,i)=>i),answered=Object.hasOwn(session.answers,q.id),selected=session.answers[q.id],correct=answered&&selected===q.answer;
@@ -116,7 +87,7 @@ function renderAnswer(main,session){
  const explanation=answered?`<section class="qb-correction ${correct?'is-correct':'is-wrong'}" aria-live="polite"><div class="qb-feedback-head"><span>${correct?'✓':'!'}</span><div><span class="qb-eyebrow">CORREÇÃO IMEDIATA</span><h3>${correct?'Você acertou!':'Vamos revisar esta questão'}</h3></div></div><p><strong>Resposta correta:</strong> ${esc(q.options[q.answer])}</p>
  <div class="qb-explanation"><h4>Fundamento</h4><p>${esc(q.explanation)}</p></div><details class="qb-details" open><summary>Comentários das alternativas</summary><ol>${items}</ol></details><div class="qb-explain-extra"><h4>Conceito principal</h4><p>${esc(q.concept)}</p><h4>Pegadinha</h4><p>${esc(q.trap)}</p><h4>Exemplo adicional</h4><p>${esc(q.newExample)}</p><h4>Desafio</h4><p>${esc(q.challenge)}</p></div></section>`:'';
  main.innerHTML=`<section class="module-detail qb-page qb-session" aria-labelledby="qb-session-title"><div class="qb-session-top"><button type="button" class="btn qb-exit" data-action="bank-close">← Encerrar sessão</button><span class="qb-session-number">Questão ${current} de ${total}</span></div><div class="qb-session-progress"><div class="qb-progress-meta"><span>${completed} respondidas</span><strong>${progress}% da sessão</strong></div><div class="qb-progress-track" role="progressbar" aria-valuenow="${progress}" aria-valuemin="0" aria-valuemax="100"><div class="qb-progress-fill" style="width:${progress}%"></div></div></div>
- <article class="qb-question-card"><div class="qb-question-tags"><span>${esc(q.moduleId)}</span><span>${esc(q.subtopicId)}</span><span>${esc(types[q.type]||q.type)}</span><span>${esc(difficultyLabels[q.difficulty]||q.difficulty)}</span></div><h1 class="qb-question-title" id="qb-session-title">${esc(q.stem)}</h1>${sourceWidget(q)}<p>${answered?'Resposta registrada. Consulte a correção abaixo.':'Escolha uma alternativa para corrigir.'}</p><div class="qb-options" role="group" aria-label="Alternativas">${order.map((orig,pos)=>`<button type="button" class="qb-option${answered&&orig===q.answer?' is-correct':answered&&orig===selected?' is-wrong':''}" data-bank-choice="${orig}" ${answered?'disabled':''} ${answered&&orig===selected?'aria-pressed="true"':''}><span class="qb-option-letter">${q.type==='ce'?'•':String.fromCharCode(65+pos)}</span><span class="qb-option-text">${esc(q.options[orig])}</span>${answered&&orig===q.answer?'<span class="qb-option-mark">✓</span>':''}</button>`).join('')}</div></article>${explanation}
+ <article class="qb-question-card"><div class="qb-question-tags"><span>${esc(q.moduleId)}</span><span>${esc(q.subtopicId)}</span><span>${esc(types[q.type]||q.type)}</span><span>${esc(difficultyLabels[q.difficulty]||q.difficulty)}</span></div><h1 class="qb-question-title" id="qb-session-title" style="white-space:pre-line">${esc(q.stem)}</h1>${sourceWidget(q)}<p>${answered?'Resposta registrada. Consulte a correção abaixo.':'Escolha uma alternativa para corrigir.'}</p><div class="qb-options" role="group" aria-label="Alternativas">${order.map((orig,pos)=>`<button type="button" class="qb-option${answered&&orig===q.answer?' is-correct':answered&&orig===selected?' is-wrong':''}" data-bank-choice="${orig}" ${answered?'disabled':''} ${answered&&orig===selected?'aria-pressed="true"':''}><span class="qb-option-letter">${q.type==='ce'?'•':String.fromCharCode(65+pos)}</span><span class="qb-option-text" style="white-space:pre-line">${esc(q.options[orig])}</span>${answered&&orig===q.answer?'<span class="qb-option-mark">✓</span>':''}</button>`).join('')}</div></article>${explanation}
  ${answered?`<div class="qb-bottom-action">${final?`<p class="qb-finished">Você respondeu às ${total} questões.</p><button class="btn btn-primary qb-start-button" data-action="bank-close">Voltar aos filtros</button>`:`<button class="btn btn-primary qb-start-button" data-action="bank-next">Próxima questão →</button>`}</div>`:''}</section>`;
 }
-export function renderQuestionBank(main,state){const d=store(state);if(d.session){renderAnswer(main,d.session);wireLocalPdf(main,get(d.session.ids[d.session.cursor]));}else renderFilters(main,state,d,bank());}
+export function renderQuestionBank(main,state){const d=store(state);if(d.session){renderAnswer(main,d.session);}else renderFilters(main,state,d,bank());}

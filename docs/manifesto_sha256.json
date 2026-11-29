@@ -1,0 +1,42 @@
+{
+  "source": "profeniclas-lab/INF-ESTUDO branch nova-arquitetura; reparo textual de 33 questões reais",
+  "how": "Executar 1_PREPARAR_QUESTOES.bat antes de instalar; sem reprodução das provas no ZIP",
+  "files": [
+    {
+      "path": "1_PREPARAR_QUESTOES.bat",
+      "sha256": "53c15a1d4ce3eca539d3b2581c76f3485e076213338dee6e7538dad13c1768d1"
+    },
+    {
+      "path": "provas-originais/LEIA-ME.txt",
+      "sha256": "cfeeb615f5b948ab7726493e72978d63ae3b9d56931a5005fe9ac3a7faeafad0"
+    },
+    {
+      "path": "docs/referencias_33.json",
+      "sha256": "e01aae7e5fd75428f55eaa246dd37d01fa4150555d753d8be6d107775d4a683c"
+    },
+    {
+      "path": "docs/FASE_F_REPARO_FINAL_INSTRUCOES.md",
+      "sha256": "10f632467f4f6bc91564c8ddce8b38619db3e6fb8f7da86e8b26e674d0b4f1b5"
+    },
+    {
+      "path": "scripts/preparar_questoes_locais.py",
+      "sha256": "ee73158b55fbb17179779c2d420a0bd969f4f7e630a17d7605713f19fc78c9fd"
+    },
+    {
+      "path": "js/data/questions.js",
+      "sha256": "bb7422424cadb430f60b28ac170224ab76134ad23db3be38888c4b01304a6de5"
+    },
+    {
+      "path": "js/data/informatica/fase-f-lote1-textos-locais.js",
+      "sha256": "e0b4b12e168daea11181512d79e64452cfde5274e512e48b8234e0d6a4a5791c"
+    },
+    {
+      "path": "js/features/banco-questoes.js",
+      "sha256": "423b12657e7402d36f7841f87d31ade2117a1d5a1bee8554c73932b40dcc66e5"
+    },
+    {
+      "path": "tests/inf-fase-f-textos-nativos.test.mjs",
+      "sha256": "a92a46f7340e043db350769b16501710ce7d9e8391d48daddc42657d5c4fc720"
+    }
+  ]
+}

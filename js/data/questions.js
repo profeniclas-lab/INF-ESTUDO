@@ -27,6 +27,8 @@ import { INF_25_QUESTIONS } from "./informatica/inf-25-questions.js";
 import { INF_26_QUESTIONS } from "./informatica/inf-26-questions.js";
 import { INF_27_QUESTIONS } from "./informatica/inf-27-questions.js";
 import { FASE_F_LOTE_1_REAIS } from './informatica/fase-f-lote1-reais.js';
+import { REAL_TEXTS } from './informatica/fase-f-lote1-textos-locais.js';
+export const REAIS_PRONTAS = FASE_F_LOTE_1_REAIS.filter(q => REAL_TEXTS[q.id]?.stem && REAL_TEXTS[q.id]?.options?.length === q.options.length).map(q => ({...q, ...REAL_TEXTS[q.id], enunciadoExterno:false, alternativasOriginaisExterna:false, textoCompleto:true, origem:'PROVA_REAL_TEXTO_LOCAL', fonte:{...q.fonte,tipoAcesso:'TEXTO_NO_BANCO'}}));
 export const QUESTIONS = Object.freeze([
   ...INF_01_QUESTIONS,
   ...INF_02_QUESTIONS,
@@ -55,6 +57,6 @@ export const QUESTIONS = Object.freeze([
   ...INF_25_QUESTIONS,
   ...INF_26_QUESTIONS,
   ...INF_27_QUESTIONS,
-  ...FASE_F_LOTE_1_REAIS
+  ...REAIS_PRONTAS
 ]);
 export const questionsForModule = id => QUESTIONS.filter(q => q.moduleId === id);
